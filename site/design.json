@@ -15,13 +15,18 @@
     "Round"
   ],
   "own": [
-    "/ring/<age>/",
-    "/toward/<direction>/"
+    "/ring/<slug>/",
+    "/toward/<slug>/",
+    "/tongue/<slug>/"
   ],
   "standsFor": {
     "period": "/ring/<slug>/",
-    "area": "/toward/<slug>/"
+    "area": "/toward/<slug>/",
+    "topic:language": "/tongue/<slug>/"
   },
+  "lists": "/by-name/",
+  "graph": "/meeting/",
+  "field": "Look for a name",
   "faces": {
     "reading": "Charis SIL",
     "interface": "Andika",

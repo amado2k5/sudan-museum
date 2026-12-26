@@ -143,6 +143,13 @@ museum are in `schema/search.json`.
 - Layout: band and panels. Text column 44 rem at most. Margin: a black band on top; the coil of rings beside the
   text from 1024 px up, above it below that.
 
+### 3.1 Addresses and words that are this museum's own
+
+- The museum's own structures: `/ring/<slug>/`, `/toward/<slug>/`, `/tongue/<slug>/`.
+- A class whose page stands at an own address: `period` at `/ring/<slug>/`; `area` at `/toward/<slug>/`; `topic:language` at `/tongue/<slug>/`. The class address redirects to it (engine decision E16).
+- Lists by name stand under `/by-name/`, and the page that ties two records is `/meeting/`.
+- The header: Rings, Directions, People, Things, Tongues. The field in it says "Look for a name". The move words: Outward, Inward, Round.
+
 ## 4. Motion
 
 | Move | Time | Curve | What moves |
@@ -212,8 +219,8 @@ caution flag, uses `/share.jpg`.
 - Nothing that Egypt's or Morocco's museum uses as its voice: their faces, their grounds, their header words, their
   motion.
 - No ruin at sunset, no war picture as decoration, no pattern taken from a people as wallpaper.
-- No picture of a prophet or a Companion, in any tradition's art. Human remains stand behind a notice with a blurred
-  preview.
+- No picture of a prophet or a Companion, in any tradition's art. This museum shows no picture of human
+  remains: they are told in words.
 
 ## 11. What the thin slice proves
 
