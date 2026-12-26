@@ -87,6 +87,7 @@ in a style sheet that no surface lists.
 | Reading | Charis SIL | All running text, and every name of a person, a place or a thing, wherever it stands |
 | Interface | Andika | The museum's own words, labels and figures |
 | Arabic script | Harmattan | As the table of scripts says |
+| The sign after the Prophet's name | Scheherazade New, weight 400 | The sign U+FDFA alone, which Harmattan does not hold. One file with `unicode-range: U+FDFA`, behind Harmattan in the family list; no other use, no preload |
 
 All faces are under the SIL Open Font License. The measured coverage is in the engine's
 `docs/engineering/notes/font-lab.md`. Font files are files of this repository, split by Unicode range and cut to the

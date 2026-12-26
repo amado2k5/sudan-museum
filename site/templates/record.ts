@@ -68,9 +68,9 @@ function glance(store: Store, r: R, v: RecordView): Raw | '' {
 /** The small drawing of where a point lies: a net of degrees, and no border. The lines of the rivers wait for their source. */
 function where(lat: number, lon: number): Raw {
   const [w, s, e, n] = [21, 8, 39, 24];
-  const [x, y] = [(l: number) => (l - w) * 10, (l: number) => (n - l) * 10.4];
-  const net = [24, 28, 32, 36].map((l) => `M${x(l)} 0V${(n - s) * 10.4}`).join('') + [12, 16, 20].map((l) => `M0 ${y(l).toFixed(1)}H${(e - w) * 10}`).join('');
-  return h`<svg class="where" viewBox="0 0 180 166" width="180" height="166" aria-hidden="true"><path d="${net}"/>${[24, 28, 32, 36].map((l) => h`<text x="${x(l) + 2}" y="163">${l}°</text>`)}${[12, 16, 20].map((l) => h`<text x="2" y="${(y(l) - 2).toFixed(1)}">${l}°</text>`)}<circle cx="${x(lon).toFixed(1)}" cy="${y(lat).toFixed(1)}" r="5"/></svg>`;
+  const [x, y] = [(l: number) => (l - w) * 12, (l: number) => (n - l) * 12.5];
+  const net = [24, 28, 32, 36].map((l) => `M${x(l)} 0V200`).join('') + [12, 16, 20].map((l) => `M0 ${y(l).toFixed(1)}H216`).join('');
+  return h`<svg class="where" viewBox="0 0 216 200" width="216" height="200" aria-hidden="true"><path d="${net}"/>${[24, 28, 32, 36].map((l) => h`<text x="${x(l) + 3}" y="195">${l}°</text>`)}${[12, 16, 20].map((l) => h`<text x="4" y="${(y(l) - 3).toFixed(1)}">${l}°</text>`)}<circle cx="${x(lon).toFixed(1)}" cy="${y(lat).toFixed(1)}" r="6"/></svg>`;
 }
 
 /** The blocks of the records that are tied to this one. Each takes the groups whose key it names; what no block takes stands in the last one. */

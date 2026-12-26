@@ -12,7 +12,7 @@ a:visited { color: var(--visited); }
 a:hover { text-decoration-thickness: 3px; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
 main:focus { outline: none; }
-[lang|="ar"] { font-family: "Harmattan", "Charis SIL", serif; font-size: 1.22em; line-height: 1.4; }
+[lang|="ar"] { font-family: "Harmattan", "Scheherazade New", "Charis SIL", serif; font-size: 1.22em; line-height: 1.4; }
 [lang|="el"], [lang|="grc"] { font-family: "Gentium Plus", "Charis SIL", serif; }
 [lang="cop"], [lang="onw"], [lang$="-Copt"] { font-family: "Noto Sans Coptic", "Charis SIL", serif; }
 mark { background: var(--ground2); color: var(--ink); font-weight: 700; }
@@ -120,6 +120,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
 .first { display: grid; gap: var(--p12); }
 .m-cite { font-family: var(--interface); font-size: .72em; line-height: 1; vertical-align: super; margin-inline-start: .15em; }
 .m-cite a { padding: .35em .12em; text-decoration: none; }
+.m-cite a:focus-visible { position: relative; z-index: 1; background: var(--ground); }
 .m-written { color: var(--ink2); font-family: var(--interface); font-size: var(--s-1); }
 
 /* A row begins with a small arc: the mark of a ring. */
@@ -165,9 +166,9 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
 .facts dt { color: var(--ink2); font-size: var(--s-1); }
 .facts dd { font-family: var(--reading); line-height: 1.5; }
 .names { display: grid; gap: var(--p8); }
-.where { width: 9rem; height: auto; background: var(--ground); border: 2px solid var(--rule); border-radius: var(--figure); }
+.where { width: 13.5rem; height: auto; background: var(--ground); border: 2px solid var(--rule); border-radius: var(--figure); }
 .where path { fill: none; stroke: var(--rule); stroke-width: .6; }
-.where text { font: 10px var(--interface); fill: var(--ink2); }
+.where text { font: 13px var(--interface); fill: var(--ink2); }
 .where circle { fill: var(--link); }
 
 /* The labelled accounts: panels of one type and one size. */
@@ -199,6 +200,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
 
 /* The parts that a script fills keep their room, so that nothing moves when the answer comes. */
 [data-asked] #find { min-height: 16rem; }
+[data-asked]:not([data-answered]) #az, [data-asked]:not([data-answered]) .ways { visibility: hidden; }
 [data-asked][data-broken] #find, [data-asked][data-empty] #find { min-height: 0; }
 .answers { display: grid; gap: var(--p16); margin-top: var(--p16); }
 [data-js] .answers.needs-script:not([hidden]) { display: grid; }
@@ -208,13 +210,14 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
 .choices { display: flex; flex-wrap: wrap; gap: var(--p12) var(--p24); margin-bottom: var(--p16); }
 .choices p { min-width: 0; }
 .board { display: grid; gap: var(--p12); }
-[data-js]:not([data-broken]) .board { min-height: 30rem; }
-.board svg { width: 100%; height: auto; max-height: 40rem; border: 2px solid var(--rule); border-radius: var(--figure); }
+[data-broken] .moves { visibility: hidden; }
+#map .status { min-height: 3.3em; }
+.board svg { display: block; width: 100%; aspect-ratio: 9 / 8; max-height: 40rem; outline: 2px solid var(--rule); border-radius: var(--figure); }
 .board .net path { stroke: var(--rule); stroke-width: 1px; vector-effect: non-scaling-stroke; opacity: .6; }
 .board .net text { font-family: var(--interface); fill: var(--ink2); }
-.board a circle { fill: var(--link); }
-.board a .hit { fill: transparent; }
-.board a path { fill: none; stroke: var(--link); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.board .dots circle { fill: var(--link); }
+.board a rect { fill: transparent; }
+.board .dots path { fill: none; stroke: var(--link); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
 .board a text { font-family: var(--reading); font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--ground); stroke-width: 4px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .board a:hover text { text-decoration: underline; }
 .moves { display: flex; flex-wrap: wrap; gap: var(--p8); }
@@ -249,11 +252,11 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
   .site-head .bar { flex-wrap: nowrap; }
   .site-head .home { white-space: nowrap; margin-inline-end: 0; }
   .site-head nav { order: 0; width: auto; margin-inline-end: auto; }
-  [data-page="home"] .sheet, [data-page="ring"] .sheet, [data-page="turn"] .sheet, [data-page="direction"] .sheet, [data-page="rings"] .sheet { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--p24); }
   [data-page="home"] .text { display: grid; }
-  [data-page="home"] .stand { align-self: start; }
-  [data-page="home"] .coil, [data-page="ring"] .coil, [data-page="turn"] .coil, [data-page="direction"] .coil, [data-page="rings"] .coil { width: 240px; }
   .sheet { padding-top: var(--p12); }
+  body[data-page] .sheet { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--p24); }
+  body[data-page] .stand { display: grid; grid-template-columns: minmax(0, 1fr); align-self: start; }
+  body[data-page] .coil { width: 240px; }
 }
 @media (min-width: 1024px) {
   .site-head .bar { flex-wrap: nowrap; }

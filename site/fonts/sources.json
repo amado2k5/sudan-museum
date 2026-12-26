@@ -1,5 +1,5 @@
 {
- "about": "The faces of The Confluence, as the packages @fontsource/charis-sil, @fontsource/andika, @fontsource/harmattan, @fontsource/noto-sans-coptic and @fontsource/gentium-plus (each version 6.0.0, SIL Open Font License 1.1) give them: one file for each subset, weight and style. The files stand in site/fonts/src/ with the licence of each face and are not served. From the latin-ext files the signs were taken out that the latin file of the same face holds, so that each sign stands in one file; `museum fonts:subset` cuts them to the characters of the pages.",
+ "about": "The faces of The Confluence, as the packages @fontsource/charis-sil, @fontsource/andika, @fontsource/harmattan, @fontsource/noto-sans-coptic and @fontsource/gentium-plus (each version 6.0.0, SIL Open Font License 1.1) give them: one file for each subset, weight and style. The files stand in site/fonts/src/ with the licence of each face and are not served. From the latin-ext files the signs were taken out that the latin file of the same face holds, so that each sign stands in one file; `museum fonts:subset` cuts them to the characters of the pages. Scheherazade New (@fontsource/scheherazade-new, version 6.0.0, the same licence) gives one sign alone, U+FDFA after the Prophet's name, which Harmattan does not hold.",
  "faces": [
   {
    "family": "Charis SIL",
@@ -158,6 +158,17 @@
     "grek"
    ],
    "licence": "OFL-gentium-plus.txt"
+  },
+  {
+   "family": "Scheherazade New",
+   "file": "scheherazade-new-sign-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "arab"
+   ],
+   "covers": "ﷺ",
+   "licence": "OFL-scheherazade-new.txt"
   }
  ]
 }

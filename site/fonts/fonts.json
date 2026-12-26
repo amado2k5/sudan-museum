@@ -147,9 +147,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/harmattan-regular-arab-353d1555fe.woff2",
-  "bytes": 12908,
-  "range": "U+0625, U+0627-062C, U+062E-062F, U+0631-0635, U+0637, U+0639, U+0641-0648, U+064A, U+200C-200E",
+  "file": "text/harmattan-regular-arab-ac1d4fcc58.woff2",
+  "bytes": 13032,
+  "range": "U+0625, U+0627-062C, U+062E-062F, U+0631-0635, U+0637, U+0639, U+0641-064A, U+200C-200E",
   "script": "arab",
   "scripts": [
    "arab"
@@ -174,9 +174,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "arab",
-  "file": "text/harmattan-bold-arab-82ef9e9300.woff2",
-  "bytes": 13052,
-  "range": "U+0625, U+0627-062C, U+062E-062F, U+0631-0635, U+0637, U+0639, U+0641-0648, U+064A, U+200C-200E",
+  "file": "text/harmattan-bold-arab-a82ca74195.woff2",
+  "bytes": 13152,
+  "range": "U+0625, U+0627-062C, U+062E-062F, U+0631-0635, U+0637, U+0639, U+0641-064A, U+200C-200E",
   "script": "arab",
   "scripts": [
    "arab"
@@ -237,5 +237,19 @@
    "grek"
   ],
   "source": "876f82f1a6d21d22"
+ },
+ {
+  "family": "Scheherazade New",
+  "weight": "400",
+  "style": "normal",
+  "subset": "arab",
+  "file": "text/scheherazade-new-regular-arab-1bc7ca29e5.woff2",
+  "bytes": 1944,
+  "range": "U+FDFA",
+  "script": "arab",
+  "scripts": [
+   "arab"
+  ],
+  "source": "4f2219db4d7cea47"
  }
 ]

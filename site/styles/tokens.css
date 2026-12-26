@@ -7,8 +7,8 @@
 :root {
   --s-1: .8421rem; --s0: 1rem; --s1: 1.2rem; --s2: 1.44rem; --s3: 1.728rem; --s4: 2.0736rem; --s5: 2.4883rem;
   --p4: .2105rem; --p8: .4211rem; --p12: .6316rem; --p16: .8421rem; --p24: 1.2632rem; --p32: 1.6842rem; --p48: 2.5263rem; --p64: 3.3684rem;
-  --reading: "Charis SIL", "Charis SIL Fallback", "Gentium Plus", "Noto Sans Coptic", "Harmattan", serif;
-  --interface: "Andika", "Andika Fallback", "Charis SIL", "Gentium Plus", "Noto Sans Coptic", "Harmattan", sans-serif;
+  --reading: "Charis SIL", "Charis SIL Fallback", "Gentium Plus", "Noto Sans Coptic", "Harmattan", "Scheherazade New", serif;
+  --interface: "Andika", "Andika Fallback", "Charis SIL", "Gentium Plus", "Noto Sans Coptic", "Harmattan", "Scheherazade New", sans-serif;
   --panel: 20px; --figure: 12px; --control: 999px;
 }
 html { font-size: 118.75%; }

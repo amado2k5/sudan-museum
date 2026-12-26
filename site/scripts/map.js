@@ -1,6 +1,6 @@
 // The map: a net of degrees with the places that have a sure position. It draws no border, no river and no coast, because the
 // museum has no source for these lines yet. The list below it holds the same places.
-import { el, getJson, say } from './tools.js';
+import { getJson, say } from './tools.js';
 
 const box = document.getElementById('map');
 const S = JSON.parse(box.dataset.strings);
@@ -12,6 +12,10 @@ const NS = 'http://www.w3.org/2000/svg';
 const svgEl = (tag, attrs, ...kids) => { const n = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); n.append(...kids); return n; };
 
 const SCALE = 40;
+const links = new Map();
+const pen = document.createElement('canvas').getContext('2d');
+/** The width of a name in the reading face, in bold, at a size in pixels. */
+const widthOf = (name, size) => { pen.font = `700 ${size}px "Charis SIL", serif`; return pen.measureText(name).width; };
 let data;
 let view;
 let whole;
@@ -26,26 +30,45 @@ function draw() {
   root.toggleAttribute('data-empty', !n);
   status.textContent = !n ? S.none : direction.value ? say(n === 1 ? S.one : S.many, n, direction.selectedOptions[0].textContent.toLowerCase()) : say(n === 1 ? S.oneAll : S.manyAll, n);
   const [x, y, w, h] = view;
-  // One pixel of the screen, so that a name has the same size on a phone and on a wide screen.
-  const unit = w / (board.clientWidth || whole[2]);
+  const svg = board.querySelector('svg');
+  // The drawing is made in pixels of the screen, so that a name has the same size on a phone and on a wide screen. `k` is
+  // the text size of the page against its base.
+  const { width, height } = svg.getBoundingClientRect();
+  const k = parseFloat(getComputedStyle(document.body).fontSize) / 19;
+  const scale = Math.min(width / w, height / h);
+  const place = (at) => { const [a, b] = project(at); return [(a - x - w / 2) * scale + width / 2, (b - y - h / 2) * scale + height / 2]; };
   const net = [];
-  for (let lon = 16; lon <= 44; lon += 2) { const [a, b] = [project([4, lon]), project([28, lon])]; net.push(svgEl('path', { d: `M${a}L${b}` }), svgEl('text', { x: a[0] + 3 * unit, y: y + h - 5 * unit, 'font-size': 13 * unit }, `${lon}° E`)); }
-  for (let lat = 4; lat <= 28; lat += 2) { const [a, b] = [project([lat, 16]), project([lat, 44])]; net.push(svgEl('path', { d: `M${a}L${b}` }), svgEl('text', { x: x + 4 * unit, y: a[1] - 4 * unit, 'font-size': 13 * unit }, `${lat}° N`)); }
-  // Two names on one spot would cover each other: the second stands below the first, with a line to its point. A name that
-  // would run over the edge stands at the left of its point.
+  for (let lon = 0; lon <= 60; lon += 2) { const [a] = place([16, lon]); if (a < 0 || a > width) continue; net.push(svgEl('path', { d: `M${a.toFixed(1)} 0V${height}` })); if (a < width - 48 * k) net.push(svgEl('text', { x: a + 3, y: height - 6, 'font-size': 13 * k }, `${lon}° E`)); }
+  for (let lat = 0; lat <= 40; lat += 2) { const [, b] = place([lat, 30]); if (b < 0 || b > height) continue; net.push(svgEl('path', { d: `M0 ${b.toFixed(1)}H${width}` })); if (b > 18 * k && b < height - 24 * k) net.push(svgEl('text', { x: 5, y: b - 4, 'font-size': 13 * k }, `${lat}° N`)); }
+  // From north to south. Two names on one spot would cover each other: the second stands below the first, with a line to
+  // its point. A name that would run over the edge stands at the left of its point.
   const taken = [];
-  const marks = points.map((p) => {
-    const [px, py] = project(p.at);
-    const long = p.label.length * 9 * unit;
-    const left = px + 12 * unit + long > x + w;
-    let ty = py + 5 * unit;
-    for (const [ox, oy] of [...taken].sort((a, b) => a[1] - b[1])) if (Math.abs(ox - px) < 190 * unit && Math.abs(oy - ty) < 21 * unit) ty = oy + 21 * unit;
-    taken.push([px, ty]);
-    const moved = ty > py + 6 * unit;
-    const side = left ? -1 : 1;
-    return svgEl('a', { href: p.url }, svgEl('circle', { class: 'hit', cx: px, cy: py, r: 22 * unit }), ...(moved ? [svgEl('path', { d: `M${px} ${py}V${ty - 5 * unit}H${px + side * 9 * unit}` })] : []), svgEl('circle', { cx: px, cy: py, r: 6 * unit }), svgEl('text', { x: px + side * 12 * unit, y: ty, 'font-size': 16 * unit, 'text-anchor': left ? 'end' : 'start' }, p.label));
+  const dots = [];
+  const names = points.map((p) => ({ p, at: place(p.at) })).filter(({ at: [a, b] }) => a >= 0 && a <= width && b >= 0 && b <= height).sort((a, b) => a.at[1] - b.at[1]).map(({ p, at: [px, py] }) => {
+    const full = widthOf(p.label, 16 * k);
+    const room = { right: width - px - 17 * k, left: px - 17 * k };
+    const side = full <= room.right || room.right >= room.left ? 1 : -1;
+    // A name that fits on neither side is set a little smaller.
+    const size = 16 * k * Math.min(1, Math.max(0.78, (side > 0 ? room.right : room.left) / full));
+    const long = (full * size) / (16 * k) + 16 * k;
+    let ty = py;
+    for (const other of taken) if (Math.abs(other.px - px) < Math.max(long, other.long) && Math.abs(other.ty - ty) < 40 * k) ty = other.ty + 40 * k;
+    taken.push({ px, ty, long });
+    dots.push(svgEl('circle', { cx: px, cy: py, r: 6 * k }));
+    const moved = ty > py + 1;
+    if (moved) dots.push(svgEl('path', { d: `M${px} ${py}V${ty}H${px + side * 9 * k}` }));
+    // The link holds the name, and its point where the two stand side by side. It is the same element in every drawing, so
+    // that the focus of the keyboard has something to come back to.
+    const near = (moved ? 10 : -10) * k;
+    const a = links.get(p.url) ?? links.set(p.url, svgEl('a', { href: p.url })).get(p.url);
+    a.replaceChildren(svgEl('rect', { x: side > 0 ? px + near : px - long, y: ty - 12 * k, width: long - near, height: 24 * k }), svgEl('text', { x: px + side * 13 * k, y: ty + 5 * k, 'font-size': size, 'text-anchor': side > 0 ? 'start' : 'end' }, p.label));
+    return a;
   });
-  board.querySelector('svg').replaceWith(svgEl('svg', { viewBox: view.map((v) => v.toFixed(2)).join(' '), role: 'group', 'aria-label': S.label }, svgEl('g', { class: 'net', 'aria-hidden': 'true' }, ...net), ...marks));
+  const held = svg.contains(document.activeElement) ? document.activeElement : null;
+  for (const [key, value] of Object.entries({ viewBox: `0 0 ${width} ${height}`, role: 'group', 'aria-label': S.label })) svg.setAttribute(key, value);
+  svg.removeAttribute('aria-hidden');
+  svg.replaceChildren(svgEl('g', { class: 'net', 'aria-hidden': 'true' }, ...net), svgEl('g', { class: 'dots', 'aria-hidden': 'true' }, ...dots), ...names);
+  held?.focus({ preventScroll: true });
 }
 
 function move(dx, dy, zoom = 1) {
@@ -62,21 +85,23 @@ function readAddress() {
 }
 
 data = await getJson('/search/map.json');
+await document.fonts.load('700 16px "Charis SIL"').catch(() => undefined);
 if (!data?.frame) {
   status.textContent = S.failed;
+  // The empty frame keeps its room, so that the list below does not jump away under the eye of a reader.
   root.setAttribute('data-broken', '');
-  board.hidden = true;
 } else {
   const [w, s, e, n] = data.frame;
   const [a, b] = [project([n, w]), project([s, e])];
   whole = [a[0], a[1], b[0] - a[0], b[1] - a[1]];
   view = [...whole];
-  const button = (label, act) => { const x = el('button', { type: 'button' }, label); x.addEventListener('click', act); return x; };
-  board.append(svgEl('svg', {}), el('div', { class: 'moves' }, button(S.in, () => move(0, 0, 0.6)), button(S.out, () => move(0, 0, 1 / 0.6)), button(S.west, () => move(-0.25, 0)), button(S.east, () => move(0.25, 0)), button(S.north, () => move(0, -0.25)), button(S.south, () => move(0, 0.25)), button(S.whole, () => { view = [...whole]; draw(); })));
+  const acts = { in: () => move(0, 0, 0.6), out: () => move(0, 0, 1 / 0.6), west: () => move(-0.25, 0), east: () => move(0.25, 0), north: () => move(0, -0.25), south: () => move(0, 0.25), whole: () => { view = [...whole]; draw(); } };
+  for (const b of board.querySelectorAll('[data-move]')) b.addEventListener('click', acts[b.dataset.move]);
   readAddress();
   draw();
   for (const select of [direction, ring]) select.addEventListener('change', draw);
-  addEventListener('resize', draw);
+  let wide = board.clientWidth;
+  addEventListener('resize', () => { if (board.clientWidth !== wide) { wide = board.clientWidth; draw(); } });
   addEventListener('hashchange', () => { readAddress(); draw(); });
 }
 root.setAttribute('data-map-ready', '');

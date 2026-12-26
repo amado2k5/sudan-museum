@@ -8,7 +8,8 @@ import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl } from '#engine/site/kit/views.ts';
 import { hasPage } from '#engine/site/lib/floor.ts';
 import { frameOf, perspectives } from '#engine/site/lib/frames.ts';
-import { h, num, type Raw } from '#engine/site/lib/html.ts';
+import { SIGN } from '#engine/site/lib/honorific.ts';
+import { h, num, raw, type Raw } from '#engine/site/lib/html.ts';
 import { capital } from '#engine/site/lib/labels.ts';
 import { dataFiles, dataTermsLine, licenceName, textLicence } from '#engine/site/lib/licence.ts';
 import { origin } from '#engine/site/lib/meta.ts';
@@ -37,15 +38,19 @@ ${block('az', t('find.az'), h`<ul class="short wide">${LISTED.map((c) => h`<li><
 
 const mapped = (store: Store): R[] => ['place', 'monument'].flatMap((c) => store.byClass.get(c) ?? []).filter((r) => r.geo && !r.geop && r.kind !== 'state-of-sudan' && hasPage(store, r));
 
+const MOVES = ['in', 'out', 'west', 'east', 'north', 'south', 'whole'] as const;
+/** The empty frame of the map, in the shape of the land, so that the page keeps its room until the script draws. The numbers are those of map.js. */
+const frameOfMap = (f: readonly number[] | undefined): Raw => { const [w, s, e, n] = f ?? [21, 8, 39, 24]; const k = 40 * Math.cos((16 * Math.PI) / 180); return h`<svg viewBox="${[w! * k, -n! * 40, (e! - w!) * k, (n! - s!) * 40].map((v) => v.toFixed(2)).join(' ')}" aria-hidden="true"></svg>`; };
+
 export function mapPage(ctx: Ctx): void {
   const { store, config: c } = ctx;
   ctx.out.write('search/map.json', `${JSON.stringify({ v: 1, frame: c.map?.frame ?? null, points: mapped(store).map((r) => ({ url: r.url, label: r.label, at: r.geo, ...(r.area ? { area: slugOf(r.area) } : {}), ...(r.chapter ? { ring: slugOf(r.chapter) } : {}) })) })}\n`);
-  const S = words('map', ['many', 'one', 'manyAll', 'oneAll', 'none', 'failed', 'before', 'label', 'in', 'out', 'west', 'east', 'north', 'south', 'whole']);
+  const S = words('map', ['many', 'one', 'manyAll', 'oneAll', 'none', 'failed', 'before', 'label']);
   const sentence = t('map.sentence');
   const list = rings(store).filter((r) => r.id);
   ctx.page('/map/', frame(store, { url: '/map/', title: t('map.title'), desc: sentence, page: 'map', under: '/toward/', scripts: ['/assets/map.js'] }, h`${plate({ title: t('map.title'), lines: [lede(sentence)] })}
 <section class="block needs-script" aria-label="${t('map.title')}"><div class="choices"><p><label for="map-direction">${t('map.direction')}</label> <select id="map-direction"><option value="">${t('map.allDirections')}</option>${store.areas.map((a) => h`<option value="${slugOf(a.id)}">${capital(shortOf(a))}</option>`)}</select></p><p><label for="map-ring">${t('map.ring')}</label> <select id="map-ring"><option value="">${t('map.allRings')}</option>${list.map((r) => h`<option value="${r.slug}">${r.label}</option>`)}</select></p></div>
-<div id="map" data-fills="map" data-strings="${JSON.stringify(S)}"><p class="status" role="status">${t('map.before')}</p><div class="board"></div></div></section>
+<div id="map" data-fills="map" data-strings="${JSON.stringify(S)}"><p class="status" role="status">${t('map.before')}</p><div class="board">${frameOfMap(c.map?.frame)}<div class="moves">${MOVES.map((m) => h`<button type="button" data-move="${m}">${t(`map.${m}`)}</button>`)}</div></div></div></section>
 <section class="block"><p class="meta">${t('map.lines')}</p></section>
 ${block('places', t('map.list'), h`${store.areas.map((a, i) => { const at = (store.inArea.get(a.id) ?? []).filter((r) => r.cls === 'place'); return h`<h3 id="direction-${slugOf(a.id)}">${sign(i)}${a.label}</h3>${at.length ? rows(store, at.slice(0, 12)) : h`<p>${t('directions.none')}</p>`}`; })}<p class="all"><a href="/by-name/place/">${t('map.all')}</a></p>`)}
 ${ways([{ text: t('ways.directions'), href: '/toward/' }, { text: t('ways.rings'), href: '/ring/' }])}`), { family: 'map' });
@@ -96,6 +101,7 @@ ${block('others', t('about.others'), h`<ul class="short wide">${PAGES.filter((x)
 
   page('names', 'How the museum writes names and dates, and which words it leaves to others.',
     h`<h2>Names</h2><p>A page has the English name of its subject as its title. The names in other scripts that a source gives stand along the lower edge of the heading. Under “${t('rec.atAGlance')}” each form of a name stands with its language and its source.</p>
+<h2>The sign after the Prophet's name</h2><p>Where a page names the Prophet Muhammad for the first time, this sign follows his name: ${raw(SIGN)} A program sets it, on every page in the same way.</p>
 <h2>Dates</h2><p>Years are written with BCE and CE. From 622 CE on, the year of the Hijra stands beside the year. The museum computes it by the tabular calendar and says so. A date that a source gives only roughly keeps its “about”.</p>
 <h2>Names that the museum does not give</h2><p>This museum does not name armed groups of the modern period that an official list holds. It tells what was done, where, when and to whom.</p>
 <h2>Labels</h2><p>An account of a matter that is told in more than one way stands under one of these labels.</p>

@@ -61,7 +61,7 @@ async function find(words) {
   const q = words.trim();
   if (!q) { names.status.textContent = names.S.before; names.list.replaceChildren(); texts.box.hidden = true; root.setAttribute('data-answered', ''); return; }
   root.setAttribute('data-asked', '');
-  const found = await lookUp(q);
+  const found = await lookUp(q).catch(() => undefined);
   // A slower answer to an older question is dropped.
   if (mine !== run) return;
   paintNames(q, found);
