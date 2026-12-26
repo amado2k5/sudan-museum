@@ -43,9 +43,9 @@ then goes **round**: the same age, in the next direction.
 | A place | `/place/<slug>/` | A town, a village, a site, a cataract. |
 | An object | `/object/<slug>/` | The thing, where it was made or found, and where it is kept. |
 | A person, a state, a monument, an event, a work, a group | `/<class>/<slug>/` | Record pages. |
-| A language | `/tongue/<slug>/` | One language of the land and how it was and is written. |
+| A language | `/language/<slug>/` | One language of the land and how it was and is written. |
 
-Header words: **Rings**, **Directions**, **People**, **Things**, **Tongues**, and the search field. The footer has
+Header words: **Rings**, **Directions**, **People**, **Things**, **Languages**, and the search field. The footer has
 this museum's own words: "About The Confluence", "Sources and licences", "Open data".
 
 ## 4. Time: the rings

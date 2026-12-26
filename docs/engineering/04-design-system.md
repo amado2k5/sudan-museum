@@ -87,17 +87,17 @@ All faces are under the SIL Open Font License. The measured coverage is in the e
 `docs/engineering/notes/font-lab.md`. Font files are files of this repository, split by Unicode range and cut to the
 characters that the records use. No page fetches a font from another host.
 
-| Step | Size at 18 px base | Use |
+| Step | Size at 19 px base | Use |
 |---|---|---|
-| -1 | 15 px | notes, captions, the colophon or foot |
-| 0 | 18 px | running text |
-| 1 | 21.5 px | lead sentence, headings inside a block |
-| 2 | 26 px | heading of a block |
-| 3 | 31 px | heading of a page on a phone |
-| 4 | 37.5 px | heading of a page |
-| 5 | 45 px | the name of the museum on the home page |
+| -1 | 16 px | notes, captions, the colophon or foot |
+| 0 | 19 px | running text |
+| 1 | 23 px | lead sentence, headings inside a block |
+| 2 | 27.5 px | heading of a block |
+| 3 | 33 px | heading of a page on a phone |
+| 4 | 39.5 px | heading of a page |
+| 5 | 47.5 px | the name of the museum on the home page |
 
-- Scale 1.2. Line height 1.6 for running text, 1.2 for headings. Measure 66 characters at most.
+- Scale 1.2. Line height 1.65 for running text, 1.2 for headings. Measure 64 characters at most.
 - Interface text is 15 px at the least. Headings have weight 700; running text 400.
 - Sizes are set in `rem`, so a visitor's own text size is kept. Text can be enlarged to 200 % without loss, and the
   page reflows at 320 px width without sideways scrolling.
@@ -145,16 +145,16 @@ museum are in `schema/search.json`.
 
 ### 3.1 Addresses and words that are this museum's own
 
-- The museum's own structures: `/ring/<slug>/`, `/toward/<slug>/`, `/tongue/<slug>/`.
-- A class whose page stands at an own address: `period` at `/ring/<slug>/`; `area` at `/toward/<slug>/`; `topic:language` at `/tongue/<slug>/`. The class address redirects to it (engine decision E16).
+- The museum's own structures: `/ring/<slug>/`, `/toward/<slug>/`, `/language/<slug>/`.
+- A class whose page stands at an own address: `period` at `/ring/<slug>/`; `area` at `/toward/<slug>/`; `topic:language` at `/language/<slug>/`. The class address redirects to it (engine decision E16).
 - Lists by name stand under `/by-name/`, and the page that ties two records is `/meeting/`.
-- The header: Rings, Directions, People, Things, Tongues. The field in it says "Look for a name". The move words: Outward, Inward, Round.
+- The header: Rings, Directions, People, Things, Languages. The field in it says "Look for a name". The move words: Outward, Inward, Round.
 
 ## 4. Motion
 
 | Move | Time | Curve | What moves |
 |---|---|---|---|
-| round | 240 ms | `ease-in-out` | the same ring turns to the next direction |
+| round | 360 ms | `cubic-bezier(.4,0,.2,1)` | the same ring turns to the next direction |
 
 - These are the only movements of the museum. Nothing moves by itself: no carousel, no parallax, no film that starts
   alone.
