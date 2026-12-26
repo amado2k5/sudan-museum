@@ -26,18 +26,24 @@ function draw() {
   root.toggleAttribute('data-empty', !n);
   status.textContent = !n ? S.none : direction.value ? say(n === 1 ? S.one : S.many, n, direction.selectedOptions[0].textContent.toLowerCase()) : say(n === 1 ? S.oneAll : S.manyAll, n);
   const [x, y, w, h] = view;
-  const unit = w / whole[2];
+  // One pixel of the screen, so that a name has the same size on a phone and on a wide screen.
+  const unit = w / (board.clientWidth || whole[2]);
   const net = [];
   for (let lon = 16; lon <= 44; lon += 2) { const [a, b] = [project([4, lon]), project([28, lon])]; net.push(svgEl('path', { d: `M${a}L${b}` }), svgEl('text', { x: a[0] + 3 * unit, y: y + h - 5 * unit, 'font-size': 13 * unit }, `${lon}° E`)); }
   for (let lat = 4; lat <= 28; lat += 2) { const [a, b] = [project([lat, 16]), project([lat, 44])]; net.push(svgEl('path', { d: `M${a}L${b}` }), svgEl('text', { x: x + 4 * unit, y: a[1] - 4 * unit, 'font-size': 13 * unit }, `${lat}° N`)); }
-  // Two names on one spot would cover each other: the second stands below the first.
+  // Two names on one spot would cover each other: the second stands below the first, with a line to its point. A name that
+  // would run over the edge stands at the left of its point.
   const taken = [];
   const marks = points.map((p) => {
     const [px, py] = project(p.at);
+    const long = p.label.length * 9 * unit;
+    const left = px + 12 * unit + long > x + w;
     let ty = py + 5 * unit;
-    while (taken.some(([ox, oy]) => Math.abs(ox - px) < 190 * unit && Math.abs(oy - ty) < 19 * unit)) ty += 19 * unit;
+    for (const [ox, oy] of [...taken].sort((a, b) => a[1] - b[1])) if (Math.abs(ox - px) < 190 * unit && Math.abs(oy - ty) < 21 * unit) ty = oy + 21 * unit;
     taken.push([px, ty]);
-    return svgEl('a', { href: p.url }, svgEl('circle', { class: 'hit', cx: px, cy: py, r: 22 * unit }), svgEl('circle', { cx: px, cy: py, r: 6 * unit }), svgEl('text', { x: px + 12 * unit, y: ty, 'font-size': 17 * unit }, p.label));
+    const moved = ty > py + 6 * unit;
+    const side = left ? -1 : 1;
+    return svgEl('a', { href: p.url }, svgEl('circle', { class: 'hit', cx: px, cy: py, r: 22 * unit }), ...(moved ? [svgEl('path', { d: `M${px} ${py}V${ty - 5 * unit}H${px + side * 9 * unit}` })] : []), svgEl('circle', { cx: px, cy: py, r: 6 * unit }), svgEl('text', { x: px + side * 12 * unit, y: ty, 'font-size': 16 * unit, 'text-anchor': left ? 'end' : 'start' }, p.label));
   });
   board.querySelector('svg').replaceWith(svgEl('svg', { viewBox: view.map((v) => v.toFixed(2)).join(' '), role: 'group', 'aria-label': S.label }, svgEl('g', { class: 'net', 'aria-hidden': 'true' }, ...net), ...marks));
 }
@@ -70,6 +76,7 @@ if (!data?.frame) {
   readAddress();
   draw();
   for (const select of [direction, ring]) select.addEventListener('change', draw);
+  addEventListener('resize', draw);
   addEventListener('hashchange', () => { readAddress(); draw(); });
 }
 root.setAttribute('data-map-ready', '');
