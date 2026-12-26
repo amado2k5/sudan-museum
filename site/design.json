@@ -1,0 +1,181 @@
+{
+  "museum": "sudan",
+  "name": "The Confluence",
+  "title": "<page> · The Confluence",
+  "header": [
+    "Rings",
+    "Directions",
+    "People",
+    "Things",
+    "Tongues"
+  ],
+  "moves": [
+    "Outward",
+    "Inward",
+    "Round"
+  ],
+  "own": [
+    "/ring/<age>/",
+    "/toward/<direction>/"
+  ],
+  "standsFor": {
+    "period": "/ring/<slug>/",
+    "area": "/toward/<slug>/"
+  },
+  "faces": {
+    "reading": "Charis SIL",
+    "interface": "Andika",
+    "arabic": [
+      "Harmattan"
+    ]
+  },
+  "type": {
+    "base": 18,
+    "scale": 1.2,
+    "measure": 66,
+    "leading": 1.6,
+    "interfaceSize": 15,
+    "headingWeight": 700
+  },
+  "radius": {
+    "control": 999,
+    "panel": 20,
+    "figure": 12
+  },
+  "layout": {
+    "kind": "band and panels",
+    "column": 44,
+    "margin": "a black band on top; the coil of rings beside the text from 1024 px up, above it below that"
+  },
+  "texture": [
+    "the coil of a tabaq as rings, drawn as SVG by the build"
+  ],
+  "motion": {
+    "round": {
+      "ms": 240,
+      "easing": "ease-in-out",
+      "what": "the same ring turns to the next direction"
+    }
+  },
+  "reducedMotion": "every movement is replaced by an immediate change",
+  "themes": {
+    "light": {
+      "ground": "#F1E3BC",
+      "link": "#6A1E47",
+      "surfaces": [
+        {
+          "name": "ground",
+          "ground": "#F1E3BC",
+          "text": [
+            "#1C1A17",
+            "#4D463A",
+            "#6A1E47",
+            "#4A3A6E",
+            "#904208",
+            "#2A6234"
+          ],
+          "ui": [
+            "#776B48",
+            "#6A1E47"
+          ]
+        },
+        {
+          "name": "ground2",
+          "ground": "#E6D5A6",
+          "text": [
+            "#1C1A17",
+            "#4D463A",
+            "#6A1E47",
+            "#4A3A6E",
+            "#904208",
+            "#2A6234"
+          ],
+          "ui": [
+            "#6A1E47"
+          ]
+        },
+        {
+          "name": "accent",
+          "ground": "#14110F",
+          "text": [
+            "#F1E3BC"
+          ],
+          "ui": []
+        }
+      ],
+      "tokens": {
+        "ground": "#F1E3BC",
+        "ground2": "#E6D5A6",
+        "ink": "#1C1A17",
+        "ink2": "#4D463A",
+        "rule": "#776B48",
+        "link": "#6A1E47",
+        "visited": "#4A3A6E",
+        "accent": "#14110F",
+        "onAccent": "#F1E3BC",
+        "focus": "#6A1E47",
+        "dyeOrange": "#904208",
+        "dyeGreen": "#2A6234"
+      }
+    },
+    "dark": {
+      "ground": "#121826",
+      "link": "#EBA9CB",
+      "surfaces": [
+        {
+          "name": "ground",
+          "ground": "#121826",
+          "text": [
+            "#F1E6C6",
+            "#BFB594",
+            "#EBA9CB",
+            "#C3B6EE",
+            "#F0A35A",
+            "#86C993"
+          ],
+          "ui": [
+            "#77819C",
+            "#EBA9CB"
+          ]
+        },
+        {
+          "name": "ground2",
+          "ground": "#1B2334",
+          "text": [
+            "#F1E6C6",
+            "#BFB594",
+            "#EBA9CB",
+            "#C3B6EE",
+            "#F0A35A",
+            "#86C993"
+          ],
+          "ui": [
+            "#EBA9CB"
+          ]
+        },
+        {
+          "name": "accent",
+          "ground": "#070A11",
+          "text": [
+            "#F1E6C6"
+          ],
+          "ui": []
+        }
+      ],
+      "tokens": {
+        "ground": "#121826",
+        "ground2": "#1B2334",
+        "ink": "#F1E6C6",
+        "ink2": "#BFB594",
+        "rule": "#77819C",
+        "link": "#EBA9CB",
+        "visited": "#C3B6EE",
+        "accent": "#070A11",
+        "onAccent": "#F1E6C6",
+        "focus": "#EBA9CB",
+        "dyeOrange": "#F0A35A",
+        "dyeGreen": "#86C993"
+      }
+    }
+  }
+}
