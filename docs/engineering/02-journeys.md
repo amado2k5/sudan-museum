@@ -6,8 +6,8 @@ which controls they use and what they leave with. It follows from `01-concept.md
 `03-information-architecture.md`. Where an example needs a place, it uses Old Dongola and the kingdom of Makuria,
 the thin slice of the concept.
 
-Signs used here: `<ring>` is the slug of a ring, `<direction>` is one of `north`, `east`, `centre`, `south`, `west`,
-and `<n>` is a number that the build reads from the data.
+Signs used here: `<ring>` is the slug of a ring, `<direction>` is one of `north`, `east`, `between-the-niles`,
+`south`, `west`, and `<n>` is a number that the build reads from the data.
 
 ## 1. Where visitors arrive
 
@@ -17,9 +17,9 @@ The museum has three doors. Each first screen answers one question: where am I o
 
 - The black band with the name "The Confluence", the words **Rings**, **Directions**, **People**, **Things**,
   **Languages**, and the field.
-- One sentence: "Two Niles meet at Khartoum. From that point this museum tells the land in every direction."
+- One sentence: "Two Niles meet at Khartoum. Start there, and go in any direction: each has a history of its own."
 - The field "Look for a name" with the button "Find".
-- The coil: the rings from the first people at its centre to the Republic at its rim. Each ring is a link with its
+- The coil: the rings from the first people, innermost, to the Republic at its rim. Each ring is a link with its
   name, its years and the number of records in it.
 
 ### 1.2 A record page, reached from a search engine
@@ -28,7 +28,7 @@ Most visitors arrive here and have never seen the coil. The first screen therefo
 
 - the ring line: "Ring: The Christian kingdoms: Nobadia, Makuria, Alwa. Direction: North." Both names are links;
 - the name of the thing, and round the rim of the heading its names in other scripts, where a source gives them;
-- on a place, the line of direction and distance: "From the meeting of the Niles: <n> km, <bearing>.";
+- on a place, the line **From here**: "Direction: North. Nearest place: <place>, <n> km, <bearing>.";
 - one plain sentence that says what the thing is.
 
 The visitor needs nothing from the home page to understand this page. The last block of the page offers **Outward**,
@@ -51,21 +51,22 @@ The visitor needs nothing from the home page to understand this page. The last b
 
 **Who.** A child who reads English simply and likes pictures. **Arrives** at `/`, on a tablet at home.
 
-1. `/`: looks at the coil. Taps the ring at the centre, "The first people and the first potters".
+1. `/`: looks at the coil. Taps the innermost ring, "The first people and the first potters".
 2. `/ring/<ring>/`: sees one picture, one sentence and the five directions. Taps **Outward**.
-3. `/ring/<ring>/`: is now one ring further from the centre, at "Kerma and its neighbours". Taps "Toward the north
-   in this ring".
+3. `/ring/<ring>/`: is now one ring further out, at "Before Kerma: the A-Group and its neighbours". Taps "Toward the
+   north in this ring".
 4. `/ring/<ring>/north/`: sees the things of that ring in the north. Taps the name of an object.
-5. `/object/<slug>/`: sees the whole object, uncut, and the line "From here. Kept in <holder>, <city>." Taps
+5. `/object/<slug>/`: sees the whole object, uncut, and the line "In the care of <holder>, <city>." Taps
    **Outward** in the last block.
 6. `/object/<slug>/` or another record: the next thing in time in the same direction. Taps the ring's name in the
    ring line to come back to the ring.
 
-**Leaves with** one idea: time winds outwards from the centre, and the same time looks different in each direction.
+**Leaves with** one idea: time winds outwards, ring after ring, and the same time looks different in each direction.
 
 **What could stop them.** Long text: each page opens with one plain sentence. Getting lost: the ring line stands at
 the top of every page. A painful page: rings and directions show no picture from a record under a frame, and its row
-carries the plain words "A quiet page" so that nobody opens it by surprise.
+carries the plain words "A quiet page" so that nobody opens it by surprise. **Outward**, **Inward** and **Round**
+carry the same words when they lead to one.
 
 ### 2.2 A school student with homework
 
@@ -74,8 +75,8 @@ from a search engine, on a phone.
 
 1. `/state/makuria/`: reads the opening sentence and the ring line. Reads the account, with its numbered sources.
 2. `/state/makuria/`: taps a source number. The page moves to that row of its list of sources.
-3. `/state/makuria/`: goes to "Seats", where each seat has its direction and distance, and taps Old Dongola.
-4. `/place/old-dongola/`: reads the line of direction and distance and the block "Ring by ring".
+3. `/state/makuria/`: goes to "Seats", where each seat has its direction, and taps Old Dongola.
+4. `/place/old-dongola/`: reads the line **From here** and the block "Ring by ring".
 5. `/place/old-dongola/`: taps the ring's name in the ring line.
 6. `/ring/<ring>/`: reads what stood in the other directions in the same age, and taps **Round**.
 7. `/place/old-dongola/#cite`: comes back with the browser's own button and copies the citation line.
@@ -94,8 +95,8 @@ so they are copied with it.
 1. `/ring/`: chooses a ring from the list with its years.
 2. `/ring/<ring>/`: shows the class the five directions, each with equal space. Asks: what stood in the east while
    this stood in the north?
-3. `/ring/<ring>/north/`: opens one direction. Uses **Round** to go to the east, the centre, the south and the west
-   in the same ring.
+3. `/ring/<ring>/north/`: opens one direction. Uses **Round** to go to the east, the land between the Niles, the
+   south and the west in the same ring.
 4. `/ring/<ring>/<direction>/`: when no record is held there, reads aloud the sentence that says so. An empty
    direction is a fact about this museum, not about the past.
 5. `/ring/<ring>/`: goes back by the ring line and opens a small coil from "Small coils of this ring".
@@ -136,7 +137,7 @@ so, and every record carries its own connections in its page.
 
 1. `/`: types "Old Dongola" into "Look for a name" and presses "Find".
 2. `/search/?q=`: taps the first result.
-3. `/place/old-dongola/`: reads the direction and the distance, the opening sentence, and "Monuments here".
+3. `/place/old-dongola/`: reads the direction and the nearest neighbour, the opening sentence, and "Monuments here".
 4. `/monument/<slug>/`: reads what stands there and from which ring, and reads "Near here" with distances.
 5. `/place/old-dongola/`: goes back and reads "From here, kept elsewhere": the things found there and where each one
    is kept.
@@ -156,8 +157,8 @@ says that the sources do not agree.
 1. `/`: types the village's name as the family says it, and presses "Find".
 2. `/search/?q=`: sees no exact name, and reads "Names that sound like it". Each row gives the locality and the
    state, so that places with one name can be told apart.
-3. `/place/<a village>/`: finds the village with its own page: its direction and its distance, its names in each
-   script, and the unit that holds it.
+3. `/place/<a village>/`: finds the village with its own page: its direction and its nearest neighbour, its names in
+   each script, and the unit that holds it.
 4. `/place/<a village>/`: taps the name of its direction in the ring line.
 5. `/toward/<direction>/`: reads the peoples, the languages and the places of that direction, ring by ring.
 6. `/group/<slug>/`: opens their own people and reads the account that the community gives of itself.
@@ -197,7 +198,7 @@ from a search engine, or at `/`.
 
 1. `/`: types the name into "Look for a name" and presses "Find".
 2. `/search/?q=`: chooses the place by its locality and state.
-3. `/place/<a village>/`: reads "From the meeting of the Niles: <n> km, <bearing>."
+3. `/place/<a village>/`: reads "Direction: <direction>. Nearest place: <place>, <n> km, <bearing>."
 4. `/place/<a village>/#ring-by-ring`: reads what the records tie to this place in each ring. Rings without a record
    are named in one sentence and not drawn as empty boxes.
 5. `/place/<a village>/`: reads "Near here" and opens a neighbour.
@@ -243,8 +244,9 @@ The journey is the one of a visitor who looks for a place: `/`, the field, `/sea
 
 - **Stays:** everything. The straw theme is readable with weak contrast, because all text meets the measured
   contrast of `04-design-system.md`.
-- **Changes:** a ring shows its five directions with equal space. In a small coil each turn begins at the top of the
-  screen when the visitor uses **Outward**.
+- **Changes:** the layout is that of a laptop, with the running text one step larger. A ring shows its five
+  directions with equal space. In a small coil each turn begins at the top of the screen when the visitor uses
+  **Outward**.
 - **Absent:** a separate mode for classes. The same address serves the class and the student at home.
 
 ### 3.5 On a large TV from three metres with a remote control
@@ -320,7 +322,9 @@ feeling. It gives no verdict. Where a court has given one, the page reports it a
 
 The page about the National Museum in Khartoum follows the same order. The museum's own voice uses only the wordings
 of the frames: "the war in Sudan since 15 April 2023", "the army", and "a paramilitary force that the state created
-in 2013 and joined to its forces by law in 2017". Where another page meets an armed group that it does not name, it
+in 2013 and joined to its forces by law in 2017". It tells the acts of both the army and the paramilitary force, each
+as the UN document states it: the looting while the paramilitary force held that part of the city, and the damage by
+shelling and air strikes of both sides. Where another page meets an armed group that it does not name, it
 writes "an armed group". The museum explains this in one public sentence, word for word from the frames: "This
 museum does not name armed groups of the modern period that an official list holds. It tells what was done, where,
 when and to whom."
@@ -382,14 +386,15 @@ links outward to sources that continue. No sister museum of South Sudan exists, 
   `/search/?q=`, when the form is sent; it is used for nothing else, and nobody is followed from page to page. The
   two names chosen on `/meeting/` go to the museum's own connections service, and the page says so beside the
   button.
-- **No AI at run time.** Every page is made before the visit.
-- **No permission** to use the device's position. A place says its distance from the meeting of the Niles, not from
+- **No AI at run time.** Every page is made before the visit. "How it was made" says that AI agents built the museum
+  under the direction of the founder of islam.museum.
+- **No permission** to use the device's position. A place says its distance from its nearest neighbour, not from
   the visitor.
 - **No dead end.** Every page ends with a way on, in this museum's own form:
 
 | Page | How it ends |
 |---|---|
-| A record | **Outward** and **Inward** to its neighbours in time, **Round** to the same ring in the next direction |
+| A record | **Outward** and **Inward** to its neighbours in time, **Round** to the same ring in the next direction; a link to a quiet page says "A quiet page" |
 | A ring in one direction | **Round** both ways, **Outward** and **Inward** |
 | A ring | **Outward** and **Inward**, and **Round** beginning in the north |
 | A direction | **Round** to the next direction and to the one before |
