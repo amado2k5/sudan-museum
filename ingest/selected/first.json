@@ -1,0 +1,2400 @@
+{
+ "v": 1,
+ "about": "The first records of The Confluence: Old Dongola, the kingdom of Makuria with seven of its kings, five buildings, four events, three letters from Qasr Ibrim, a chronicle and a language, and the two kingdoms beside Makuria. Each was written from single pages that were opened to cite a fact; the harvest of Sudan has not started.",
+ "by": "Claude Opus 5.6",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "place/northern-state",
+   "kind": "state-of-sudan",
+   "label": "Northern State",
+   "imp": 2,
+   "names": [
+    {
+     "t": "الولاية الشمالية",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A state of Sudan. Its capital is Dongola, and Old Dongola lies in it.",
+   "geo": [
+    17.62306,
+    29.42111
+   ],
+   "geop": "approx",
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "x": {
+    "unit": "northern",
+    "s": {
+     "desc": [
+      1,
+      2
+     ],
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q310118",
+     "line": "wikidata/Q310118.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q310118.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Dongola.html",
+     "loc": "the article Dongola, revision 1384636249"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Old_Dongola.html",
+     "loc": "the article Old Dongola, revision 1391552323"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "place/old-dongola",
+   "kind": "ancient-city",
+   "label": "Old Dongola",
+   "imp": 1,
+   "names": [
+    {
+     "t": "ⲧⲩⲛⲅⲩⲗ",
+     "lang": "onw",
+     "s": 1,
+     "type": "native"
+    },
+    {
+     "t": "Tungul",
+     "lang": "onw-Latn",
+     "s": 1
+    },
+    {
+     "t": "ⲧⲟⲩⲅⲅⲟⲩⲗ",
+     "lang": "onw",
+     "s": 2,
+     "type": "native"
+    },
+    {
+     "t": "دنقلا العجوز",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Dunqulā al-ʿAjūz",
+     "lang": "ar-Latn",
+     "s": 1
+    }
+   ],
+   "desc": "A deserted town on the east bank of the Nile. It was the seat of the kings of Makuria until the fourteenth century.",
+   "geo": [
+    18.223056,
+    30.743889
+   ],
+   "facts": [
+    {
+     "k": "state of the site",
+     "v": "in ruins",
+     "s": 1
+    },
+    {
+     "k": "size of the site",
+     "v": "about 200 hectares",
+     "s": 1
+    },
+    {
+     "k": "excavated since",
+     "v": "1964, by a Polish expedition",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "located_in",
+     "place/northern-state",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": [
+      1,
+      2
+     ],
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q433112",
+     "line": "wikidata/Q433112.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q433112.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Old_Dongola.html",
+     "loc": "the article Old Dongola, revision 1391552323"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Makuria.html",
+     "loc": "the article Makuria, revision 1392667214"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "place/dongola",
+   "kind": "city",
+   "label": "Dongola",
+   "imp": 2,
+   "names": [
+    {
+     "t": "دنقلا",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "New Dongola",
+     "lang": "en",
+     "s": 1
+    },
+    {
+     "t": "Urdu",
+     "lang": "en",
+     "s": 1
+    }
+   ],
+   "desc": "The capital of Northern State, on the west side of the Nile, about 80 kilometres downstream of Old Dongola.",
+   "geo": [
+    19.176944,
+    30.483889
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "located_in",
+     "place/northern-state",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q821321",
+     "line": "wikidata/Q821321.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q821321.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Dongola.html",
+     "loc": "the article Dongola, revision 1384636249"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "place/banganarti",
+   "kind": "village",
+   "label": "Banganarti",
+   "imp": 2,
+   "names": [
+    {
+     "t": "Bángànarti",
+     "lang": "en",
+     "s": 1
+    }
+   ],
+   "desc": "A village on the Nile near Old Dongola. A large medieval church, to which pilgrims came, stands in ruins beside it.",
+   "geo": [
+    18.166679,
+    30.784942
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q806461",
+     "line": "wikidata/Q806461.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q806461.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Banganarti.html",
+     "loc": "the article Banganarti, revision 1374981045"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "place/qasr-ibrim",
+   "kind": "ancient-place",
+   "label": "Qasr Ibrim",
+   "imp": 2,
+   "names": [
+    {
+     "t": "قصر إبريم",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A fortified town of Lower Nubia, in Egypt today. The eparch, who governed the north for the king of Makuria, had his seat here.",
+   "geo": [
+    22.650194,
+    31.991528
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": [
+      1,
+      2
+     ],
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q2121453",
+     "line": "wikidata/Q2121453.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q2121453.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Qasr_Ibrim.html",
+     "loc": "the article Qasr Ibrim, revision 1391553850"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Nobatia.html",
+     "loc": "the article Nobatia, revision 1374818235"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "state/makuria",
+   "kind": "kingdom",
+   "label": "Makuria",
+   "imp": 1,
+   "names": [
+    {
+     "t": "Μακουρία",
+     "lang": "grc",
+     "s": 1,
+     "type": "native"
+    },
+    {
+     "t": "ⲇⲱⲧⲁⲩⲟ",
+     "lang": "onw",
+     "s": 1,
+     "type": "native"
+    },
+    {
+     "t": "Dotawo",
+     "lang": "onw-Latn",
+     "s": 1
+    },
+    {
+     "t": "المقرة",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "al-Muqurra",
+     "lang": "ar-Latn",
+     "s": 2
+    }
+   ],
+   "desc": "A medieval kingdom of Nubia on the Nile, with its seat at Dongola. It was Christian from the middle of the sixth century.",
+   "start": {
+    "y": 500,
+    "p": "century",
+    "s": 0,
+    "note": "the fifth century"
+   },
+   "end": {
+    "y": 1463,
+    "p": "circa",
+    "s": 1,
+    "note": "the year of its last known king"
+   },
+   "facts": [
+    {
+     "k": "last known king",
+     "v": "Joel, named in 1463",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "seat_at",
+     "place/old-dongola",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q829356",
+     "line": "wikidata/Q829356.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q829356.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Makuria.html",
+     "loc": "the article Makuria, revision 1392667214"
+    },
+    {
+     "id": "source/khan-arabic-documents-2024",
+     "line": "archive/khan-2024.txt",
+     "loc": "printed page 4, table 1"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "state/nobadia",
+   "kind": "kingdom",
+   "label": "Nobadia",
+   "imp": 2,
+   "names": [
+    {
+     "t": "Νοβαδία",
+     "lang": "grc",
+     "s": 1,
+     "type": "native"
+    },
+    {
+     "t": "al-Maris",
+     "lang": "ar-Latn",
+     "s": 2
+    },
+    {
+     "t": "Nobatia",
+     "lang": "en",
+     "s": 1
+    }
+   ],
+   "desc": "A kingdom of Lower Nubia that became Christian in 543. It was joined to Makuria by 707 at the latest.",
+   "start": {
+    "y": 400,
+    "p": "circa",
+    "s": 1
+   },
+   "end": {
+    "y": 707,
+    "p": "circa",
+    "s": 1,
+    "note": "at the latest"
+   },
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q568523",
+     "line": "wikidata/Q568523.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q568523.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Nobatia.html",
+     "loc": "the article Nobatia, revision 1374818235"
+    },
+    {
+     "id": "source/khan-arabic-documents-2024",
+     "line": "archive/khan-2024.txt",
+     "loc": "printed page 4, table 1"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "state/alwa",
+   "kind": "kingdom",
+   "label": "Alwa",
+   "imp": 2,
+   "names": [
+    {
+     "t": "Alodia",
+     "lang": "en",
+     "s": 1
+    },
+    {
+     "t": "ʿAlwa",
+     "lang": "ar-Latn",
+     "s": 1
+    }
+   ],
+   "desc": "A medieval kingdom of Nubia with its seat at Soba. Its heartland was the Gezira, between the White Nile and the Blue Nile.",
+   "start": {
+    "y": 569,
+    "s": 1,
+    "note": "first named in a written source"
+   },
+   "end": {
+    "y": 1500,
+    "p": "circa",
+    "s": 1
+   },
+   "rel": [
+    [
+     "in_area",
+     "area/between-the-niles",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q449639",
+     "line": "wikidata/Q449639.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q449639.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Alodia.html",
+     "loc": "the article Alodia, revision 1389442622"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/qalidurut",
+   "kind": "person",
+   "label": "Qalidurut",
+   "imp": 2,
+   "names": [
+    {
+     "t": "Koleydozo",
+     "lang": "en",
+     "s": 2
+    },
+    {
+     "t": "Kalidurut",
+     "lang": "en",
+     "s": 0
+    }
+   ],
+   "desc": "A king of Makuria in the seventh century. Arabic writers name him as the king who made peace after the siege of Dongola.",
+   "facts": [
+    {
+     "k": "named in the year",
+     "v": "31 of the Hijra, 651 or 652",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "ruler_of",
+     "state/makuria",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "lived_in",
+     "place/old-dongola",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q103135597",
+     "line": "wikidata/Q103135597.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q103135597.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Qalidurut.html",
+     "loc": "the article Qalidurut, revision 1381288897"
+    },
+    {
+     "id": "source/burckhardt-nubia-1819",
+     "line": "archive/burckhardt-1819.txt",
+     "loc": "printed page 511"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/merkurios",
+   "kind": "person",
+   "label": "Merkurios",
+   "imp": 2,
+   "names": [
+    {
+     "t": "ⲙⲉⲣⲕⲟⲩⲣⲓⲟⲥ",
+     "lang": "onw",
+     "s": 1,
+     "type": "native"
+    },
+    {
+     "t": "Mercurius",
+     "lang": "en",
+     "s": 2
+    }
+   ],
+   "desc": "A king of Makuria around the year 700. The chronicle of the Coptic Church says that he was called the New Constantine.",
+   "rel": [
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "ruler_of",
+     "state/makuria",
+     {
+      "from": 697,
+      "to": 722,
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/old-dongola",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": [
+      1,
+      2
+     ],
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q888741",
+     "line": "wikidata/Q888741.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q888741.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Merkurios_of_Makuria.html",
+     "loc": "the article Merkurios of Makuria, revision 1372317854"
+    },
+    {
+     "id": "source/history-of-the-patriarchs-evetts",
+     "line": "tertullian/severus_hermopolis_hist_alex_patr_03_part3.htm",
+     "loc": "part 3, printed pages 140 and 141"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/kyriakos",
+   "kind": "person",
+   "label": "Kyriakos",
+   "imp": 3,
+   "names": [
+    {
+     "t": "Cyriacus",
+     "lang": "en",
+     "s": 2
+    }
+   ],
+   "desc": "A king of Makuria in the eighth century. The chronicle of the Coptic Church tells that he marched to Egypt when its governor held the patriarch in prison.",
+   "rel": [
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "ruler_of",
+     "state/makuria",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": [
+      1,
+      2
+     ],
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q1148493",
+     "line": "wikidata/Q1148493.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q1148493.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Kyriakos_of_Makuria.html",
+     "loc": "the article Kyriakos of Makuria, revision 1381441259"
+    },
+    {
+     "id": "source/history-of-the-patriarchs-evetts",
+     "line": "tertullian/severus_hermopolis_hist_alex_patr_03_part3.htm",
+     "loc": "part 3, printed pages 143 to 146"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/zacharias-iii",
+   "kind": "person",
+   "label": "Zacharias III",
+   "imp": 2,
+   "names": [
+    {
+     "t": "ⲍⲁⲭⲁⲣⲓⲁⲥ",
+     "lang": "onw",
+     "s": 1,
+     "type": "native"
+    },
+    {
+     "t": "Ζαχαρίας",
+     "lang": "grc",
+     "s": 1,
+     "type": "native"
+    }
+   ],
+   "desc": "A king of Makuria in the ninth century. He sent his son Georgios to the caliph.",
+   "rel": [
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "ruler_of",
+     "state/makuria",
+     {
+      "from": 820,
+      "to": 856,
+      "s": 1,
+      "note": "about; the years are disputed"
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q139495",
+     "line": "wikidata/Q139495.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q139495.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Zacharias_III_of_Makuria.html",
+     "loc": "the article Zacharias III of Makuria, revision 1391713030"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/georgios-i",
+   "kind": "person",
+   "label": "Georgios I",
+   "imp": 2,
+   "names": [
+    {
+     "t": "ⲅⲉⲱⲣⲅⲓⲟⲥ",
+     "lang": "onw",
+     "s": 1,
+     "type": "native"
+    },
+    {
+     "t": "Feyraky",
+     "lang": "en",
+     "s": 2
+    }
+   ],
+   "desc": "A king of Makuria in the ninth century. As a young man he travelled from Dongola to the court of the caliph.",
+   "start": {
+    "y": 815,
+    "p": "circa",
+    "s": 1
+   },
+   "end": {
+    "y": 887,
+    "p": "circa",
+    "s": 1
+   },
+   "rel": [
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "ruler_of",
+     "state/makuria",
+     {
+      "from": 856,
+      "to": 887,
+      "s": 1
+     }
+    ],
+    [
+     "child_of",
+     "person/zacharias-iii",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "born_in",
+     "place/old-dongola",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q1525584",
+     "line": "wikidata/Q1525584.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q1525584.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Georgios_I_of_Makuria.html",
+     "loc": "the article Georgios I of Makuria, revision 1371660282"
+    },
+    {
+     "id": "source/burckhardt-nubia-1819",
+     "line": "archive/burckhardt-1819.txt",
+     "loc": "printed page 513"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/moses-george",
+   "kind": "person",
+   "label": "Moses George",
+   "imp": 2,
+   "names": [
+    {
+     "t": "مويس",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "Moses Georgios",
+     "lang": "en",
+     "s": 0
+    }
+   ],
+   "desc": "A king of Makuria in the twelfth century. He probably ruled over Alwa too.",
+   "rel": [
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "ruler_of",
+     "state/makuria",
+     {
+      "from": 1155,
+      "to": 1190,
+      "s": 1,
+      "note": "until about 1190"
+     }
+    ],
+    [
+     "lived_in",
+     "place/old-dongola",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Makuria.html",
+     "loc": "the article Makuria, revision 1392667214"
+    },
+    {
+     "id": "source/khan-arabic-documents-2024",
+     "line": "archive/khan-2024.txt",
+     "loc": "printed pages 96 to 98"
+    },
+    {
+     "id": "source/khan-arabic-documents-2024",
+     "line": "archive/khan-2024.txt",
+     "loc": "document 21, printed page 414"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/abdallah-barshanbu",
+   "kind": "person",
+   "label": "Abdallah Barshanbu",
+   "imp": 2,
+   "desc": "The first Muslim king of Makuria. In 1317 he made the Throne Hall of Dongola a mosque.",
+   "rel": [
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "ruler_of",
+     "state/makuria",
+     {
+      "from": 1316,
+      "to": 1317,
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": [
+      0,
+      1
+     ]
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Makuria.html",
+     "loc": "the article Makuria, revision 1392667214"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Throne_Hall_of_Dongola.html",
+     "loc": "the article Throne Hall of Dongola, revision 1382961796"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "monument/throne-hall-of-dongola",
+   "kind": "palace",
+   "label": "Throne Hall of Dongola",
+   "imp": 1,
+   "names": [
+    {
+     "t": "قاعة العرش في دنقلا",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Mosque of Abdallah ibn Abi Sarh",
+     "lang": "en",
+     "s": 1
+    }
+   ],
+   "desc": "A brick building of two storeys on a rock above the Nile. The kings of Makuria received their guests here, and from 1317 to 1969 it was a mosque.",
+   "geo": [
+    18.224722,
+    30.745556
+   ],
+   "start": {
+    "y": 801,
+    "p": "century",
+    "s": 1,
+    "note": "the ninth century"
+   },
+   "facts": [
+    {
+     "k": "height",
+     "v": 12,
+     "u": "m",
+     "s": 1
+    },
+    {
+     "k": "length",
+     "v": 28,
+     "u": "m",
+     "s": 1
+    },
+    {
+     "k": "width",
+     "v": 18,
+     "u": "m",
+     "s": 1
+    },
+    {
+     "k": "made of",
+     "v": "mud brick, fired brick and sandstone",
+     "s": 1
+    },
+    {
+     "k": "mosque",
+     "v": "from 29 May 1317 to 1969",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "located_in",
+     "place/old-dongola",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "under_state",
+     "state/makuria",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q60752107",
+     "line": "wikidata/Q60752107.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q60752107.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Throne_Hall_of_Dongola.html",
+     "loc": "the article Throne Hall of Dongola, revision 1382961796"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "monument/church-of-the-granite-columns",
+   "kind": "church",
+   "label": "Church of the Granite Columns",
+   "imp": 2,
+   "desc": "A church of Old Dongola with sixteen columns of granite, built over an older church. It was perhaps the cathedral.",
+   "start": {
+    "y": 700,
+    "p": "circa",
+    "s": 0,
+    "note": "the end of the seventh century"
+   },
+   "facts": [
+    {
+     "k": "columns",
+     "v": 16,
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "located_in",
+     "place/old-dongola",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/makuria",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "follows",
+     "monument/old-church-of-dongola",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Old_Dongola.html",
+     "loc": "the article Old Dongola, revision 1391552323"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "monument/old-church-of-dongola",
+   "kind": "church",
+   "label": "Old Church of Dongola",
+   "imp": 2,
+   "desc": "A church that stood outside the walls of the town. It was destroyed in the middle of the seventh century and built again.",
+   "start": {
+    "y": 550,
+    "p": "circa",
+    "s": 1,
+    "note": "the middle of the sixth century"
+   },
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "located_in",
+     "place/old-dongola",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/makuria",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Old_Dongola.html",
+     "loc": "the article Old Dongola, revision 1391552323"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Makuria.html",
+     "loc": "the article Makuria, revision 1392667214"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "monument/cruciform-church-of-dongola",
+   "kind": "church",
+   "label": "Cruciform Church of Dongola",
+   "imp": 2,
+   "desc": "The largest building of the kingdom of Makuria, about 28 metres high. It was built after the journey of Georgios to Baghdad.",
+   "start": {
+    "y": 837,
+    "p": "circa",
+    "s": 0
+   },
+   "facts": [
+    {
+     "k": "height",
+     "v": "about 28 m",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "located_in",
+     "place/old-dongola",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/makuria",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Makuria.html",
+     "loc": "the article Makuria, revision 1392667214"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "monument/monastery-of-st-anthony",
+   "kind": "monastery",
+   "label": "Monastery of St Anthony",
+   "imp": 2,
+   "names": [
+    {
+     "t": "Kom H",
+     "lang": "en",
+     "s": 0
+    },
+    {
+     "t": "Monastery of the Holy Trinity",
+     "lang": "en",
+     "s": 0
+    }
+   ],
+   "desc": "A monastery about 1.5 kilometres north-east of the citadel of Old Dongola, with paintings and with texts in Greek, Coptic and Old Nubian.",
+   "facts": [
+    {
+     "k": "paintings",
+     "v": "about 100, from the eleventh to the thirteenth century",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "located_in",
+     "place/old-dongola",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/makuria",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Old_Dongola.html",
+     "loc": "the article Old Dongola, revision 1391552323"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "event/siege-of-dongola",
+   "kind": "siege",
+   "label": "Siege of Dongola",
+   "imp": 1,
+   "names": [
+    {
+     "t": "معركة دنقلا الثانية",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Second battle of Dongola",
+     "lang": "en",
+     "s": 0
+    }
+   ],
+   "desc": "An army from Egypt besieged the capital of Makuria in the year 31 of the Hijra. An agreement between the two sides followed.",
+   "start": {
+    "y": 652,
+    "s": 0
+   },
+   "facts": [
+    {
+     "k": "year of the Hijra",
+     "v": "31",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "occurred_at",
+     "place/old-dongola",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "had_participant",
+     "state/makuria",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "had_participant",
+     "person/qalidurut",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q7443083",
+     "line": "wikidata/Q7443083.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q7443083.json"
+    },
+    {
+     "id": "source/burckhardt-nubia-1819",
+     "line": "archive/burckhardt-1819.txt",
+     "loc": "printed page 511"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "event/baqt-and-church-of-old-dongola",
+   "kind": "treaty",
+   "label": "The baqt and the church of Old Dongola",
+   "imp": 1,
+   "names": [
+    {
+     "t": "معاهدة البقط",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Baqt",
+     "lang": "en",
+     "s": 0
+    }
+   ],
+   "desc": "The agreement between the rulers of Egypt and the Christian kingdom of Makuria after the siege of 652, as each tradition and as scholars tell it.",
+   "start": {
+    "y": 652,
+    "s": 1
+   },
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "occurred_at",
+     "place/old-dongola",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "had_participant",
+     "state/makuria",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "had_participant",
+     "person/qalidurut",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "follows",
+     "event/siege-of-dongola",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "frame": "coming-of-the-faiths",
+    "tensions": [
+     "what-the-baqt-was"
+    ],
+    "s": {
+     "desc": [
+      1,
+      0
+     ],
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q1283007",
+     "line": "wikidata/Q1283007.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q1283007.json"
+    },
+    {
+     "id": "source/burckhardt-nubia-1819",
+     "line": "archive/burckhardt-1819.txt",
+     "loc": "printed pages 511 and 512"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "event/journey-of-georgios-to-the-caliph",
+   "kind": "embassy",
+   "label": "Journey of Georgios to the caliph",
+   "imp": 2,
+   "desc": "The son of the king of Makuria travelled from Dongola by way of Egypt to Baghdad, and came home with gifts.",
+   "start": {
+    "y": 835,
+    "s": 0
+   },
+   "end": {
+    "y": 837,
+    "p": "circa",
+    "s": 0,
+    "note": "early in the year"
+   },
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "had_participant",
+     "person/georgios-i",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "had_participant",
+     "state/makuria",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "person/zacharias-iii",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Georgios_I_of_Makuria.html",
+     "loc": "the article Georgios I of Makuria, revision 1371660282"
+    },
+    {
+     "id": "source/history-of-the-patriarchs-evetts",
+     "line": "tertullian/severus_hermopolis_hist_alex_patr_04_part4.htm",
+     "loc": "part 4, printed pages 505 to 507"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "event/throne-hall-becomes-a-mosque",
+   "kind": "event",
+   "label": "The Throne Hall becomes a mosque",
+   "imp": 2,
+   "desc": "King Abdallah Barshanbu made the hall of the kings at Dongola a place of prayer. A marble inscription gives the day.",
+   "start": {
+    "y": 1317,
+    "m": 5,
+    "d": 29,
+    "s": 0
+   },
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "occurred_at",
+     "place/old-dongola",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "monument/throne-hall-of-dongola",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "had_participant",
+     "person/abdallah-barshanbu",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Throne_Hall_of_Dongola.html",
+     "loc": "the article Throne Hall of Dongola, revision 1382961796"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "object/letter-to-the-king-of-dongola",
+   "kind": "document",
+   "label": "Letter to the king of Dongola",
+   "imp": 1,
+   "start": {
+    "y": 758,
+    "s": 0
+   },
+   "facts": [
+    {
+     "k": "written on",
+     "v": "papyrus",
+     "s": 0
+    },
+    {
+     "k": "length",
+     "v": 264.5,
+     "u": "cm",
+     "s": 0
+    },
+    {
+     "k": "width",
+     "v": 53.5,
+     "u": "cm",
+     "s": 0
+    },
+    {
+     "k": "lines",
+     "v": 69,
+     "s": 0
+    },
+    {
+     "k": "year of the Hijra",
+     "v": "141",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "found_at",
+     "place/qasr-ibrim",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "state/makuria",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/khan-arabic-documents-2024",
+     "line": "archive/khan-2024.txt",
+     "loc": "printed page 19"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "object/letter-to-an-eparch-about-two-sons",
+   "kind": "document",
+   "label": "Letter to an eparch about two sons",
+   "imp": 2,
+   "facts": [
+    {
+     "k": "written on",
+     "v": "paper",
+     "s": 0
+    },
+    {
+     "k": "length",
+     "v": 51,
+     "u": "cm",
+     "s": 0
+    },
+    {
+     "k": "width",
+     "v": 17,
+     "u": "cm",
+     "s": 0
+    },
+    {
+     "k": "inventory number",
+     "v": "23973.48",
+     "s": 0
+    },
+    {
+     "k": "number in the edition",
+     "v": "21",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "found_at",
+     "place/qasr-ibrim",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "held_by",
+     "holder/museum-of-islamic-art-cairo",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "related_to",
+     "person/moses-george",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/khan-arabic-documents-2024",
+     "line": "archive/khan-2024.txt",
+     "loc": "document 21, printed pages 408 to 415"
+    },
+    {
+     "id": "source/khan-arabic-documents-2024",
+     "line": "archive/khan-2024.txt",
+     "loc": "printed pages 96 to 98"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "object/letter-to-the-eparch-uruwi",
+   "kind": "document",
+   "label": "Letter to the eparch Uruwi",
+   "imp": 2,
+   "facts": [
+    {
+     "k": "written on",
+     "v": "paper",
+     "s": 0
+    },
+    {
+     "k": "length",
+     "v": 28,
+     "u": "cm",
+     "s": 0
+    },
+    {
+     "k": "width",
+     "v": 19.5,
+     "u": "cm",
+     "s": 0
+    },
+    {
+     "k": "inventory number",
+     "v": "23973.66",
+     "s": 0
+    },
+    {
+     "k": "number in the edition",
+     "v": "1",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "found_at",
+     "place/qasr-ibrim",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "held_by",
+     "holder/museum-of-islamic-art-cairo",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "src": [
+    {
+     "id": "source/khan-arabic-documents-2024",
+     "line": "archive/khan-2024.txt",
+     "loc": "document 1, printed pages 291 to 294"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "work/history-of-the-patriarchs-of-alexandria",
+   "kind": "chronicle",
+   "label": "History of the Patriarchs of Alexandria",
+   "imp": 2,
+   "names": [
+    {
+     "t": "تاريخ البطاركة",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The chronicle of the Coptic Church. It tells of the kings and the bishops of Dongola where the patriarchs of Alexandria had to do with them.",
+   "rel": [
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "about",
+     "state/makuria",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "about",
+     "person/merkurios",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "about",
+     "person/kyriakos",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "about",
+     "event/journey-of-georgios-to-the-caliph",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": [
+      1,
+      2,
+      3
+     ],
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q2637685",
+     "line": "wikidata/Q2637685.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q2637685.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/History_of_the_Patriarchs_of_Alexandria.html",
+     "loc": "the article History of the Patriarchs of Alexandria, revision 1372238877"
+    },
+    {
+     "id": "source/history-of-the-patriarchs-evetts",
+     "line": "tertullian/severus_hermopolis_hist_alex_patr_03_part3.htm",
+     "loc": "part 3, printed pages 140 to 146"
+    },
+    {
+     "id": "source/history-of-the-patriarchs-evetts",
+     "line": "tertullian/severus_hermopolis_hist_alex_patr_04_part4.htm",
+     "loc": "part 4, printed pages 503 to 507"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  },
+  {
+   "id": "topic/old-nubian",
+   "kind": "language",
+   "label": "Old Nubian",
+   "imp": 1,
+   "names": [
+    {
+     "t": "النوبية القديمة",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Old Nobiin",
+     "lang": "en",
+     "s": 1
+    }
+   ],
+   "desc": "A language of medieval Nubia, written from the eighth to the fifteenth century in an alphabet made from the Coptic one.",
+   "start": {
+    "y": 701,
+    "p": "century",
+    "s": 1,
+    "note": "the eighth century"
+   },
+   "end": {
+    "y": 1500,
+    "p": "century",
+    "s": 1,
+    "note": "the fifteenth century"
+   },
+   "facts": [
+    {
+     "k": "letters of its own",
+     "v": "ⳡ, ⳣ, ⳟ",
+     "s": 1
+    },
+    {
+     "k": "language code",
+     "v": "onw",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/north",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/christian-kingdoms",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "state/makuria",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q2268",
+     "line": "wikidata/Q2268.json"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q2268.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Old_Nubian.html",
+     "loc": "the article Old Nubian, revision 1391355798"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "the directions and the rings of the museum",
+     "note": "The direction and the ring of a record are choices of the museum."
+    }
+   ]
+  }
+ ]
+}
