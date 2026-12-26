@@ -37,7 +37,7 @@ then goes **round**: the same age, in the next direction.
 
 | Part | Address | What it is |
 |---|---|---|
-| The coil (home) | `/` | The rings from the centre outwards, as a drawing and as a list, with the field "Find a town or a village". |
+| The coil (home) | `/` | The rings from the centre outwards, as a drawing and as a list, with the field "Look for a name". |
 | A ring | `/ring/<slug>/` | One age: what stood in each of the directions. |
 | A direction | `/toward/<slug>/` | One direction from the meeting of the Niles: its land, its peoples and languages, its places, ring by ring. |
 | A place | `/place/<slug>/` | A town, a village, a site, a cataract. |
