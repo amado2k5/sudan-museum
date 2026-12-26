@@ -23,8 +23,8 @@ choice is kept on the visitor's device and sent nowhere.
 
 | Token | Light | Dark |
 |---|---|---|
-| `ground` | `#F1E3BC` | `#121826` |
-| `ground2` | `#E6D5A6` | `#1B2334` |
+| `ground` | `#F1E3BC` | `#101E20` |
+| `ground2` | `#E6D5A6` | `#1A2B2D` |
 | `ink` | `#1C1A17` | `#F1E6C6` |
 | `ink2` | `#4D463A` | `#BFB594` |
 | `rule` | `#776B48` | `#77819C` |
@@ -62,21 +62,21 @@ in a style sheet that no surface lists.
 | light | ground2 | focus | `#6A1E47` | `#E6D5A6` | 7.64 | 3 |
 | light | accent | onAccent | `#F1E3BC` | `#14110F` | 14.73 | 4.5 |
 | light | accent | focus | `#F0AFCF` | `#14110F` | 10.51 | 3 |
-| dark | ground | ink | `#F1E6C6` | `#121826` | 14.25 | 4.5 |
-| dark | ground | ink2 | `#BFB594` | `#121826` | 8.66 | 4.5 |
-| dark | ground | link | `#EBA9CB` | `#121826` | 9.35 | 4.5 |
-| dark | ground | visited | `#C3B6EE` | `#121826` | 9.50 | 4.5 |
-| dark | ground | dyeOrange | `#F0A35A` | `#121826` | 8.52 | 4.5 |
-| dark | ground | dyeGreen | `#86C993` | `#121826` | 9.11 | 4.5 |
-| dark | ground | rule | `#77819C` | `#121826` | 4.56 | 3 |
-| dark | ground | focus | `#EBA9CB` | `#121826` | 9.35 | 3 |
-| dark | ground2 | ink | `#F1E6C6` | `#1B2334` | 12.62 | 4.5 |
-| dark | ground2 | ink2 | `#BFB594` | `#1B2334` | 7.67 | 4.5 |
-| dark | ground2 | link | `#EBA9CB` | `#1B2334` | 8.28 | 4.5 |
-| dark | ground2 | visited | `#C3B6EE` | `#1B2334` | 8.41 | 4.5 |
-| dark | ground2 | dyeOrange | `#F0A35A` | `#1B2334` | 7.55 | 4.5 |
-| dark | ground2 | dyeGreen | `#86C993` | `#1B2334` | 8.07 | 4.5 |
-| dark | ground2 | focus | `#EBA9CB` | `#1B2334` | 8.28 | 3 |
+| dark | ground | ink | `#F1E6C6` | `#101E20` | 13.73 | 4.5 |
+| dark | ground | ink2 | `#BFB594` | `#101E20` | 8.34 | 4.5 |
+| dark | ground | link | `#EBA9CB` | `#101E20` | 9.01 | 4.5 |
+| dark | ground | visited | `#C3B6EE` | `#101E20` | 9.15 | 4.5 |
+| dark | ground | dyeOrange | `#F0A35A` | `#101E20` | 8.21 | 4.5 |
+| dark | ground | dyeGreen | `#86C993` | `#101E20` | 8.78 | 4.5 |
+| dark | ground | rule | `#77819C` | `#101E20` | 4.40 | 3 |
+| dark | ground | focus | `#EBA9CB` | `#101E20` | 9.01 | 3 |
+| dark | ground2 | ink | `#F1E6C6` | `#1A2B2D` | 11.82 | 4.5 |
+| dark | ground2 | ink2 | `#BFB594` | `#1A2B2D` | 7.18 | 4.5 |
+| dark | ground2 | link | `#EBA9CB` | `#1A2B2D` | 7.76 | 4.5 |
+| dark | ground2 | visited | `#C3B6EE` | `#1A2B2D` | 7.88 | 4.5 |
+| dark | ground2 | dyeOrange | `#F0A35A` | `#1A2B2D` | 7.07 | 4.5 |
+| dark | ground2 | dyeGreen | `#86C993` | `#1A2B2D` | 7.56 | 4.5 |
+| dark | ground2 | focus | `#EBA9CB` | `#1A2B2D` | 7.76 | 3 |
 | dark | accent | onAccent | `#F1E6C6` | `#070A11` | 15.91 | 4.5 |
 | dark | accent | focus | `#EBA9CB` | `#070A11` | 10.44 | 3 |
 
@@ -184,7 +184,8 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - The caption that says where a thing is kept: "In the care of <holder>, <city>". It never has "From here." before
   it.
 - The footer has this museum's own words: "About The Confluence", "Sources and licences", "Open data".
-- The page on how this museum was made has the title "How it was made" and stands at `/about/method/`.
+- The page on how this museum was made has the title "Who built The Confluence, and how" and stands at
+  `/about/method/`.
 - The directions: north at `/toward/north/`; east at `/toward/east/`; the land between the Niles at
   `/toward/between-the-niles/`; south at `/toward/south/`; west at `/toward/west/`.
 - Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and
@@ -194,7 +195,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 | Move | Time | Curve | What moves |
 |---|---|---|---|
-| round | 360 ms | `cubic-bezier(.4,0,.2,1)` | the same ring turns to the next direction |
+| round | 420 ms | `cubic-bezier(.4,0,.2,1)` | the same ring turns to the next direction |
 
 - These are the only movements of the museum. Nothing moves by itself: no carousel, no parallax, no film that starts
   alone.

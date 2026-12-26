@@ -61,7 +61,7 @@ built pages.
 
 ## D5 · Colour
 
-**Decided.** Light ground `#F1E3BC`, dark ground `#121826`; links `#6A1E47` and `#EBA9CB`. After the comparison the
+**Decided.** Light ground `#F1E3BC`, dark ground `#101E20`; links `#6A1E47` and `#EBA9CB`. After the comparison the
 type numbers and the timing of "Round" were changed, because Turkey and Syria had the same. The grounds stayed.
 
 **Why.** Each colour is measured on the surface it stands on and meets WCAG 2.2 AA; the table is in
@@ -72,7 +72,7 @@ pass again.
 
 ## D6 · Motion
 
-**Decided.** The museum has one movement: the same ring turns to the next direction (360 ms). Nothing else moves,
+**Decided.** The museum has one movement: the same ring turns to the next direction (420 ms). Nothing else moves,
 and with reduced motion nothing moves.
 
 **Why.** A movement here says how the museum is travelled. More movement would be decoration, and would cost
@@ -134,3 +134,16 @@ touch what two museums shared are in `09-eight-designs-compared.md` in the engin
 
 **To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
 comparison to pass again.
+
+## D12 · Grounds that are this museum's own
+
+**Decided.** The river night is a green-black, `#101E20`, with `#1A2B2D` as its second ground. They were `#121826`
+and `#1B2334`, which stood near the dark grounds of Morocco's museum.
+
+**Why.** The check of the designs against each other (`fingerprint`) now measures grounds and second grounds of the
+eight museums and of Egypt and Morocco with one measure (CIEDE2000), and no two of the same role may stand nearer
+than 3.5. The values that stood nearer were moved, each inside its own material. Every colour on them still meets
+AA.
+
+**To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
+engine against the other seven.

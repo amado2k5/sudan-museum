@@ -386,7 +386,7 @@ links outward to sources that continue. No sister museum of South Sudan exists, 
   `/search/?q=`, when the form is sent; it is used for nothing else, and nobody is followed from page to page. The
   two names chosen on `/meeting/` go to the museum's own connections service, and the page says so beside the
   button.
-- **No AI at run time.** Every page is made before the visit. "How it was made" says that AI agents built the museum
+- **No AI at run time.** Every page is made before the visit. "Who built The Confluence, and how" says that AI agents built the museum
   under the direction of the founder of islam.museum.
 - **No permission** to use the device's position. A place says its distance from its nearest neighbour, not from
   the visitor.

@@ -878,7 +878,7 @@ words are whole without the colours. No place is measured from Khartoum or from 
 | Address | Title | What it holds, in order |
 |---|---|---|
 | `/about/` | About The Confluence | The idea; what the museum holds; the other pages; how to report a mistake |
-| `/about/method/` | How it was made | Who built the museum, records, sources, what programs check, the second reader |
+| `/about/method/` | Who built The Confluence, and how | Who built the museum, records, sources, what programs check, the second reader |
 | `/about/names/` | Names, dates and words | Order of names, calendars, labels, the public sentence |
 | `/about/sources/` | Sources and licences | Every source with its licence; the licence of the texts; pictures |
 | `/about/data/` | Open data | The files, their size and their terms |
