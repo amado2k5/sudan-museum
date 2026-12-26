@@ -94,14 +94,15 @@ editorial method's (section 4).
 
 ## D8 · Names of armed parties
 
-**Decided.** For the war since 2023 the museum says "the army" and "a paramilitary force that the state created in
-2013 and joined to its forces by law in 2017". Whether the force may be named is a question to the founder. The
-Islamist movement of 1989 and its chief thinker are not named and have no record until he answers.
+**Decided.** For the war since 2023 the museum names both sides: the army, and the Rapid Support Forces, "a
+paramilitary force that the state created in 2013 and joined to its forces by law in 2017". The Islamist movement of
+1989 and its chief thinker are not named, and that person has no record. The founder decided both on 26 December
+2026.
 
-**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
-put to the founder stays out until he answers.
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). The founder decided the
+open names on 26 December 2026; `05-editorial-frames.md` records each one.
 
-**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+**To reverse.** A decision of the founder; then one line in `05-editorial-frames.md`.
 
 ## D9 · Plain words in titles
 

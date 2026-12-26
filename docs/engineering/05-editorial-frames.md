@@ -58,20 +58,22 @@ ever: burials of Kerma and the naturally preserved bodies of the desert are told
 - islam.museum's list holds the Sudanese chapter of an international movement, in three forms of its name. The
   movement that stood with the officers of 1989, and the parties that came from it, are not named in this museum.
   The page writes "the government of Omar al-Bashir" and "an Islamist movement".
-- The chief thinker of that movement cannot be told without it. No record of him is written until the founder
-  answers.
+- The chief thinker of that movement cannot be told without it. The founder decided on 26 December 2026: neither
+  the movement nor its chief thinker is named, and no record of that person is written.
 - A leader of a listed organisation lived in Khartoum in the 1990s. It is left out. The strike on the al-Shifa
   factory in 1998 is told as an act of the United States, "after attacks by an armed group on two of its embassies".
 - An armed group from Uganda that fought in the south before 2011 is on official lists: "an armed group".
 - **The naming test** (the method, section 6). The movement that signed the agreement of 2005 became a government
   and is named. The paramilitary force of the war since 2023 was a force of the state by law, and no list that
-  islam.museum's rule names holds it today, so the test would allow its name. It stays unnamed until the founder has
-  seen the sentences, because its status may change while the war goes on.
+  islam.museum's rule names holds it today, so the test allows its name. The founder decided on 26 December 2026
+  that it is named: the Rapid Support Forces. The army is named too, so both sides of the war are named alike.
+  If a list that islam.museum's rule names takes the force up, the name goes, and "a paramilitary force" stands
+  in its place.
 - The armed movements of Darfur signed agreements with the state in 2006, 2011 and 2020. A page on an agreement
   names its signatories. Other pages write "armed movements of Darfur".
 - A source whose title or address names a listed organisation is not cited.
 
-## 4. Sentences that the founder sees before phase B writes
+## 4. The sentences that phase B writes, as the founder decided them
 
 These are the forms. The figures and their sources are filled in from cited UN documents.
 
@@ -81,28 +83,27 @@ These are the forms. The figures and their sources are filled in from cited UN d
    villages of the Fur, the Masalit and the Zaghawa. The United Nations estimated <number> dead by <year>
    (<document>). The International Commission of Inquiry found in 2005 that <finding>. The International Criminal
    Court issued warrants for <charges> (<documents>)."
-3. "On 15 April 2023 fighting began in Khartoum between the army and a paramilitary force that the state had created
-   in 2013 and joined to its forces by law in 2017."
+3. "On 15 April 2023 fighting began in Khartoum between the army and the Rapid Support Forces, a paramilitary force
+   that the state had created in 2013 and joined to its forces by law in 2017."
 4. "By <date>, <number> people had left their homes, <number> of them for other countries (<UN agency>,
    <document>)."
 5. "In <month and year> the UN's food security classification found famine in <place> (<document>)."
-6. "The UN fact-finding mission found that both the army and the paramilitary force <finding>, and it named acts by
+6. "The UN fact-finding mission found that both the army and the Rapid Support Forces <finding>, and it named acts by
    each (<document>). Air strikes of the army hit <place> on <date> and killed <number> people (<document>). In
-   el-Geneina in 2023 the paramilitary force and
-   allied militias killed between <number> and <number> people, most of them Masalit, by the estimate of the Panel
-   of Experts (<document>)."
-7. "In <month and year> the paramilitary force took el-Fasher after a siege of <number> months (<document>)."
-8. "The National Museum in Khartoum was looted between <date> and <date>, when the paramilitary force held that part
-   of the city (UNESCO, <document>). Shelling and air strikes of both sides damaged <places> (UNESCO, <document>)."
-9. "This museum does not name armed groups of the modern period that an official list holds. It tells what was
-   done, where, when and to whom."
+   el-Geneina in 2023 the Rapid Support Forces and allied militias killed between <number> and <number> people,
+   most of them Masalit, by the estimate of the Panel of Experts (<document>)."
+7. "In <month and year> the Rapid Support Forces took el-Fasher after a siege of <number> months (<document>)."
+8. "The National Museum in Khartoum was looted between <date> and <date>, when the Rapid Support Forces held that
+   part of the city (UNESCO, <document>). Shelling and air strikes of both sides damaged <places> (UNESCO,
+   <document>)."
+9. "This museum names an armed group of the modern period only if it became a government, an army or a
+   legal party, or signed a published agreement with a state, and no official list of terrorist organisations
+   holds it. For every other group it tells what was done, where, when and to whom."
 
-Questions for the founder, asked once:
+**Decided by the founder on 26 December 2026:**
 
-- May the paramilitary force of the war since 2023 be named? The naming test allows it today; the sentences above
-  work without it.
-- May the Islamist movement of 1989 and its chief thinker be named as history? islam.museum's list holds the
-  movement's Sudanese chapter.
+- The paramilitary force of the war since 2023 is named: the Rapid Support Forces.
+- The Islamist movement of 1989 and its chief thinker are not named.
 
 ## 5. Tension cards
 
@@ -138,7 +139,7 @@ One finished page for each kind, each read by a second reader before it is merge
 |---|---|
 | A | The drowning of Wadi Halfa, 1964 |
 | B | Abyei |
-| C | The National Museum in Khartoum since April 2023, after the founder has seen the sentences of section 4 |
+| C | The National Museum in Khartoum since April 2023, in the sentences of section 4 |
 | D | The Beja |
 | E | The kings of Kush who ruled Egypt |
 | F | The baqt and the church of Old Dongola, which the thin slice needs |
