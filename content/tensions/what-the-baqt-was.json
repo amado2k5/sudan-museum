@@ -1,0 +1,32 @@
+{
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-26",
+ "question": "What was the baqt: a treaty, a truce or a tribute?",
+ "agreed": "After the siege of Dongola in 652 the governor of Egypt and the Nubians made peace. Slaves were sent north, and food and cloth came south. Writers in Arabic called this the baqt, a word that comes from Greek.",
+ "open": "Whether a yearly number of slaves was a duty from the beginning, whether the two sides understood the agreement in the same way, and with which king it was first made. The museum has read two Arabic writers in translation and one study at length; it knows Jay Spaulding, Heinz Halm and Bar Hebraeus only through that study.",
+ "readings": [
+  {
+   "label": "As Sunni tradition tells it",
+   "says": "The Arabic writers differ among themselves. Al-Baladhuri reports a present for a present, and quotes an earlier scholar who said that it was no treaty but a truce. Al-Maqrizi, five centuries later, gives a written document with a yearly duty of 360 slaves, and the translation of 1819 calls it a tribute.",
+   "sources": [
+    "source/baladhuri-hitti-1916",
+    "source/burckhardt-nubia-1819"
+   ]
+  },
+  {
+   "label": "Academic debate",
+   "says": "On the evidence from Nubia, Geoffrey Khan writes that Arabic letters found at Qasr Ibrim never speak of a fixed number of slaves, and show officers of equal standing who protect each other’s merchants. Coptic letters of the eighth century from the same place speak of the return of runaway slaves and not of a yearly number. He also cites Bar Hebraeus, who has a Nubian king say that his side stopped its deliveries because the other side had stopped its own.",
+   "sources": [
+    "source/khan-arabic-documents-2024"
+   ]
+  },
+  {
+   "label": "Academic debate",
+   "says": "Khan calls the first agreement a truce, kept up by gifts from both sides. Jay Spaulding argues that later Muslim jurists turned it into a lasting duty. Stanley Lane-Poole, in 1901, told it as a tribute that the Nubians paid until the time of the Mamluks.",
+   "sources": [
+    "source/khan-arabic-documents-2024",
+    "source/lane-poole-egypt-1901"
+   ]
+  }
+ ]
+}

@@ -1004,9 +1004,14 @@
      "t": "Feyraky",
      "lang": "en",
      "s": 2
+    },
+    {
+     "t": "Georgios I of Makuria",
+     "lang": "en",
+     "s": 0
     }
    ],
-   "desc": "A king of Makuria in the ninth century. As a young man he travelled from Dongola to the court of the caliph.",
+   "desc": "A king of Makuria in the ninth century. As a young man he was sent from Dongola to settle a quarrel with the caliph.",
    "start": {
     "y": 815,
     "p": "circa",
@@ -1824,7 +1829,7 @@
    "kind": "embassy",
    "label": "Journey of Georgios to the caliph",
    "imp": 2,
-   "desc": "The son of the king of Makuria travelled from Dongola by way of Egypt to Baghdad, and came home with gifts.",
+   "desc": "The king of Makuria sent his son to settle a quarrel with the caliph. The Coptic chronicle tells that he went by way of Egypt to Baghdad and came home with gifts.",
    "start": {
     "y": 835,
     "s": 0
