@@ -119,7 +119,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
 .first:empty { display: none; }
 .first { display: grid; gap: var(--p12); }
 .m-cite { font-family: var(--interface); font-size: .72em; line-height: 1; vertical-align: super; margin-inline-start: .15em; }
-.m-cite a { padding: .35em .12em; text-decoration: none; }
+.m-cite a { padding: 0 .16em; text-decoration: none; }
 .m-cite a:focus-visible { position: relative; z-index: 1; background: var(--ground); }
 .m-written { color: var(--ink2); font-family: var(--interface); font-size: var(--s-1); }
 
