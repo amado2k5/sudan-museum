@@ -35,7 +35,7 @@
       "Open data"
     ],
     "made": [
-      "How it was made",
+      "Who built The Confluence, and how",
       "/about/method/"
     ]
   },
@@ -101,7 +101,7 @@
   ],
   "motion": {
     "round": {
-      "ms": 360,
+      "ms": 420,
       "easing": "cubic-bezier(.4,0,.2,1)",
       "what": "the same ring turns to the next direction"
     }
@@ -171,12 +171,12 @@
       }
     },
     "dark": {
-      "ground": "#121826",
+      "ground": "#101E20",
       "link": "#EBA9CB",
       "surfaces": [
         {
           "name": "ground",
-          "ground": "#121826",
+          "ground": "#101E20",
           "text": [
             "#F1E6C6",
             "#BFB594",
@@ -192,7 +192,7 @@
         },
         {
           "name": "ground2",
-          "ground": "#1B2334",
+          "ground": "#1A2B2D",
           "text": [
             "#F1E6C6",
             "#BFB594",
@@ -217,8 +217,8 @@
         }
       ],
       "tokens": {
-        "ground": "#121826",
-        "ground2": "#1B2334",
+        "ground": "#101E20",
+        "ground2": "#1A2B2D",
         "ink": "#F1E6C6",
         "ink2": "#BFB594",
         "rule": "#77819C",
