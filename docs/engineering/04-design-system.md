@@ -6,15 +6,17 @@ are also in `site/design.json`, which the build and the checks read; where this 
 file is wrong and is corrected. The engine's charter (`docs/engineering/07-eight-designs.md` in `museum-engine`)
 says what the eight museums share and what each must own.
 
-Rings around a meeting of two rivers: the page is a coil, read outward. One black band tops every page.
+Rings around a meeting of two rivers: the page is a coil, read outward. One black band tops every page. The meeting
+is where the visitor starts. It is not the centre of the history.
 
 ## 1. Colour
 
 - Straw (light theme) and river night (dark theme).
-- One black band (`accent`) across the top of every page holds the header. Text on it is straw-coloured.
+- One black band (`accent`) across the top of every page holds the header. Text on it is straw-coloured, and the
+  focus ring on it is a light plum (`focus_on_accent`).
 - Links are the plum of dyed straw.
 - Two dye colours (`dyeOrange`, `dyeGreen`) are used for one thing: the two halves of the line that says a place's
-  direction and its distance.
+  direction and its nearest neighbour. No place is measured by its distance from Khartoum.
 
 Both themes are complete. The theme follows the visitor's system setting, and a control in the footer changes it; the
 choice is kept on the visitor's device and sent nowhere.
@@ -33,6 +35,7 @@ choice is kept on the visitor's device and sent nowhere.
 | `focus` | `#6A1E47` | `#EBA9CB` |
 | `dyeOrange` | `#904208` | `#F0A35A` |
 | `dyeGreen` | `#2A6234` | `#86C993` |
+| `focus_on_accent` | `#F0AFCF` | `#EBA9CB` |
 
 ### 1.1 Contrast
 
@@ -58,6 +61,7 @@ in a style sheet that no surface lists.
 | light | ground2 | dyeGreen | `#2A6234` | `#E6D5A6` | 4.99 | 4.5 |
 | light | ground2 | focus | `#6A1E47` | `#E6D5A6` | 7.64 | 3 |
 | light | accent | onAccent | `#F1E3BC` | `#14110F` | 14.73 | 4.5 |
+| light | accent | focus | `#F0AFCF` | `#14110F` | 10.51 | 3 |
 | dark | ground | ink | `#F1E6C6` | `#121826` | 14.25 | 4.5 |
 | dark | ground | ink2 | `#BFB594` | `#121826` | 8.66 | 4.5 |
 | dark | ground | link | `#EBA9CB` | `#121826` | 9.35 | 4.5 |
@@ -74,6 +78,7 @@ in a style sheet that no surface lists.
 | dark | ground2 | dyeGreen | `#86C993` | `#1B2334` | 8.07 | 4.5 |
 | dark | ground2 | focus | `#EBA9CB` | `#1B2334` | 8.28 | 3 |
 | dark | accent | onAccent | `#F1E6C6` | `#070A11` | 15.91 | 4.5 |
+| dark | accent | focus | `#EBA9CB` | `#070A11` | 10.44 | 3 |
 
 ## 2. Type
 
@@ -121,14 +126,40 @@ characters that the records use. No page fetches a font from another host.
 | Nobiin, Beja, Fur, Zaghawa, Dinka, Nuer in Latin letters | Charis SIL in text, Andika in the interface |
 | Scholars' letters for Egyptian and Meroitic names | Charis SIL |
 
-These are the faces proposed for each script. The thin slice proves each one in a browser, with a real name from the
-records, and the check `fonts` then holds it for every built page. A script that Unicode does not hold is shown as a
-picture of the object, with its reading as text. Search finds a name with and without its marks; the folds for this
-museum are in `schema/search.json`.
+These faces are chosen from measured coverage of their character maps; joining and shaping are tested in the thin
+slice's browser check. That check uses a real name from the records for each script, and the check `fonts` then
+holds the face for every built page. A script that Unicode does not hold is shown as a picture of the object, with
+its reading as text. Search finds a name with and without its marks; the folds for this museum are in
+`schema/search.json`.
+
+### 2.2 Large screens
+
+Running text (step 0) grows with the width of the screen, and every other size grows with it. The numbers are
+`type.steps` in `site/design.json`.
+
+| Step | Up to 1599 px | From 1600 px | From 1920 px | From 2560 px | From 3840 px |
+|---|---|---|---|---|---|
+| -1 | 16 px | 16.5 px | 17.5 px | 24 px | 35 px |
+| 0 | 19 px | 20 px | 21 px | 28.5 px | 42 px |
+| 1 | 23 px | 24 px | 25 px | 34 px | 50.5 px |
+| 2 | 27.5 px | 29 px | 30 px | 41 px | 60.5 px |
+| 3 | 33 px | 34.5 px | 36.5 px | 49 px | 72.5 px |
+| 4 | 39.5 px | 41.5 px | 43.5 px | 59 px | 87 px |
+| 5 | 47.5 px | 50 px | 52.5 px | 71 px | 104.5 px |
+| interface, at the least | 15 px | 16 px | 16.5 px | 22.5 px | 33 px |
+
+- A projector that shows 1280 × 720 gets the same layout as a laptop, with the body size one step up: 20 px, the
+  size from 1600 px. The style sheet knows it by a page area of exactly 1280 by 720 px, so a window of exactly that
+  size gets it too.
+- The columns are set in `rem` and grow with the text, so a line keeps its number of letters.
 
 ## 3. Shape and space
 
 - Panels have a 20 px corner; controls are fully rounded.
+- There are fourteen rings, and from about 3500 BCE to today they leave no gap.
+- The five directions are always in one order, clockwise: north, east, the land between the Niles, south, west.
+  They have panels of equal size and the same form. Each direction opens from its own chief place. "Round" shows one
+  age in every direction with equal weight.
 - The mark of a ring is an arc, thicker towards the outside. The coil of rings is an SVG that the build draws;
   each ring in it is a link with its name as text.
 - A picture of an object is never cut round: it keeps its full rectangle inside a rounded panel, with the panel's
@@ -148,7 +179,16 @@ museum are in `schema/search.json`.
 - The museum's own structures: `/ring/<slug>/`, `/toward/<slug>/`, `/language/<slug>/`.
 - A class whose page stands at an own address: `period` at `/ring/<slug>/`; `area` at `/toward/<slug>/`; `topic:language` at `/language/<slug>/`. The class address redirects to it (engine decision E16).
 - Lists by name stand under `/by-name/`, and the page that ties two records is `/meeting/`.
-- The header: Rings, Directions, People, Things, Languages. The field in it says "Look for a name". The move words: Outward, Inward, Round.
+- The header: Rings, Directions, People, Things, Languages. The field in it says "Look for a name". The move
+  words: Outward, Inward, Round.
+- The caption that says where a thing is kept: "In the care of <holder>, <city>". It never has "From here." before
+  it.
+- The footer has this museum's own words: "About The Confluence", "Sources and licences", "Open data".
+- The page on how this museum was made has the title "How it was made" and stands at `/about/method/`.
+- The directions: north at `/toward/north/`; east at `/toward/east/`; the land between the Niles at
+  `/toward/between-the-niles/`; south at `/toward/south/`; west at `/toward/west/`.
+- Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and
+  shows its note.
 
 ## 4. Motion
 
@@ -165,23 +205,27 @@ museum are in `schema/search.json`.
 
 | Screen | What changes |
 |---|---|
-| Phone, upright (320 to 430 wide) | The coil stands above the text, 200 px high. The black band is 48 px. Outward, Inward and Round are three buttons at the foot. |
-| Phone, on its side (740 × 360, 844 × 390) | The coil stands at the left, 240 px wide, and the text beside it. The black band is 40 px. |
+| Phone, upright (320 to 430 wide) | The coil stands above the text, 200 px high. The black band is as high as its lines need, and every target in it is at least 44 px high. Outward, Inward and Round are three buttons at the foot. |
+| Phone, on its side (740 × 360, 844 × 390) | The coil stands at the left, 240 px wide, and the text beside it. The black band is one line, with every target at least 44 px high. |
 | Tablet (768 to 1024) | The coil above the text at 768, beside it from 1024. |
 | Laptop (1280 to 1440) | Coil (22 rem) and text (44 rem) side by side. |
-| Large screen (1920) | As the laptop, base size 20 px. |
-| TV and projector (2560, 3840) | Base size 28 px and 40 px. The rings of the coil take the focus from the inside outward. |
+| Projector (1280 × 720) | The same layout as the laptop, with the body size one step up: 20 px. |
+| Wide screen (1600) | As the laptop, base size 20 px. |
+| Large screen (1920) | As the laptop, base size 21 px. |
+| TV and projector (2560, 3840) | Base size 28.5 px and 42 px. The rings of the coil take the focus from the inside outward. |
 
-- Checked sizes: 320 × 568, 360 × 740, 390 × 844, 430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768,
-  1280 × 720, 1366 × 768, 1440 × 900, 1920 × 1080, 2560 × 1440, 3840 × 2160.
-- From 2560 px up the base size grows, because such a screen is read from across a room. Nothing depends on a
-  pointer: every control can be reached and used with the keys of a keyboard or a remote, in the order of the page.
+- This design is drawn for these sizes, and the thin slice tests it at them: 320 × 568, 360 × 740, 390 × 844,
+  430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768, 1280 × 720, 1366 × 768, 1440 × 900, 1600 × 900,
+  1920 × 1080, 2560 × 1440, 3840 × 2160.
+- From 1600 px up the base size grows by the steps of section 2.2, because a large screen is read from further away.
+- Nothing depends on a pointer: every control can be reached and used with the keys of a keyboard or a remote,
+  in the order of the page.
 - A phone on its side has little height. No bar stays fixed that takes more than 48 px of it.
 
 ## 6. Controls and states
 
 - The focus ring is 3 px in the `focus` colour, 2 px away from the control, on every control and link. It is never
-  removed.
+  removed. On a block of the `accent` colour it takes `focus_on_accent`. It has 3 to 1 on every ground (section 1.1).
 - A control is at least 44 by 44 px. A link in running text is exempt, as WCAG allows.
 - A part that a script fills has three designed states: an answer, an empty answer, and the service away. The words
   of each are in `03-information-architecture.md`. In the third state the page gives a plain link that does the
@@ -205,6 +249,7 @@ A page about painful history carries `data-tone="quiet"`. On it:
 - No black band: the header stands on the page ground with a rule under it.
 - No plum, no arcs, no coil, no picture as decoration. Links are text of the page's colour with a line under it.
 - The accounts are panels of equal type with a 4 px corner.
+- A link to a quiet page carries its notice before it is followed. "Outward" is no exception.
 
 - It never has a preview card with a picture. It uses the museum's text card.
 

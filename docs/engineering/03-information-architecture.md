@@ -65,9 +65,9 @@ reads from the data. Words in quotation marks are the words that the visitor rea
 /404.html   /sitemap.xml   /sitemaps/pages-<nn>.xml   /robots.txt   /llms.txt   /data/index.json
 ```
 
-- `<direction>` is one of `north`, `east`, `centre`, `south`, `west`. This is the order clockwise from the north,
-  and it is the value `order` in `schema/areas.json`. No class word is a direction word, so the two forms below a
-  ring cannot collide.
+- `<direction>` is one of `north`, `east`, `between-the-niles`, `south`, `west`. This is the order clockwise from
+  the north, and it is the value `order` in `schema/areas.json`. No class word is a direction word, so the two forms
+  below a ring cannot collide.
 - The class `media` has no page. A picture stands on the page of its record.
 - A bare class address leads to the list of the class (`classIndex`): `/place/` to `/by-name/place/`, and so on.
   `/period/` leads to `/ring/`, and `/area/` to `/toward/`.
@@ -96,11 +96,13 @@ its address leads to its row in the list by name.
 These slugs hold until `schema/periods.json` is written. If the binding list there adds or divides a ring, it takes
 a new slug, and no existing slug changes its meaning.
 
-| Ring, from the centre outwards | `<ring>` |
+| Ring, from the first outwards | `<ring>` |
 |---|---|
 | The first people and the first potters | `first-people` |
+| Before Kerma: the A-Group and its neighbours | `before-kerma` |
 | Kerma and its neighbours | `kerma` |
 | Under the kings of Egypt | `under-the-kings-of-egypt` |
+| After the New Kingdom: the centuries with few written records | `after-the-new-kingdom` |
 | Kush at Napata | `kush-at-napata` |
 | Kush at Meroe | `kush-at-meroe` |
 | After Meroe | `after-meroe` |
@@ -110,6 +112,8 @@ a new slug, and no existing slug changes its meaning.
 | The Mahdist state | `mahdist-state` |
 | British and Egyptian rule | `british-and-egyptian-rule` |
 | The Republic | `republic` |
+
+There are fourteen rings. From about 3500 BCE to today they leave no gap.
 
 ## 2. The page types
 
@@ -176,6 +180,10 @@ citation line is `citeName`, the name of the museum and the permanent address.
 - "Inward: <record>", the record before it in time (`earlier`);
 - "Round: to the <next direction>, in the same ring", which leads to `/ring/<ring>/<next direction>/`.
 
+**A way that leads to a quiet page says so.** The link then reads "Outward: <record>. A quiet page.", and the same
+holds for **Inward** and for every link in a list. Nobody comes to a quiet page without that notice before the
+choice.
+
 A record without neighbours in time has, in place of the first two, "After it in the list: <record>", "Before it in
 the list: <record>" and "The list: <list>", from `way`. A record without a ring has no **Round**. A record with a
 ring and no direction has "Round: this ring, beginning in the north". A record with neither has the list and the
@@ -191,7 +199,7 @@ page type that shows pictures:
 
 - a figurative picture of a prophet or a Companion is never shown, and its notice stands in its place;
 - a wall painting of Faras or Dongola is shown only after a review that finds no prophet in it;
-- human remains are told in words, and a reviewed picture stands only behind the notice and the blurred preview;
+- human remains are told in words, and no picture of them is ever shown;
 - no photograph of the dead, the wounded or the detained has a place on any page;
 - no picture of hunger, flight or war stands as decoration.
 
@@ -238,13 +246,14 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
 - **For:** choosing a ring, or finding a town or a village.
 - **Blocks:**
   1. The black band with the header.
-  2. The title "The Confluence" and the sentence "Two Niles meet at Khartoum. From that point this museum tells the
-     land in every direction."
+  2. The title "The Confluence" and the sentence "Two Niles meet at Khartoum. Start there, and go in any
+     direction: each has a history of its own."
   3. The field "Look for a name", with the button "Find". It is a form that sends `q` to `/search/`. On
      this page the field stands here and not in the header.
   4. The coil: the heading "The rings, from the first people outwards", the drawing, and the ordered list of rings.
      Each entry has its name as a link, its years, one picture, one sentence, and "<n> records".
-  5. "The five directions": five links in the order north, east, centre, south, west, each with one sentence.
+  5. "The five directions": five links of equal size in the order north, east, the land between the Niles, south,
+     west, each with one sentence.
   6. "Small coils": up to three links, when the museum has any. Without any, the block is not written.
 - **Data:** `store.chapters` with `chapterView` for the years, the total and the record of each ring; `store.areas`
   with `areaView`; `figure()` for the pictures; `store.stories`.
@@ -263,9 +272,9 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
 - **Address:** `/ring/`. **Family:** `rings`. Landing page of the header word **Rings**.
 - **For:** reading the order of time in words, and going to a ring from an event.
 - **Blocks:**
-  1. The title "Rings" and the sentence "Time begins at the centre and winds outwards. A ring is as thick as the
-     others; it does not claim a length."
-  2. For each ring, from the centre outwards: its name as a link, its true years in words, one sentence, up to five
+  1. The title "Rings" and the sentence "Time begins in the middle of the coil and winds outwards. A ring is as
+     thick as the others; it does not claim a length."
+  2. For each ring, from the first outwards: its name as a link, its true years in words, one sentence, up to five
      events and states with their dates, and "All <n> records of this ring".
   3. Where two rings stand at one time in different directions, the sentence of both rings that says so.
   4. "The three ways": one sentence each on what **Outward**, **Inward** and **Round** do.
@@ -285,8 +294,9 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
      direction: <ring>."
   3. One picture, under the same rule as on the home page.
   4. The opening text of the ring, when it is written, with its source numbers.
-  5. "In each direction": five panels of equal size, in the order north, east, centre, south, west. Each has the
-     direction's name, "<n> records", up to three rows, and the link "Toward the <direction> in this ring".
+  5. "In each direction": five panels of equal size, in the order north, east, the land between the Niles, south,
+     west. Each has the direction's name, "<n> records", up to three rows, and the link "Toward the <direction> in
+     this ring".
   6. "States of this ring", "People of this ring", "Things of this ring", "Events of this ring" and the other
      classes: up to twelve rows each, then "All <n>", which leads to `/ring/<ring>/<class>/`.
   7. "Small coils of this ring", when there are any.
@@ -296,7 +306,7 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
   which the template takes the first three rows; `sourceLine()`, `cites()`.
 - **Fields:** `label`, `start`, `end`, `desc`, `img`, `x.beside`, the account in `content/en/period/<ring>.md`.
 - **Empty panel:** "The museum holds no record for this direction in this ring yet."
-- **The first and the last ring:** in place of **Inward** at the centre, "This is the centre of the coil." In place
+- **The first and the last ring:** in place of **Inward** at the first ring, "This is the first ring." In place
   of **Outward** at the rim, "This is the outermost ring."
 - **Rings whose subject is under a frame** (the rings from Turkish and Egyptian rule outwards): the page is a list
   of what the ring holds and keeps the museum's usual dress. It has no opening text of its own beyond one sentence
@@ -333,23 +343,27 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
 
 - **Address:** `/toward/`. **Family:** `directions`. Landing page of the header word **Directions**.
 - **Blocks:**
-  1. The title "Directions" and the sentence "Every direction begins where the Blue Nile and the White Nile meet."
-  2. A drawing of the meeting point with five arms, hidden from a screen reader.
-  3. Five panels of equal size, clockwise from the north: the name, one sentence on its land, "<n> places", and up
-     to five places.
+  1. The title "Directions" and the sentence "The visitor starts where two Niles meet. Each direction opens from its
+     own chief place."
+  2. A drawing of the land in five parts, all with the same line and the same ground, hidden from a screen reader.
+  3. Five panels of equal size, clockwise from the north: the name, its chief place, one sentence on its land,
+     "<n> places", and up to five places.
   4. The link "All directions on the map" to `/map/`.
   5. The way on: "Round: begin in the north".
 - **Data:** `areaView` for each entry of `store.areas`.
-- **Fields:** `label`, `desc` of the `area` records.
+- **Fields:** `label`, `desc` and `x.chief_place` of the `area` records.
 - **Title and description:** "Directions"; the sentence of block 1.
 
 ### 2.6 A direction
 
 - **Address:** `/toward/<direction>/`. **Family:** `direction`. **Class:** `area`.
 - **For:** one direction: its land, its peoples and languages, its places, ring by ring.
+- **It opens from its own chief place** and not from Khartoum. The chief place of each direction is set in
+  `schema/areas.json`, with a source, when the first import is in.
 - **Blocks:**
   1. The ring line with the direction only.
-  2. The title, for example "Toward the north", and one sentence on the land.
+  2. The title, for example "Toward the north" or "Toward the land between the Niles", one sentence on the land, and
+     "Begin at <chief place>" as a link.
   3. A picture of the land or of a building, when the record has an open one.
   4. The account of the land, when it is written.
   5. "Ring by ring": every ring in order with its years and "<n> records", each a link to
@@ -437,13 +451,13 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
 - **Blocks:**
   1. The ring line. Below it, "In <locality>, <state>" from the places that hold this one.
   2. The heading panel: the kind, the name, and the names in other scripts round its rim.
-  3. **From here,** the line of direction and distance (section 2.11.1).
+  3. **From here,** the line of direction and nearest neighbour (section 2.11.1).
   4. One sentence, and the account when it is written.
   5. The lead picture.
   6. "Ring by ring" (`#ring-by-ring`): the states, events, persons, works and things tied to this place, each under
-     the ring it belongs to, from the centre outwards. Rings without a record are named once: "No record of this
+     the ring it belongs to, from the first ring outwards. Rings without a record are named once: "No record of this
      place is held for: <rings>."
-  7. "From here, kept elsewhere": each object with the line "From here. Kept in <holder>, <city>."
+  7. "From here, kept elsewhere": each object with the line "In the care of <holder>, <city>."
   8. "Monuments here", and "Places in it" with the units of government first.
   9. "Peoples and languages here".
   10. "Near here": up to eight places and monuments within 50 km, each with its distance.
@@ -468,23 +482,22 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
 
 #### 2.11.1 The words of "From here"
 
-The line has two halves, each on one of the two colours of the Niles: the distance, and the bearing. The words are
-whole without the colours.
+The line has two halves, each on one of the two colours of the Niles: the direction, and the nearest neighbour. The
+words are whole without the colours. No place is measured from Khartoum or from the meeting of the Niles.
 
 | The data | The line |
 |---|---|
-| An exact position | "From the meeting of the Niles: <n> km, <bearing>." |
-| A rough position, or the centre of a unit | "From the meeting of the Niles: about <n> km, <bearing>." |
-| A position in doubt | "The sources do not agree on where this place stands, so no distance is given." |
-| No position | "No source gives the position of this place." |
-| A distance that rounds to 0 km | "At the meeting of the Niles." |
+| An exact position | "Direction: <direction>. Nearest place: <place>, <n> km, <bearing>." |
+| A rough position, or the middle of a unit | "Direction: <direction>. Nearest place: <place>, about <n> km, <bearing>." |
+| A position in doubt | "Direction: <direction>. The sources do not agree on where this place stands, so no distance is given." |
+| No position | "Direction: <direction>. No source gives the position of this place." |
 
-- The distance is `distance()` of the kit, from the point of the meeting to `geo`, rounded to 1 km. The point of the
-  meeting is one place record with a cited position, named in `museum.json`.
-- The bearing is one of eight: north, north-east, east, south-east, south, south-west, west, north-west. The
-  museum's `derive()` computes it. It is not the direction of the ring line: a place in the direction "Centre" can
-  lie south-east of the meeting.
-- The words "computed from the position" stand beside the line, with the source number of the position.
+- The nearest place is the nearest town or village with a page and a sure position, whatever its size or rank, and
+  however far it is. The distance is `distance()` of the kit between the two positions, rounded to 1 km. One
+  that rounds to 0 reads "less than 1 km".
+- The bearing goes from this place to its neighbour. It is one of eight: north, north-east, east, south-east, south,
+  south-west, west, north-west. The museum's `derive()` computes it.
+- The words "computed from the positions" stand beside the line, with the source number of the position.
 
 ### 2.12 A monument or a site
 
@@ -502,8 +515,8 @@ whole without the colours.
 
 - **Address:** `/route/<slug>/`. **Family:** `route`.
 - **Blocks:** the ring line; the heading panel; one sentence and the account; "The stops, in order", each a link
-  with its direction and distance; the lead picture; "Travellers on it"; "At a glance"; the sources and how to cite;
-  the three ways.
+  with its direction and its distance from the stop before; the lead picture; "Travellers on it"; "At a glance"; the
+  sources and how to cite; the three ways.
 - **Data:** `recordView`, with `stops`. **Fields:** `stops[]`, `rel` with `on_route`.
 - **A road over the border:** a stop in another land has its name and its land. It is a link only when this museum
   has a page for it, or when a sister that is its home is live.
@@ -546,8 +559,8 @@ whole without the colours.
 
 - **Address:** `/state/<slug>/`. **Family:** `state`.
 - **Blocks:** the ring line; the heading panel; the years and one sentence; the account; the lead picture; "Seats",
-  each with its direction and distance; "Rulers, in order"; "Events"; "What it left": monuments, things, works;
-  "Before it" and "After it" (`successor_of`); "At a glance"; the sources and how to cite; the three ways.
+  each with its direction; "Rulers, in order"; "Events"; "What it left": monuments, things, works; "Before it" and
+  "After it" (`successor_of`); "At a glance"; the sources and how to cite; the three ways.
 - **Data:** `recordView`. **Fields:** `ruler_of`, `capital_of`, `seat_at`, `successor_of`, `under_state`.
 - **A state whose home is another museum:** the page is short. It has the years and one paragraph on what the state
   did on this land. Then, if the home is live, the line "The full account of this subject is kept by <home>." with
@@ -559,8 +572,8 @@ whole without the colours.
 
 - **Address:** `/event/<slug>/`. **Family:** `event`; most events of the later rings are quiet pages (type 24).
 - **Blocks:** the ring line; the heading panel with the date in every calendar of the source; one sentence; "Where",
-  with direction and distance; the account; the picture; "Who took part"; "What came before and after"; "At a
-  glance"; the sources and how to cite; the three ways.
+  with the direction; the account; the picture; "Who took part"; "What came before and after"; "At a glance"; the
+  sources and how to cite; the three ways.
 - **Data:** `recordView`, `hijri()`. **Fields:** `start`, `end`, `occurred_at`, `had_participant`, `party_to`,
   `follows`.
 - **The kind of an event** is printed only when its word is one that the museum's own voice may use. Where the kind
@@ -572,8 +585,7 @@ whole without the colours.
 - **Blocks:**
   1. The ring line.
   2. The heading panel: the kind, the title, and any name on the object in its own script round the rim.
-  3. "From here. Kept in <holder>, <city>." with the holder's number, and the find-spot as a link with its direction
-     and distance.
+  3. "In the care of <holder>, <city>." with the holder's number, and the find-spot as a link with its direction.
   4. The picture, whole, with its credit and licence.
   5. One sentence and the account.
   6. "What is written on it": the text in its script, its reading in Latin letters, and its meaning where a source
@@ -586,11 +598,13 @@ whole without the colours.
   12. The three ways.
 - **Data:** `recordView`, with `kept`, `pictures`, `groups`; `figure()`, `credit()`, `captionLicence()`.
 - **Fields:** `found_at`, `made_in`, `held_by`, `made_of`, `depicts`, `facts` with the number and the size, `img`.
-- **When the holder is in Sudan:** "From here. Kept in <holder>, <city>." stays the same. If a source says that the
-  object was lost or taken, the line is "From here. <what the holder or the UN source states>, <date>."
-- **When the find-spot is not known:** "The holder does not say where it was found. Kept in <holder>, <city>."
-- **An object with human remains or a figure that is not shown:** the notice of `figure()` stands in block 4. The
-  card is the text card.
+- **When the holder is in Sudan:** "In the care of <holder>, <city>." stays the same. If a source says that the
+  object was lost or taken, the line is "<what the holder or the UN source states>, <date>."
+- **When the find-spot is not known:** "The holder does not say where it was found. In the care of <holder>, <city>."
+- **An object with human remains** has no picture, and none behind a notice. Block 4 reads "This museum shows no
+  picture of human remains." The account tells them in words. The card is the text card.
+- **An object with a figure that is not shown:** the notice of `figure()` stands in block 4. The card is the text
+  card.
 - **An object under a frame** (the gold of Queen Amanishakheto, the finds of Kerma, the wall paintings of Faras) is
   a page of type 25.
 
@@ -649,12 +663,12 @@ whole without the colours.
 ### 2.23 A small coil
 
 - **Address:** `/story/<slug>/`. **Family:** `story`.
-- **For:** a told subject. This is the exhibit in the form of this museum: it starts at a centre and winds outwards,
+- **For:** a told subject. This is the exhibit in the form of this museum: it starts in the middle and winds outwards,
   turn by turn.
 - **Blocks:**
   1. The words "A small coil", the title, and one line.
   2. A small drawing of its turns, hidden from a screen reader, and "The turns", an ordered list of links.
-  3. The opening text: the centre.
+  3. The opening text: the middle of the coil.
   4. Each turn: its number, its title, its ring and its direction as links, one picture, its text, and where it
      needs them its labelled accounts. Each turn ends with "Outward: <the title of the next turn>" and "Inward: <the
      title before>".
@@ -707,11 +721,15 @@ whole without the colours.
   page writes "an armed group", "armed movements of Darfur" or "a paramilitary force" where the frames do, and names
   nobody whom the frames leave unnamed. A page on an agreement names its signatories, as section 3 of the frames
   says.
+- **Acts of both sides.** On the war since April 2023 the page tells the acts of both the army and the paramilitary
+  force, as the UN fact-finding mission found them, with the acts of each named. Air strikes of the army stand with
+  place, date and count, as the acts of the paramilitary force do.
 - **On a page that writes "an armed group",** a link to `/about/names/`, where the public sentence of the frames
   stands.
 - **When the page exists:** only after a second reader has read it, and `content/reviews/<page>.json` says who and
-  when. The pages that section 4 of the frames covers also wait until the founder has seen those sentences. Until
-  then the record has no page and no row.
+  when. The reader is an AI model with no part in writing the page, and the page says so. The pages that section 4
+  of the frames covers also wait until the founder has seen those sentences. Until then the record has no page and
+  no row.
 - **Title and description:** its title; its own `desc`, which is required. **Card:** always the text card.
 
 ### 2.25 A page with labelled accounts
@@ -792,6 +810,18 @@ whole without the colours.
   lists below hold every name." Block 6 is complete.
 - **Filled by a script:** `find` and `find-texts` (2.0.1). While a question is open, the space of the results is
   kept, so nothing moves.
+- **Spellings that count as one.** This list is the content of `schema/search.json`:
+  - Arabic with and without vowel marks; the forms of hamza and alif; ta marbuta and ha; alif maqsura and ya;
+  - a name with and without its article, in Arabic letters and as "al-", "el-" or joined;
+  - Latin letters with and without dots, macrons and other marks, and the scholars' letters ꜣ, ꜥ, ḫ, š and ḳ beside
+    plain letters;
+  - the letters of the living languages beside plain ones: ŋ and "ng", ɛ and "e", ɔ and "o", ɣ and "gh", ä and "a",
+    ö and "o";
+  - the common English spellings of one name, such as "Omdurman" and "Umm Durman", or "Meroe" and "Merowe". The last
+    two are also two places, so each row says which place it is.
+
+  The list grows from the names in the data. The thin slice proves it with a list of questions, each with the record
+  that must answer it.
 - **Two letters:** with fewer, `find` reads "Type two letters or more."
 - **Title and description:** "Find"; the line of block 2.
 
@@ -799,7 +829,8 @@ whole without the colours.
 
 - **Address:** `/map/`. **Family:** `map`.
 - **Blocks:**
-  1. The title "The map" and the sentence "Every direction, from the meeting of the Niles."
+  1. The title "The map" and the sentence "Every direction, with the same line and the same ground." The first view
+     holds the whole country.
   2. The part `map`: the moving map with buttons for nearer, farther and the four sides, and two choices: the
      direction and the ring.
   3. The notes on contested land (below), always shown, also when the map does not load.
@@ -847,7 +878,7 @@ whole without the colours.
 | Address | Title | What it holds, in order |
 |---|---|---|
 | `/about/` | About The Confluence | The idea; what the museum holds; the other pages; how to report a mistake |
-| `/about/method/` | How it was made | Records, sources, who wrote, what programs check, the second reader |
+| `/about/method/` | How it was made | Who built the museum, records, sources, what programs check, the second reader |
 | `/about/names/` | Names, dates and words | Order of names, calendars, labels, the public sentence |
 | `/about/sources/` | Sources and licences | Every source with its licence; the licence of the texts; pictures |
 | `/about/data/` | Open data | The files, their size and their terms |
@@ -863,8 +894,9 @@ whole without the colours.
   means.
 - **`/about/privacy/` names** the script `/.webmcp/bridge.js`, which the host adds to each page, the names sent by
   `/meeting/`, and the word typed into the field, which stands in the address `/search/?q=` when the form is sent.
-- **`/about/method/` says** that the texts are written by AI models from named sources, and what the programs cannot
-  check.
+- **`/about/method/` begins:** "AI agents built this museum under the direction of the founder of islam.museum." It
+  says that the texts are written by AI models from named sources, that the second reader of a page is an AI model
+  too, and what the programs cannot check.
 - **Data:** `store.byClass`, `licenceOf`, `dataTermsLine`, `/data/index.json`, `derived/graph-plan.json`,
   `repositoryUrl()`.
 - **Card:** the text card.
@@ -892,14 +924,14 @@ The header stands in the black band. On a quiet page it stands on the plain grou
 | 5 | Things | `/things/` |
 | 6 | Languages | `/language/` |
 | 7 | the field "Look for a name", with "Find" | `/search/` |
-| 8 | the theme switch | none |
 
 - The word of the part in which the page stands has `aria-current`: "page" on its landing page, and "true" below it.
   Rings, ring pages and events belong to **Rings**; directions, places, monuments and roads to **Directions**;
   persons, groups and states to **People**; objects, works, holders and subjects to **Things**.
-- **On a phone** the header has two lines. The first has the name, the link "Find" to `/search/` in place of the
-  field, and the theme switch. The second has the five words. They wrap to a third line when a large text size needs
-  it. There is no menu button.
+- **On a phone** the header has two lines. The first has the name and the link "Find" to `/search/` in place of the
+  field. The second has the five words. They wrap to a third line when the width or a large text size needs it. The
+  band is as high as its lines need: it has no fixed height, and every target in it is at least 44 px high. There is
+  no menu button.
 - **On a low, wide phone** everything stands in one line, with "Find" as a link.
 - The header is never fixed to the top of the screen.
 
@@ -912,7 +944,8 @@ The header stands in the black band. On a quiet page it stands on the plain grou
 | 3 | Open data | `/about/data/` |
 | 4 | islam.museum | the parent museum |
 | 5 | the names of the sisters that are live | their addresses |
-| 6 | one line: the licence of the texts and the terms of the data | none |
+| 6 | the theme switch | none |
+| 7 | one line: the licence of the texts and the terms of the data | none |
 
 The other pages about the museum are reached from "About The Confluence". The links to the family come from
 `family()`, which leaves out a sister that is not live.
@@ -925,8 +958,9 @@ The other pages about the museum are reached from "About The Confluence". The li
 | **Inward** | the same places | the one before in time |
 | **Round** | ring in one direction; direction; record | the next direction, clockwise |
 | **Round the other way** | ring in one direction; direction | the direction before |
-| **From here** | place, monument, object | gives direction and distance; it is a line, not a control |
+| **From here** | place, monument | gives direction and nearest neighbour; it is a line, not a control |
 
+- **A way to a quiet page** carries its notice in the link: "Outward: <record>. A quiet page."
 - After the west comes the north. On `/ring/<ring>/<direction>/` the ring stays the same; on `/toward/<direction>/`
   there is no ring to keep.
 - A move word is never used alone as a link. The link holds the word and its goal.
@@ -948,11 +982,11 @@ above is the link and the line ends with the name of the list.
 ### 3.5 The skip link, the theme and the language
 
 - **The skip link** "Go to the text" is the first thing that the Tab key reaches. It leads to `#main`.
-- **The theme switch** has two words: "Straw" for the light theme and "River night" for the dark one. Its name for a
-  screen reader is "Theme: straw" or "Theme: river night". Without a choice, the page follows the device. The choice
-  stays on the device.
-- **The language switch** will stand between the field and the theme switch, and on a phone at the end of the first
-  line. The site is in English only, so nothing is shown there now, and no space is kept.
+- **The theme switch** stands in the footer of every page. It has two words: "Straw" for the light theme and "River
+  night" for the dark one. Its name for a screen reader is "Theme: straw" or "Theme: river night". Without a choice,
+  the page follows the device. The choice stays on the device.
+- **The language switch** will stand in the header after the field, and on a phone at the end of the first line. The
+  site is in English only, so nothing is shown there now, and no space is kept.
 
 ### 3.6 Links to sister museums
 
@@ -1024,7 +1058,7 @@ pixels.
 | Large TV (1920 × 1080) | Home | Larger type. The list of rings in two columns with large targets |
 | | Record | Larger type. The line of text keeps its measure; the picture stands beside it |
 | | Ring | Five panels in one row; a thick focus ring, seen from three metres |
-| Projector (1280 × 720) | Home | As on a laptop; the coil and at least the first rings fit in one screen |
+| Projector (1280 × 720) | Home | As on a laptop, with the running text one step larger; the coil and at least the first rings fit in one screen |
 | | Record | As on a laptop; the title, "From here" and the sentence fit in one screen |
 | | Ring | The title and all five panels' names fit in one screen |
 
@@ -1048,7 +1082,7 @@ each one stands in an element with `data-claim`.
 | "<n> records", on a ring in one direction | `total` of `crossingView` |
 | "<n> things from this land", at a holder | the `held_by` edges that point to the holder |
 | "<n> places", on a list by name | `total` of `azView` and `count` of each letter |
-| "<n> km", on a place | `distance()` from the cited point of the meeting to `geo` |
+| "<n> km", on a place | `distance()` from its `geo` to that of its nearest neighbour |
 | "<n> of <n> records", on `/meeting/` | `derived/graph-plan.json` |
 | "<n> records rest on this source" | `src[]` of all records, counted in `derive()` |
 | The size of a file, on `/about/data/` | `/data/index.json` |
@@ -1061,6 +1095,8 @@ A number is never written as praise. The museum gives no count of pyramids as a 
 |---|---|
 | Where the line runs between two directions, place by place | 4, 5, 6, 11, 30: which direction a place has |
 | The exact rings before Kerma and after Meroe | 1, 2, 3, 4: the number, names and slugs of rings |
+| The chief place from which each direction opens | 5, 6 |
+| Which lines there are at the contested lands, each with its source; until then the map draws none and shows its note | 30 |
 | Which living languages get a page at the start | 9, 10: the rows and the pages |
 | The slice has no harvested picture | 1, 3, 11, 12, 14, 16, 17: they must stand well without one |
 
@@ -1075,15 +1111,15 @@ its second reader first.
 
 ## 8. Choices made in this document
 
-1. The order of the directions is clockwise: north, east, centre, south, west. The concept lists the centre before
-   the west and the south last, but it also says that **Round** goes clockwise, and the land between the Niles lies
-   between east and south.
+1. The order of the directions is clockwise: north, east, the land between the Niles, south, west. The order is one of
+   reading and says nothing about weight. No direction is called the centre.
 2. A ring in one direction has the address `/ring/<ring>/<direction>/`. The concept describes the page and gives no
    address.
 3. **Round** goes from the west to the north, without an end.
-4. The bearing in "From here" is one of eight and is computed. The direction of a place is one of five and comes
-   from the gazetteer. The page shows both, because "centre" is not a bearing.
-5. The lists by name stand under `/by-name/`, the graph page is `/meeting/`, and the header field says "Look for a name". None of the three is taken by a sister.
+4. The bearing in "From here" is one of eight and is computed from a place to its nearest neighbour. The direction of
+   a place is one of five and comes from the gazetteer. No page measures a place from the meeting of the Niles.
+5. The lists by name stand under `/by-name/`, the graph page is `/meeting/`, and the header field says "Look for a
+   name". None of the three is taken by a sister.
 6. A told exhibit is called "a small coil", and its parts are "turns".
 7. The landing pages of People and Things stand at `/people/` and `/things/`, because each gathers several classes.
 8. States stand under the header word People, and holders and subjects under Things, because the header has five

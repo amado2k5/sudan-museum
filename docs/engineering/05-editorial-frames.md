@@ -50,8 +50,8 @@ The closed list for `schema/perspectives.json`:
 | The gold of Queen Amanishakheto; the finds of Kerma; the wall paintings of Faras; the museums since 2023; human remains | G | each holder's statement; the laws on the division of finds; UNESCO statements | Holder's statement; Official position of Sudan; Academic consensus | "Giuseppe Ferlini broke open the pyramid in 1834"; excavated, divided under the law of <year>, removed before the flood, looted, recovered | "discovered"; "saved"; "gift"; "treasure hunter" as a job |
 
 **Pictures.** A wall painting from Faras or Dongola is shown only after a review that finds no prophet in it; where
-the review is in doubt, the picture is withheld and the record keeps its text. Burials of Kerma and the naturally
-preserved bodies of the desert are told in words; a picture stands only behind the notice and the blurred preview.
+the review is in doubt, the picture is withheld and the record keeps its text. No picture of human remains is shown,
+ever: burials of Kerma and the naturally preserved bodies of the desert are told in words.
 
 ## 3. The hard block in this museum
 
@@ -86,12 +86,14 @@ These are the forms. The figures and their sources are filled in from cited UN d
 4. "By <date>, <number> people had left their homes, <number> of them for other countries (<UN agency>,
    <document>)."
 5. "In <month and year> the UN's food security classification found famine in <place> (<document>)."
-6. "The UN fact-finding mission found that <finding> (<document>). In el-Geneina in 2023 the paramilitary force and
+6. "The UN fact-finding mission found that both the army and the paramilitary force <finding>, and it named acts by
+   each (<document>). Air strikes of the army hit <place> on <date> and killed <number> people (<document>). In
+   el-Geneina in 2023 the paramilitary force and
    allied militias killed between <number> and <number> people, most of them Masalit, by the estimate of the Panel
    of Experts (<document>)."
 7. "In <month and year> the paramilitary force took el-Fasher after a siege of <number> months (<document>)."
-8. "The National Museum in Khartoum was looted while the paramilitary force held that part of the city (UNESCO,
-   <document>)."
+8. "The National Museum in Khartoum was looted between <date> and <date>, when the paramilitary force held that part
+   of the city (UNESCO, <document>). Shelling and air strikes of both sides damaged <places> (UNESCO, <document>)."
 9. "This museum does not name armed groups of the modern period that an official list holds. It tells what was
    done, where, when and to whom."
 

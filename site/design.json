@@ -27,6 +27,44 @@
   "lists": "/by-name/",
   "graph": "/meeting/",
   "field": "Look for a name",
+  "words": {
+    "kept": "In the care of <holder>, <city>",
+    "footer": [
+      "About The Confluence",
+      "Sources and licences",
+      "Open data"
+    ],
+    "made": [
+      "How it was made",
+      "/about/method/"
+    ]
+  },
+  "rings": 14,
+  "directions": [
+    [
+      "north",
+      "/toward/north/"
+    ],
+    [
+      "east",
+      "/toward/east/"
+    ],
+    [
+      "the land between the Niles",
+      "/toward/between-the-niles/"
+    ],
+    [
+      "south",
+      "/toward/south/"
+    ],
+    [
+      "west",
+      "/toward/west/"
+    ]
+  ],
+  "map": {
+    "borders": "none until the map data is in"
+  },
   "faces": {
     "reading": "Charis SIL",
     "interface": "Andika",
@@ -40,7 +78,13 @@
     "measure": 64,
     "leading": 1.65,
     "interfaceSize": 15,
-    "headingWeight": 700
+    "headingWeight": 700,
+    "steps": {
+      "1600": 20,
+      "1920": 21,
+      "2560": 28.5,
+      "3840": 42
+    }
   },
   "radius": {
     "control": 999,
@@ -105,7 +149,9 @@
           "text": [
             "#F1E3BC"
           ],
-          "ui": []
+          "ui": [
+            "#F0AFCF"
+          ]
         }
       ],
       "tokens": {
@@ -120,7 +166,8 @@
         "onAccent": "#F1E3BC",
         "focus": "#6A1E47",
         "dyeOrange": "#904208",
-        "dyeGreen": "#2A6234"
+        "dyeGreen": "#2A6234",
+        "focus_on_accent": "#F0AFCF"
       }
     },
     "dark": {
@@ -164,7 +211,9 @@
           "text": [
             "#F1E6C6"
           ],
-          "ui": []
+          "ui": [
+            "#EBA9CB"
+          ]
         }
       ],
       "tokens": {
@@ -179,7 +228,8 @@
         "onAccent": "#F1E6C6",
         "focus": "#EBA9CB",
         "dyeOrange": "#F0A35A",
-        "dyeGreen": "#86C993"
+        "dyeGreen": "#86C993",
+        "focus_on_accent": "#EBA9CB"
       }
     }
   }

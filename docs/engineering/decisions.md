@@ -9,11 +9,14 @@ All decisions below are of 26 December 2026.
 ## D1 · The idea: The Confluence
 
 **Decided.** Rings around a meeting of two rivers: the page is a coil, read outward. One black band tops every page.
-The header says Rings, Directions, People, Things, Languages. The move words are Outward, Inward, Round.
+The meeting is where the visitor starts. It is not the centre of the history. The header says Rings, Directions,
+People, Things, Languages. The move words are Outward, Inward, Round.
 
 **Why.** The two Niles meet at Khartoum. The museum starts at that meeting and is read outward in rings of time, and
-round in directions of the land. Egypt's museum is entered through a timeline and a room, and Morocco's through its
-own; a third museum of the same build would be one site in another colour.
+round in directions of the land. The meeting is where the visitor starts, not the centre of the history: the
+grievance of centre and margins is part of this country's history, and the museum does not repeat it in its
+structure. Egypt's museum is entered through a timeline and a room, and Morocco's through its own; a third museum of
+the same build would be one site in another colour.
 
 **To reverse.** The idea cannot be changed without a new concept, journeys and architecture. Change `01-concept.md`
 first.
@@ -33,9 +36,10 @@ writes the redirects the other way.
 ## D3 · Words and addresses that are this museum's own
 
 **Decided.** Lists by name stand under `/by-name/`, the page that ties two records is `/meeting/`, and the field in
-the header says "Look for a name". After the comparison "Tongues" became "Languages" and `/tongue/` became
-`/language/`, because Pakistan has both. The field says "Look for a name". Lists stand under `/by-name/`; the page
-that ties two records is `/meeting/`.
+the header says "Look for a name". The caption that says where a thing is kept: "In the care of <holder>, <city>".
+After the comparison "Tongues" became "Languages" and `/tongue/` became `/language/`, because Pakistan has both. The
+field says "Look for a name". Lists stand under `/by-name/`; the page that ties two records is `/meeting/`. The land
+between the two Niles is a direction like the others, at `/toward/between-the-niles/`.
 
 **Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
 two museums share makes them one site.
@@ -80,7 +84,8 @@ visitors on slow devices.
 
 **Decided.** No black band: the header stands on the page ground with a rule under it. No plum, no arcs, no coil, no
 picture as decoration. Links are text of the page's colour with a line under it. The accounts are panels of equal
-type with a 4 px corner. What the sources agree on comes first, then the accounts in the order of the frames.
+type with a 4 px corner. A link to a quiet page carries its notice before it is followed. "Outward" is no exception.
+What the sources agree on comes first, then the accounts in the order of the frames.
 
 **Why.** Painful history is not a place for the museum's ornament. The order with the agreed facts first is the
 editorial method's (section 4).
@@ -112,7 +117,20 @@ title of an age or of a page.
 
 **Decided.** This museum shows no picture of human remains. They are told in words.
 
-**Why.** The concept says so: the remains this museum must speak of are those of people whose communities are
-present today.
+**Why.** The remains this museum must speak of are those of people whose communities are present today.
 
 **To reverse.** Not to be reversed without the founder.
+
+## D11 · What the review of 26 December 2026 changed
+
+**Decided.** No place is measured or ranked by its distance from Khartoum, and each direction opens from its own
+chief place. Two rings were added, so that there are fourteen and none is missing: "Before Kerma: the A-Group and
+its neighbours", about 3500 to 2500 BCE, and "After the New Kingdom: the centuries with few written records", about
+1070 to 800 BCE. The focus ring on the black band has its own colour, a light plum. The band is as high as its lines
+need. A link to a quiet page says so. No picture of human remains is shown.
+
+**Why.** Two readers with no stake read the eight designs, and the lead ruled on each finding. The changes that
+touch what two museums shared are in `09-eight-designs-compared.md` in the engine.
+
+**To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
+comparison to pass again.
