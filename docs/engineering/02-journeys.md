@@ -16,7 +16,7 @@ The museum has three doors. Each first screen answers one question: where am I o
 ### 1.1 The home page, `/`
 
 - The black band with the name "The Confluence", the words **Rings**, **Directions**, **People**, **Things**,
-  **Tongues**, and the field.
+  **Languages**, and the field.
 - One sentence: "Two Niles meet at Khartoum. From that point this museum tells the land in every direction."
 - The field "Look for a name" with the button "Find".
 - The coil: the rings from the first people at its centre to the Republic at its rim. Each ring is a link with its
@@ -119,7 +119,7 @@ number.
    its source.
 3. `/object/<slug>/`: follows "See it at the source" to the holder's own page.
 4. `/holder/<slug>/`: opens the holder's name and reads "What it holds from this land", ordered by direction.
-5. `/tongue/<language>/`: opens the language of the inscription. For Meroitic the page says: "Meroitic can be read
+5. `/language/<language>/`: opens the language of the inscription. For Meroitic the page says: "Meroitic can be read
    aloud but is not yet understood."
 6. `/meeting/`: asks how two names are tied in the records, and reads each step with its statement.
 7. `/about/data/`: opens **Open data** in the footer and downloads the records of a class with their terms.
@@ -159,7 +159,7 @@ says that the sources do not agree.
 3. `/place/<a village>/`: finds the village with its own page: its direction and its distance, its names in each
    script, and the unit that holds it.
 4. `/place/<a village>/`: taps the name of its direction in the ring line.
-5. `/toward/<direction>/`: reads the peoples, the tongues and the places of that direction, ring by ring.
+5. `/toward/<direction>/`: reads the peoples, the languages and the places of that direction, ring by ring.
 6. `/group/<slug>/`: opens their own people and reads the account that the community gives of itself.
 
 **Leaves with** an address that they can send to the family, for the village itself.
@@ -179,7 +179,7 @@ header word **People**.
    first mention.
 3. `/group/<slug>/`: reads the account under the label `Beja's own account`, with its sources directly under it, and
    then the academic account beside it, under its own label.
-4. `/tongue/<language>/`: opens the language of the community, set in the alphabet that its writers use.
+4. `/language/<language>/`: opens the language of the community, set in the alphabet that its writers use.
 5. `/toward/east/`: opens the direction and sees the people among its places and rings.
 6. `/group/<slug>/`: if the same people has a page in a sister museum that is live, follows "The same people, told
    by <museum>".
@@ -362,7 +362,7 @@ says "coming soon".
 5. The last block offers **Outward**, **Inward** and **Round**. The reader is inside this museum and needs no
    introduction page.
 
-A link from a sister that uses the class address of a ring, a direction or a tongue arrives by a permanent redirect.
+A link from a sister that uses the class address of a ring, a direction or a language arrives by a permanent redirect.
 
 ### 5.3 A people that lives across borders
 

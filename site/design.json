@@ -7,7 +7,7 @@
     "Directions",
     "People",
     "Things",
-    "Tongues"
+    "Languages"
   ],
   "moves": [
     "Outward",
@@ -17,12 +17,12 @@
   "own": [
     "/ring/<slug>/",
     "/toward/<slug>/",
-    "/tongue/<slug>/"
+    "/language/<slug>/"
   ],
   "standsFor": {
     "period": "/ring/<slug>/",
     "area": "/toward/<slug>/",
-    "topic:language": "/tongue/<slug>/"
+    "topic:language": "/language/<slug>/"
   },
   "lists": "/by-name/",
   "graph": "/meeting/",
@@ -35,10 +35,10 @@
     ]
   },
   "type": {
-    "base": 18,
+    "base": 19,
     "scale": 1.2,
-    "measure": 66,
-    "leading": 1.6,
+    "measure": 64,
+    "leading": 1.65,
     "interfaceSize": 15,
     "headingWeight": 700
   },
@@ -57,8 +57,8 @@
   ],
   "motion": {
     "round": {
-      "ms": 240,
-      "easing": "ease-in-out",
+      "ms": 360,
+      "easing": "cubic-bezier(.4,0,.2,1)",
       "what": "the same ring turns to the next direction"
     }
   },

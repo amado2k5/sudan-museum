@@ -21,8 +21,8 @@ reads from the data. Words in quotation marks are the words that the visitor rea
 /toward/                              all directions
 /toward/<direction>/                  a direction                         (class area)
 /toward/<direction>/<class>/          every record of one class in a direction
-/tongue/                              all tongues
-/tongue/<language>/                   a tongue                            (class topic, kind language)
+/language/                              all languages
+/language/<language>/                   a language                            (class topic, kind language)
 /people/                              the landing page of People
 /things/                              the landing page of Things
 
@@ -41,7 +41,7 @@ reads from the data. Words in quotation marks are the words that the visitor rea
 /story/<slug>/                        a small coil
 /period/<ring>/                       redirect to /ring/<ring>/
 /area/<direction>/                    redirect to /toward/<direction>/
-/topic/<language>/                    redirect to /tongue/<language>/
+/topic/<language>/                    redirect to /language/<language>/
 /<class>/<slug>/<connection>/         every record of one long group of connections
 
 /by-name/                             every list by name
@@ -79,7 +79,7 @@ reads from the data. Words in quotation marks are the words that the visitor rea
 |---|---|---|---|
 | `period` | ring | `/ring/<ring>/` | permanent redirect to the ring |
 | `area` | direction | `/toward/<direction>/` | permanent redirect to the direction |
-| `topic`, kind `language` | tongue | `/tongue/<language>/` | permanent redirect to the tongue |
+| `topic`, kind `language` | language | `/language/<language>/` | permanent redirect to the language |
 | `topic`, every other kind | none | `/topic/<slug>/` | is the page |
 | `place` | none; labelled "place" | `/place/<slug>/` | is the page |
 | `story` | none; labelled "small coil" | `/story/<slug>/` | is the page |
@@ -123,8 +123,8 @@ a new slug, and no existing slug changes its meaning.
 | 6 | A direction | `/toward/<direction>/` | `direction` |
 | 7 | People | `/people/` | `people` |
 | 8 | Things | `/things/` | `things` |
-| 9 | Tongues | `/tongue/` | `tongues` |
-| 10 | A tongue | `/tongue/<language>/` | `tongue` |
+| 9 | Languages | `/language/` | `languages` |
+| 10 | A language | `/language/<language>/` | `language` |
 | 11 | A place | `/place/<slug>/` | `place` |
 | 12 | A monument or a site | `/monument/<slug>/` | `monument` |
 | 13 | A road or a crossing | `/route/<slug>/` | `route` |
@@ -346,7 +346,7 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
 ### 2.6 A direction
 
 - **Address:** `/toward/<direction>/`. **Family:** `direction`. **Class:** `area`.
-- **For:** one direction: its land, its peoples and tongues, its places, ring by ring.
+- **For:** one direction: its land, its peoples and languages, its places, ring by ring.
 - **Blocks:**
   1. The ring line with the direction only.
   2. The title, for example "Toward the north", and one sentence on the land.
@@ -355,7 +355,7 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
   5. "Ring by ring": every ring in order with its years and "<n> records", each a link to
      `/ring/<ring>/<direction>/`. A ring with none is named without a link.
   6. "Peoples of this direction", in alphabetical order.
-  7. "Tongues of this direction", in alphabetical order.
+  7. "Languages of this direction", in alphabetical order.
   8. "Places": the states and localities first, then the best-known places, then "All <n>".
   9. "From here, kept elsewhere": holders with the number of objects from this direction that each one keeps.
   10. The note on a contested land, where this direction holds one (section 2.30).
@@ -398,31 +398,31 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
 - **Data:** `areaView` groups of the class `object`; `connections` of each holder; `thumb()`.
 - **Title and description:** "Things"; the sentence of block 1.
 
-### 2.9 Tongues
+### 2.9 Languages
 
-- **Address:** `/tongue/`. **Family:** `tongues`. Landing page of the header word **Tongues**.
+- **Address:** `/language/`. **Family:** `languages`. Landing page of the header word **Languages**.
 - **Blocks:**
-  1. The title "Tongues" and the sentence "The languages of the land, and how each one was and is written."
-  2. "Tongues of the old writings": each with one name in its own script, in the order of time.
-  3. "Tongues spoken now": in alphabetical order, each with its name in the alphabet that its writers use.
+  1. The title "Languages" and the sentence "The languages of the land, and how each one was and is written."
+  2. "Languages of the old writings": each with one name in its own script, in the order of time.
+  3. "Languages spoken now": in alphabetical order, each with its name in the alphabet that its writers use.
   4. "Scripts": links to the subjects of the kind `script`.
-  5. The way on: "All directions", because a tongue belongs to a land.
+  5. The way on: "All directions", because a language belongs to a land.
 - **Data:** the records of `topic` with the kind `language`; `name()` for every form.
 - **Fields:** `names[]` with `lang` and `type: native`, `start`, `end`, and the edge `related_to` to its directions'
   peoples.
-- **Title and description:** "Tongues"; the sentence of block 1.
+- **Title and description:** "Languages"; the sentence of block 1.
 
-### 2.10 A tongue
+### 2.10 A language
 
-- **Address:** `/tongue/<language>/`. **Family:** `tongue`. **Class:** `topic`, kind `language`.
+- **Address:** `/language/<language>/`. **Family:** `language`. **Class:** `topic`, kind `language`.
 - **Blocks:**
-  1. The ring line, where the tongue has a ring; otherwise its direction alone.
-  2. The title, with the tongue's own name round the rim.
+  1. The ring line, where the language has a ring; otherwise its direction alone.
+  2. The title, with the language's own name round the rim.
   3. One sentence. For Meroitic also: "Meroitic can be read aloud but is not yet understood."
   4. "How it is written": the letters or signs as text, each script with its name.
   5. The account, with its source numbers.
   6. "Who speaks it" or "Who wrote it": peoples and persons.
-  7. "Things and works in this tongue".
+  7. "Things and works in this language".
   8. Names, dates and identifiers.
   9. The sources, and how to cite the page.
   10. The three ways.
@@ -445,7 +445,7 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
      place is held for: <rings>."
   7. "From here, kept elsewhere": each object with the line "From here. Kept in <holder>, <city>."
   8. "Monuments here", and "Places in it" with the units of government first.
-  9. "Peoples and tongues here".
+  9. "Peoples and languages here".
   10. "Near here": up to eight places and monuments within 50 km, each with its distance.
   11. "At a glance": position, facts, names in every form, the small drawing of where it lies, and the link "This
       direction on the map" to `/map/#direction-<direction>`.
@@ -609,7 +609,7 @@ whole without the colours.
   "Examples", ring by ring; "Where", direction by direction; the picture; "At a glance"; the sources and how to
   cite; the three ways.
 - **Data:** `recordView`. **Fields:** `example_of`, `related_to`, `about`.
-- A subject of the kind `script` has the block "Things written in it", and links to its tongues.
+- A subject of the kind `script` has the block "Things written in it", and links to its languages.
 
 ### 2.21 A museum or a library
 
@@ -735,7 +735,7 @@ whole without the colours.
   8. The other blocks of the page of its class, from "At a glance" on.
   9. The three ways.
 - **Data, fields and the second reader:** as for a quiet page. **Card:** always the text card.
-- **A people:** the title is the name that the community uses for itself. Block 8 has "Tongues", "Places" and
+- **A people:** the title is the name that the community uses for itself. Block 8 has "Languages", "Places" and
   "Persons". A painful event is one linked row there. Where a live sister has a page on the same people, the line
   "The same people, told by <museum>" stands in block 8. A people of the south has the sentence on 9 July 2011 of
   type 4.
@@ -890,7 +890,7 @@ The header stands in the black band. On a quiet page it stands on the plain grou
 | 3 | Directions | `/toward/` |
 | 4 | People | `/people/` |
 | 5 | Things | `/things/` |
-| 6 | Tongues | `/tongue/` |
+| 6 | Languages | `/language/` |
 | 7 | the field "Look for a name", with "Find" | `/search/` |
 | 8 | the theme switch | none |
 
@@ -1088,7 +1088,7 @@ its second reader first.
 7. The landing pages of People and Things stand at `/people/` and `/things/`, because each gathers several classes.
 8. States stand under the header word People, and holders and subjects under Things, because the header has five
    words.
-9. A tongue is a record of the class `topic` with the kind `language`.
+9. A language is a record of the class `topic` with the kind `language`.
 10. The slugs of the rings are those of section 1.2.
 11. The quiet dress goes to the frames of the kinds A, B and C. The kinds D, E, F and G keep the museum's usual
     dress with labelled accounts, so that the page of a people does not look like the page of a painful event. The
@@ -1118,7 +1118,7 @@ its second reader first.
 
 **Further needs that this document found:**
 
-- `standsFor` works for a whole class; a tongue needs it for one kind of the class `topic`.
+- `standsFor` works for a whole class; a language needs it for one kind of the class `topic`.
 - The kit reads labelled accounts (`:: view`) only in a story; a record under a frame needs them too.
 - No field of a record names its frame; this document uses `x.frame`.
 - The small drawing of a position and the map part are described in the architecture document, but not in
