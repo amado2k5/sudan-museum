@@ -1,0 +1,20 @@
+/* The colours of The Confluence, as site/design.json names them: straw in the light theme, river night in the dark one. */
+:root { color-scheme: light; --ground: #F1E3BC; --ground2: #E6D5A6; --ink: #1C1A17; --ink2: #4D463A; --rule: #776B48; --link: #6A1E47; --visited: #4A3A6E; --accent: #14110F; --on-accent: #F1E3BC; --focus: #6A1E47; --dye-orange: #904208; --dye-green: #2A6234; --focus-on-accent: #F0AFCF; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --ground: #101E20; --ground2: #1A2B2D; --ink: #F1E6C6; --ink2: #BFB594; --rule: #77819C; --link: #EBA9CB; --visited: #C3B6EE; --accent: #070A11; --on-accent: #F1E6C6; --focus: #EBA9CB; --dye-orange: #F0A35A; --dye-green: #86C993; --focus-on-accent: #EBA9CB; } }
+:root[data-theme="dark"] { color-scheme: dark; --ground: #101E20; --ground2: #1A2B2D; --ink: #F1E6C6; --ink2: #BFB594; --rule: #77819C; --link: #EBA9CB; --visited: #C3B6EE; --accent: #070A11; --on-accent: #F1E6C6; --focus: #EBA9CB; --dye-orange: #F0A35A; --dye-green: #86C993; --focus-on-accent: #EBA9CB; }
+
+/* Type: 19 px at the base, a scale of 1.2, and a larger base on large screens (docs/engineering/04-design-system.md, section 2.2). */
+:root {
+  --s-1: .8421rem; --s0: 1rem; --s1: 1.2rem; --s2: 1.44rem; --s3: 1.728rem; --s4: 2.0736rem; --s5: 2.4883rem;
+  --p4: .2105rem; --p8: .4211rem; --p12: .6316rem; --p16: .8421rem; --p24: 1.2632rem; --p32: 1.6842rem; --p48: 2.5263rem; --p64: 3.3684rem;
+  --reading: "Charis SIL", "Charis SIL Fallback", "Gentium Plus", "Noto Sans Coptic", "Harmattan", serif;
+  --interface: "Andika", "Andika Fallback", "Charis SIL", "Gentium Plus", "Noto Sans Coptic", "Harmattan", sans-serif;
+  --panel: 20px; --figure: 12px; --control: 999px;
+}
+html { font-size: 118.75%; }
+@media (min-width: 1600px) { html { font-size: 125%; } }
+@media (min-width: 1920px) { html { font-size: 131.25%; } }
+@media (min-width: 2560px) { html { font-size: 178.125%; } }
+@media (min-width: 3840px) { html { font-size: 262.5%; } }
+/* A projector of exactly 1280 by 720: the layout of a laptop with the body one step up. */
+@media (width: 1280px) and (height: 720px) { html { font-size: 125%; } }

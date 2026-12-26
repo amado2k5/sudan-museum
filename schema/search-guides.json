@@ -1,0 +1,58 @@
+{
+ "about": "The questions that \"Find\" must answer, each with the page that must stand first (docs/engineering/03-information-architecture.md, section 2.29). They prove the spellings of schema/search.json on the names of the thin slice. A spelling that only sounds like a name (Makouria for Makuria) is answered under \"Names that sound like it\", which this list does not ask for. The museum has no subject guide yet.",
+ "guides": [],
+ "first": [],
+ "start": {
+  "people": {}
+ },
+ "typed": [
+  [
+   "Old Dongola",
+   "/place/old-dongola/"
+  ],
+  [
+   "Dunqula",
+   "/place/old-dongola/"
+  ],
+  [
+   "دنقلا العجوز",
+   "/place/old-dongola/"
+  ],
+  [
+   "ⲧⲩⲛⲅⲩⲗ",
+   "/place/old-dongola/"
+  ],
+  [
+   "Makuria",
+   "/state/makuria/"
+  ],
+  [
+   "المقره",
+   "/state/makuria/"
+  ],
+  [
+   "المقرة",
+   "/state/makuria/"
+  ],
+  [
+   "Μακουρία",
+   "/state/makuria/"
+  ],
+  [
+   "Qasr Ibrim",
+   "/place/qasr-ibrim/"
+  ],
+  [
+   "قصر ابريم",
+   "/place/qasr-ibrim/"
+  ],
+  [
+   "Old Nubian",
+   "/language/old-nubian/"
+  ],
+  [
+   "23973.48",
+   "/object/letter-to-an-eparch-about-two-sons/"
+  ]
+ ]
+}

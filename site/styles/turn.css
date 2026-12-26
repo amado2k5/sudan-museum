@@ -1,0 +1,11 @@
+/* The one movement of the museum: from one direction to the next, the mark on the ring turns. The browser carries the mark
+   from the old page to the new one; a browser without this gives the new page at once, and so does a device that asks for
+   less movement. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  .mark { view-transition-name: turn; }
+  ::view-transition-group(turn) { animation-duration: 420ms; animation-timing-function: cubic-bezier(.4, 0, .2, 1); }
+  ::view-transition-old(turn) { display: none; }
+  ::view-transition-new(turn), ::view-transition-new(root) { animation: none; }
+  ::view-transition-old(root) { display: none; }
+}

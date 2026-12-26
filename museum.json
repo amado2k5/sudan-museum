@@ -13,7 +13,7 @@
  "scripts": [
   {"id": "arab", "lang": "ar", "font": "Harmattan"},
   {"id": "copt", "lang": "onw", "font": "Noto Sans Coptic"},
-  {"id": "grek", "lang": "grc", "font": "Charis SIL"}
+  {"id": "grek", "lang": "grc", "font": "Gentium Plus"}
  ],
  "map": {
   "frame": [21.5, 8.5, 39, 23.5],

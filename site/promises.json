@@ -1,0 +1,34 @@
+{
+ "v": 1,
+ "about": "What The Confluence promises its visitors, for the smoke test of a deploy. It has no tiles (its map is drawn from one small file of the build) and no media yet. The meeting of two names asks the graph service.",
+ "families": {
+  "ring": "/ring/",
+  "direction": "/toward/",
+  "language": "/language/",
+  "place": "/place/",
+  "monument": "/monument/",
+  "person": "/person/",
+  "state": "/state/",
+  "event": "/event/",
+  "object": "/object/",
+  "work": "/work/",
+  "holder": "/holder/",
+  "source": "/source/",
+  "story": "/story/",
+  "names": "/by-name/"
+ },
+ "search": [
+  "/search/index.json",
+  "/search/guides.json",
+  "/search/map.json"
+ ],
+ "atlas": false,
+ "media": false,
+ "texts": {
+  "index": "/search/text/index.json",
+  "word": "throne"
+ },
+ "graph": {
+  "record": "place/old-dongola"
+ }
+}
