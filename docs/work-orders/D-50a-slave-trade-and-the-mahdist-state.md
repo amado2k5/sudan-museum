@@ -39,8 +39,16 @@ The nineteenth century can be read without a verdict of the museum: who was raid
    - Left to those who use them: "the false prophet"; "dervishes"; "fanatics"; "reconquest"; "liberation".
 
 - **Sources, by whose account they carry:** **Core of the slave trade:** the consular reports printed in the Parliamentary Papers; the treaty between Britain and Egypt of 1877; Baker 1874 and Schweinfurth 1874, each a traveller's account with its date; Burckhardt, `source/burckhardt-nubia-1819`, on the market at Shendi, before 1820. **Scholars:** the open studies that `books-by-order.md` lists. **Egypt at the time:** the decrees of the government in Cairo, in a printed edition. **The peoples raided:** songs and memories that members of these peoples printed. **Core of the Mahdist state:** the Mahdi's own proclamations in a printed edition; Slatin 1896 and Ohrwalder 1892, both edited by the intelligence officer Wingate, and the page says so; Churchill, The River War, 1899, for the count at Omdurman, with who counted. **Sunni sources:** the letters of the scholars of Khartoum and Cairo against the claim. **The Ansar:** their own editions of the prayers and proclamations. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Whose own voice is it?** By “A framed page”, step 3:
+
+   | Source | The community's own account |
+   |---|---|
+   | the proclamations of Muhammad Ahmad, and what the Ansar have printed | yes, for the Ansar |
+   | a text by a Dinka, a Nuba or a Shilluk writer, or a named teller in a scholar's book | yes, for that people; the scholar is named |
+   | Slatin, Ohrwalder and every traveller or officer | no |
+
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/slave-trade-and-the-mahdist-state.json` with the step `{ "name": "slave-trade-and-the-mahdist-state", "run": "selected", "stage": "library", "list": "slave-trade-and-the-mahdist-state" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `schema/sources.json` and what follows from it (“A new source”). A page without a record gets it by “Records by hand”, in `ingest/selected/slave-trade-and-the-mahdist-state.json` with the step `{ "name": "slave-trade-and-the-mahdist-state", "run": "selected", "stage": "library", "list": "slave-trade-and-the-mahdist-state" }` at the end of `ingest/order.json`; `ingest/frames.json` for a record that an importer made; a record by hand carries `x.frame` itself.
 
 ## Steps
 
@@ -56,7 +64,7 @@ The nineteenth century can be read without a verdict of the museum: who was raid
 
 3. **Write this card** in `content/tensions/`, with `by`, `written`, `question`, `agreed`, `open` and `readings`, and name it in the key `x.tensions` of the record on which it stands: the theme prints a card only on a framed page.
 
-   | Card | Readings, by the row of section 5 of the frames | Stands on |
+   | Card | Readings, in the order of the accounts on its page | Stands on |
    |---|---|---|
    | `was-the-mahdi-a-reformer-a-liberator-or-a-claimant.json`, “Was the Mahdi a reformer, a liberator or a claimant” | `As Sunni tradition tells it`; `Academic debate`; `Ansar's own account` | `person/muhammad-ahmad` |
 
@@ -73,7 +81,9 @@ The nineteenth century can be read without a verdict of the museum: who was raid
    - `slave-trade-and-turkish-and-egyptian-rule`: `pacified`, `opened`, `civilised`
    - `mahdi-and-mahdist-state`: `the false prophet`, `dervishes`, `fanatics`, `reconquest`, `liberation`
 
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+   **The frame on the record.** A record by hand carries `x.frame` itself. These records come from an importer, which writes no frame, so each gets its row in `ingest/frames.json`: `"state/turkish-and-egyptian-rule": "slave-trade-and-turkish-and-egyptian-rule"`, `"person/muhammad-ahmad": "mahdi-and-mahdist-state"`, `"state/mahdist-state": "mahdi-and-mahdist-state"`. If another record of the table came with an import, it gets its row in the same way. “A framed page”, step 11, says what the gate does with it.
+
+5. For every account of a row that has no source of its holder, do what “A framed page”, step 4, says: one gap may stand under its label with its one sentence, and a page with two gaps waits. Ask `ground-work` once for the sources that are missing. The other pages of the order are merged without a page that waits.
 6. Two fresh readers for each page and each card, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -98,8 +108,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | no hit |
-| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/topic/the-slave-trade-of-the-nineteenth-century.md content/en/state/turkish-and-egyptian-rule.md content/en/person/muhammad-ahmad.md content/en/state/mahdist-state.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I -c "import json;d={r['id'] for r in json.load(open('content/reviews/pages.json'))['reviewed']};want='topic/the-slave-trade-of-the-nineteenth-century state/turkish-and-egyptian-rule person/muhammad-ahmad state/mahdist-state tension/was-the-mahdi-a-reformer-a-liberator-or-a-claimant'.split();print(sum(x in d for x in want))"` | 5: 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/topic/the-slave-trade-of-the-nineteenth-century.md content/en/state/turkish-and-egyptian-rule.md content/en/person/muhammad-ahmad.md content/en/state/mahdist-state.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; a warning “longer than 1.5” stops nobody: the page says why an account is short |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-50a-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 5: a proclamation of the Mahdi that is known only through Wingate's book is given as such. |
 | `for p in topic/the-slave-trade-of-the-nineteenth-century state/turkish-and-egyptian-rule person/muhammad-ahmad state/mahdist-state; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands: run this after the lines |
 | “The proof of a content order” of this folder's README | all rows |

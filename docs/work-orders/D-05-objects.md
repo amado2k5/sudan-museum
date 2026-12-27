@@ -56,7 +56,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `wc -l data/object/*.jsonl` | the number of the plan and three letters more; it is named by holder |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-05-reader.md 100` | 100 rows, 0 open: object, sentence on its provenance, the holder's words, and last the answer |
 | `cat data/object/*.jsonl` piped to `grep -vc held_by` | 0 |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

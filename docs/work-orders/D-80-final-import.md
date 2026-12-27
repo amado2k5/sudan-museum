@@ -59,7 +59,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-80-reader.md` | one row for each removed record and each new picture that waited, and last the answer; 0 open |
 | `python3 -I docs/work-orders/proof.py base` | 0 faults |
 | `python3 -I docs/work-orders/proof.py pictures` and `python3 -I docs/work-orders/proof.py accounts all` | 0 waiting without a row in `docs/work-orders/QUESTIONS.md`; no record twice |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 | `python3 -I docs/work-orders/proof.py lines` | 0 faults |
 | `node .engine/bin/museum.ts check:launch`, when every order of the head is merged; else `check:launch --list` | passes; else the list stands in the pull request, and no point of it comes from this import |
 

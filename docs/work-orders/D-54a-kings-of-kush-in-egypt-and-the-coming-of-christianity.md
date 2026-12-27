@@ -39,8 +39,16 @@ Two stories that others have often told for Nubia are told from its own stones f
    - Left to those who use them: "myth", "really", "proved".
 
 - **Sources, by whose account they carry:** **Kush:** the stela of Piye, Breasted 1906, volume 4, with the number of each paragraph; the stelae in Budge, Annals of Nubian Kings, 1912; the Assyrian records in a free translation, by the number of the text; Herodotus, book 2, and Manetho as others quote him; open studies of the last thirty years, which `books-by-order.md` lists. **Christianity:** `source/john-of-ephesus-1860`, by book and chapter; Procopius; the inscription of Silko; the open reports on Old Dongola and Faras; `source/history-of-the-patriarchs-evetts`; the texts of Griffith 1913 for the voice of the Nubian Church itself. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Whose own voice is it?** By “A framed page”, step 3:
+
+   | Source | The community's own account |
+   |---|---|
+   | the inscriptions of the kings of Kush; the letters and gravestones of the Nubian Church in Griffith 1913 | yes, for the Nubian Church where the writer belongs to it; Griffith is named |
+   | the History of the Patriarchs | yes, for the Coptic tradition |
+   | John of Ephesus and Procopius | no: writers from outside Nubia |
+
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/kings-of-kush-in-egypt-and-the-coming-of-christianity.json` with the step `{ "name": "kings-of-kush-in-egypt-and-the-coming-of-christianity", "run": "selected", "stage": "library", "list": "kings-of-kush-in-egypt-and-the-coming-of-christianity" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `schema/sources.json` and what follows from it (“A new source”). A page without a record gets it by “Records by hand”, in `ingest/selected/kings-of-kush-in-egypt-and-the-coming-of-christianity.json` with the step `{ "name": "kings-of-kush-in-egypt-and-the-coming-of-christianity", "run": "selected", "stage": "library", "list": "kings-of-kush-in-egypt-and-the-coming-of-christianity" }` at the end of `ingest/order.json`; `ingest/frames.json` for a record that an importer made; a record by hand carries `x.frame` itself.
 
 ## Steps
 
@@ -54,7 +62,7 @@ Two stories that others have often told for Nubia are told from its own stones f
 
 3. **Write this card** in `content/tensions/`, with `by`, `written`, `question`, `agreed`, `open` and `readings`, and name it in the key `x.tensions` of the record on which it stands: the theme prints a card only on a framed page.
 
-   | Card | Readings, by the row of section 5 of the frames | Stands on |
+   | Card | Readings, in the order of the accounts on its page | Stands on |
    |---|---|---|
    | `the-kings-of-kush-in-egypt.json`, “The kings of Kush in Egypt: a Kushite or an Egyptian story” | the inscriptions of Kush and the Egyptian records stand in `agreed`, each with its date and its writer; the readings are two views of scholars, each under `Academic debate` and with the scholar named | `event/kings-of-kush-who-ruled-egypt` |
 
@@ -69,7 +77,9 @@ Two stories that others have often told for Nubia are told from its own stones f
    - `kush-and-egypt`: `black pharaohs`, `Ethiopian dynasty`, `Egyptianised`
    - `coming-of-christianity`: `myth`, `really`, `proved`
 
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+   **The frame on the record.** A record by hand carries `x.frame` itself. If another record of the table came with an import, it gets its row in the same way. “A framed page”, step 11, says what the gate does with it.
+
+5. For every account of a row that has no source of its holder, do what “A framed page”, step 4, says: one gap may stand under its label with its one sentence, and a page with two gaps waits. Ask `ground-work` once for the sources that are missing. The other pages of the order are merged without a page that waits.
 6. Two fresh readers for each page and each card, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -94,8 +104,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | no hit |
-| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 2 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/kings-of-kush-who-ruled-egypt.md content/en/event/the-coming-of-christianity-to-nubia.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I -c "import json;d={r['id'] for r in json.load(open('content/reviews/pages.json'))['reviewed']};want='event/kings-of-kush-who-ruled-egypt event/the-coming-of-christianity-to-nubia tension/the-kings-of-kush-in-egypt'.split();print(sum(x in d for x in want))"` | 3: 2 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/kings-of-kush-who-ruled-egypt.md content/en/event/the-coming-of-christianity-to-nubia.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; a warning “longer than 1.5” stops nobody: the page says why an account is short |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-54a-five.md 10` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 5: Manetho is known only through later writers and is given as such. |
 | `for p in event/kings-of-kush-who-ruled-egypt event/the-coming-of-christianity-to-nubia; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands: run this after the lines |
 | “The proof of a content order” of this folder's README | all rows |

@@ -30,7 +30,7 @@ The page “The sultanates: the Funj at Sennar, Darfur, Taqali” at `/ring/sult
 
 1. Branch `wo/D-19-sultanates` from `main`. List the records of the ring by class, direction and importance, from `docs/work-orders/accounts.md` and `data/`.
 2. **The text of the ring,** as “A ring”, step 2, says. Its topics, each told only as far as an opened source says it: the Funj at Sennar and the Abdallab; the Keira sultans of Darfur; Taqali; the Shilluk kings; Suakin under the Ottomans; schools and holy families along the Nile, with the link to D-54b; the caravans, and the people who were taken along them as slaves; the Shaigiya; the Hamaj regents; the end at Sennar in 1821.
-3. **Names that must have a page:** “Funj Sultanate” Q1475713, “Sennar” Q611867, “Amara Dunqas”, “Abdallabi tribe”, “Badi II”, “Badi III”, “Badi IV”, “Hamaj Regency”, “Sultanate of Darfur” Q1474791, “Sulayman Solong”, “Keira dynasty”, “Kobbei”, “Taqali” Q1111926, “Tunjur kingdom”, “Shilluk Kingdom” Q3482103, “Fazughli”, “Funj people”, “Funj Chronicle”, “Suakin” Q571215, “James Bruce”, “William George Browne”, “Mek Nimr”, “Darb El Arba'īn” Q12211544. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its title and the reason; one row may hold several.
+3. **Names that must have a page:** “Funj Sultanate” Q1475713, “Sennar” Q611867, “Amara Dunqas”, “Abdallabi tribe”, “Badi II”, “Badi III”, “Badi IV”, “Hamaj Regency”, “Sultanate of Darfur” Q1474791, “Sulayman Solong”, “Keira dynasty”, “Kobbei”, “Taqali” Q1111926, “Tunjur kingdom”, “Shilluk Kingdom” Q3482103, “Fazughli”, “Funj people”, “Funj Chronicle”, “Suakin” Q571215, “James Bruce”, “William George Browne”, “Mek Nimr”, “Darb El Arba'īn” Q12211544. Without a record: a state, a place, a monument, an event or a work gets a row in `docs/work-orders/QUESTIONS.md` with its title and the reason; one row may hold several. A person gets none: persons without a record are one number in the pull request.
 4. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 5. Build. Look at `/ring/sultanates/` and at the ring in each of the five directions, `/ring/sultanates/north/` and the others: the right records, the sentence for an empty panel where there are none, **Round**, **Outward** and **Inward** lead on. Read the page aloud against its sources.
 
@@ -61,4 +61,4 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; names that are not in the import.
+“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; how many names have no record, as one number.

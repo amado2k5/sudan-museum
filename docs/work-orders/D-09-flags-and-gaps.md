@@ -30,17 +30,17 @@ Every record carries the flags that protect it, before anybody writes about it. 
 1. Read `HARVEST-STATUS.md`. Run the whole import once more with every step, and `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
 2. List every flag with its number, and every flagged record by class. The second reader reads each of these records against its sources.
 3. For each of the 17 rows of the frames, section 2, find the records that it covers, and look that each has `contested` or its frame. What is missing goes into `contested` of `ingest/places.json` (a place) or of `ingest/wikidata.json` (all others), or as `"flags":["contested"]` into the list of a record by hand; then the import runs again. `schema/caution.json` is not touched.
-4. Read 200 records that have no flag, chosen as every n-th over all classes, and look for a prophet, a Companion, remains, the modern dead, a tie to an organisation of the hard block, a fact of South Sudan after 9 July 2011, and a living private person.
+4. Read 200 records that have no flag, chosen as every n-th over all classes, and look for a prophet, a Companion, remains, the modern dead, a tie to an organisation of the hard block, a fact of South Sudan after 9 July 2011, and a living private person. Such a finding is told to the lead outside the repository, and the pull request gives a number.
 5. Every picture that waits gets its look, and the import and the packing run again.
 6. Write `docs/work-orders/accounts.md` as “How the accounts are shared out” says: one table with the columns record (the id between backticks), label, class, ring, direction, importance, order. The order is the last column, and nothing else stands in it. One order for each record. A record of two rings goes to the ring of its beginning.
-7. Write `docs/work-orders/missing.md` from `ingest/reports/missing.json`: for each class, how many records have no date, place, picture, licence or second source; for each ring and each direction, how many records there are; which rows of `index/must-not-miss/` have no record, and why. Send it to `ground-work` as one request.
+7. Write `docs/work-orders/missing.md` from `ingest/reports/missing.json`: for each class, how many records have no date, place, picture, licence or second source; for each ring and each direction, how many records there are; which places, states, buildings, events and works of `index/must-not-miss/` have no record, and why. Persons without a record are one number, without a name, a label or a reason. Send it to `ground-work` as one request.
 8. Second reader, repair in the settings, import again, check, build.
 
 ## Rules of this order
 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
-- A protective flag is never removed by whoever gains from its removal. A second, independent reader decides, with a line in the review file.
+- No order removes a flag of `schema/flags.lock.json`. The flag `contested` stays also when the page is written and read.
 - The reports name no private person and no id of a private list.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
@@ -56,7 +56,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py accounts all` | no record twice, no order that this folder lacks, the number for each order; the records of importance 1 without a row are rings, directions, sources and records under a frame |
 | `node .engine/bin/museum.ts ingest --on <today>` a second time, then `git status --short` | no new change |
 | `node .engine/bin/museum.ts private:check --on <today>` | 0 |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

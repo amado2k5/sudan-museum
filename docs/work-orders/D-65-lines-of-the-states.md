@@ -68,7 +68,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py lines` | “18 states by 14 rings”, 0 faults: each line has at most 200 signs, a source that the museum has, and its place; the lines and the “none” are 252 together |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-65-reader.md 1` | one row for each line, 0 open |
 | `node .engine/bin/museum.ts check:launch --list` piped to `grep -c -e 'has no line for' -e 'has no record'` | 0 |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

@@ -3,10 +3,10 @@
 | | |
 |---|---|
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
-| Needs | the thin slice (merged as pull request 12). It needs no harvest and can be done now |
+| Needs | the thin slice (merged as pull request 12). It needs no harvest. The three private lists stand in their folder before phase B starts |
 | May run beside | nothing. D-66 reads its files and comes after it |
 | Model | Sonnet |
-| Size | 14 rings, 5 directions, 15 holders, 29 sources; 47 files of the slice (counted with `wc -l < ingest/own-manifest.jsonl`) |
+| Size | 14 rings, 5 directions, 15 holders, 28 sources; 47 files of the slice (counted with `wc -l < ingest/own-manifest.jsonl`) |
 | Second reader | no |
 
 ## Goal
@@ -95,7 +95,7 @@ The museum has its fourteen rings with their years, its five directions with the
    | `holder/nubian-museum-aswan` | Nubian Museum | Aswan, Egypt | Q2354677 | `source/wikidata` |
 
    A further holder gets its row in the order that first names it: D-55 or D-80.
-8. `schema/sources.json`: 29 rows, the slice's ten and these nineteen, letter by letter. `lic` is a class of the engine's `schema/licences.json`; `terms` are the words that the ground work read for the museums of Iraq, Morocco and Egypt, or on the holder's own page on 26 December 2026.
+8. `schema/sources.json`: 28 rows, the slice's ten and these eighteen, letter by letter. `lic` is a class of the engine's `schema/licences.json`; `terms` are the words that the ground work read for the museums of Iraq, Morocco and Egypt, or on the holder's own page on 26 December 2026.
 
    ```json
    {"id": "source/met", "kind": "museum-collection", "label": "The Met Open Access", "desc": "The open records and pictures of the Metropolitan Museum of Art, New York", "lic": "cc0", "url": "https://www.metmuseum.org/", "publisher": "The Metropolitan Museum of Art", "terms": "CC0 1.0 (The Met Open Access, isPublicDomain=true)"}
@@ -108,21 +108,22 @@ The museum has its fourteen rings with their years, its five directions with the
    {"id": "source/penn-museum", "kind": "museum-collection", "label": "Penn Museum: collections data", "desc": "The records, without pictures, of the museum that dug at Karanog, Buhen and Areika", "lic": "cc-by", "url": "https://www.penn.museum/collections/data.php", "publisher": "University of Pennsylvania Museum of Archaeology and Anthropology", "terms": "CC BY 4.0 (Penn Museum collections data; images not included)"}
    {"id": "source/pleiades", "kind": "gazetteer", "label": "Pleiades", "desc": "A gazetteer of ancient places", "lic": "cc-by", "url": "https://pleiades.stoa.org/", "publisher": "Institute for the Study of the Ancient World, New York University, and the Ancient World Mapping Center", "terms": "CC BY 3.0"}
    {"id": "source/al-thurayya", "kind": "gazetteer", "label": "al-Thurayya", "desc": "A gazetteer of places and roads that geographers in Arabic described", "lic": "cc-by", "url": "https://althurayya.github.io/", "publisher": "Masoumeh Seydi and Maxim Romanov", "terms": "CC BY 4.0"}
-   {"id": "source/wikimedia-commons", "kind": "media-collection", "label": "Wikimedia Commons", "desc": "The media library of the Wikimedia projects. Each file keeps its own licence and credit", "lic": "cc-by-sa", "url": "https://commons.wikimedia.org/", "publisher": "Wikimedia Foundation", "terms": "The licence of each file, as its own page prints it"}
-   {"id": "source/nasa", "kind": "media-collection", "label": "NASA, images and media", "desc": "Pictures of the land from the air and from space", "lic": "us-gov", "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/", "publisher": "National Aeronautics and Space Administration", "terms": "Work of the United States Government; a picture of a third party is marked on its page and is not used"}
+   {"id": "source/wikimedia-commons", "kind": "media-collection", "label": "Wikimedia Commons", "desc": "The media library of the Wikimedia projects. Its text is CC BY-SA 4.0; each file keeps its own licence and credit", "lic": "cc-by-sa", "url": "https://commons.wikimedia.org/", "publisher": "Wikimedia Foundation", "terms": "CC BY-SA 4.0"}
+   {"id": "source/nasa", "kind": "media-collection", "label": "NASA, images and media", "desc": "Pictures of the land from the air and from space. A picture of a third party is marked on its page and is not used", "lic": "us-gov", "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/", "publisher": "National Aeronautics and Space Administration", "terms": "Public domain: a work of the United States Government"}
    {"id": "source/copernicus-dem", "kind": "dataset", "label": "Copernicus DEM GLO-30", "desc": "A model of the heights of the ground, with one height for about every 30 metres", "lic": "copernicus", "url": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM", "publisher": "European Union and ESA, for the Copernicus programme; the provider of the model is Airbus Defence and Space GmbH", "terms": "Copernicus DEM GLO-30 licence. © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"}
    {"id": "source/esa-worldcover", "kind": "dataset", "label": "ESA WorldCover 2021", "desc": "A map of the land cover of the world for 2021, with one value for every 10 metres", "lic": "cc-by", "url": "https://esa-worldcover.org/en/data-access", "publisher": "European Space Agency (ESA) and the ESA WorldCover consortium", "terms": "CC BY 4.0. © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium"}
    {"id": "source/openstreetmap", "kind": "dataset", "label": "OpenStreetMap", "desc": "The free map of the world, made by its contributors", "lic": "odbl", "url": "https://www.openstreetmap.org/copyright", "publisher": "OpenStreetMap contributors", "terms": "ODbL 1.0. © OpenStreetMap contributors"}
    {"id": "source/natural-earth", "kind": "dataset", "label": "Natural Earth", "desc": "A map of the world at small scales, made for map makers", "lic": "pd", "url": "https://www.naturalearthdata.com/", "publisher": "Tom Patterson, Nathaniel Vaughn Kelso and contributors", "terms": "Public domain. Made with Natural Earth."}
-   {"id": "source/geoboundaries", "kind": "dataset", "label": "geoBoundaries", "desc": "Open outlines of units of government. Each file names its own source", "lic": "cc-by", "url": "https://www.geoboundaries.org/", "publisher": "William & Mary geoLab", "terms": "The licence of the file of Sudan's states, as its own metadata prints it"}
+   {"id": "source/geoboundaries", "kind": "dataset", "label": "geoBoundaries", "desc": "Open outlines of units of government. The file of Sudan's states is that of the Information Management Working Group and OCHA, for 2020; each file names its own source and licence", "lic": "cc-by", "url": "https://www.geoboundaries.org/", "publisher": "William & Mary geoLab", "terms": "CC BY 3.0 IGO"}
    {"id": "source/hdx", "kind": "dataset", "label": "Humanitarian Data Exchange", "desc": "A collection of data sets of many bodies; read for places, numbers and their dates, and linked", "lic": "read-only", "url": "https://data.humdata.org/", "publisher": "United Nations Office for the Coordination of Humanitarian Affairs", "terms": "By data set. “CC BY-IGO” without a version is no open licence: facts and a link, nothing copied"}
-   {"id": "source/zenodo", "kind": "dataset", "label": "Zenodo", "desc": "A store of research data and articles. Each record names its own licence", "lic": "cc-by", "url": "https://zenodo.org/", "publisher": "CERN", "terms": "The licence of each record, as its own page prints it; a record under another licence than CC BY or CC0 is a source of its own"}
    ```
+
+   These eighteen rows passed `check schema` in a scratch copy: `terms` reads as the class in `lic`. The words of the three sources whose files differ were read on 26 December 2026: Wikimedia Commons at the foot of its first page; NASA on the page of the row; geoBoundaries in the metadata of its file for Sudan's states (`boundaryLicense`). Zenodo has a licence for each record and so no row here: D-08 writes one for each record that it uses.
 
    **Who checks a licence:** the builder of this order opens the `url` of each row, after its `robots.txt` was read in a command of its own, and compares. A page that is closed or refuses leaves the row as it is; D-05, D-06, D-08 and D-60 then compare `lic` and `terms` with the manifest line of the first file that they import. A page or a line that says something stricter than the row is a question, and nothing of that source is imported before the answer. Books and articles get their records from D-08.
 9. **Four files that the importers and checks read, in the shape of the code.**
    - `schema/states.json`: `about` and five empty lists, `line`, `dynasties`, `eras`, `others`, `out`. D-04 fills them.
-   - `schema/caution.json`: this file leaves people **out**; it flags nobody. Three patterns are needed, because a missing one matches everybody. “(?!)” matches nothing: `{"about":"This museum leaves no person and no event out by the words of a description. Who is left out by name stands in leave_out of ingest/wikidata.json.","keep":[],"person_desc":"(?!)","person_occupation":"(?!)","event_desc":"(?!)"}`.
+   - `schema/caution.json`: this file leaves people **out**; it flags nobody. Three patterns are needed, because a missing one matches everybody. “(?!)” matches nothing: `{"about":"This museum leaves no person and no event out by the words of a description.","keep":[],"person_desc":"(?!)","person_occupation":"(?!)","event_desc":"(?!)"}`.
    - `schema/first-rank.json`: `about`, `person` [], `event` [], `monument` []. The engine gives importance 1 among these classes to its slugs alone; D-04 fills it.
    - `schema/former.json`: `{"about":"Former addresses of this museum, and the record that took the place of each.","former":{},"gone":{}}`. The import writes rows of its own into this file. So a row by hand is added only after the import of the same pull request has run, and never before it.
 10. **One message to `ground-work`,** as “Ask the ground work” says, unless the same request has been answered since. Some of it was asked on 26 December 2026 in `/Volumes/LaCie/country-museums/REQUESTS-pakistan-yemen-sudan-algeria.md`: read that file first, and name only what is new. The whole list:
@@ -154,10 +155,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py base` | 14 rings in order, the last without an end, each beginning where the one before it ends; 15 holders and 29 sources, and the `source` of each holder has its row; five lists in `schema/states.json`; three patterns that match nothing; five chief places; 47 of 47 own files |
-| `wc -l data/period/schema-00.jsonl data/area/schema-00.jsonl data/holder/schema-00.jsonl data/source/schema-00.jsonl` | 14, 5, 15 and 29 lines |
+| `python3 -I docs/work-orders/proof.py base` | 14 rings in order, the last without an end, each beginning where the one before it ends; 15 holders and 28 sources, and the `source` of each holder has its row; five lists in `schema/states.json`; three patterns that match nothing; five chief places; 47 of 47 own files |
+| `wc -l data/period/schema-00.jsonl data/area/schema-00.jsonl data/holder/schema-00.jsonl data/source/schema-00.jsonl` | 14, 5, 15 and 28 lines |
 | `grep -o 'href="/ring/[a-z-]*/"' dist/ring/index.html` piped to `sort -u` and `wc -l` | 14 |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

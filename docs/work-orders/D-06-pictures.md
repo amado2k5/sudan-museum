@@ -7,7 +7,7 @@
 | May run beside | D-07 and D-08; all three write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet for the import; Opus for every look |
 | Size | not measured: no harvest yet |
-| Second reader | yes: an independent reader for every protective flag that was removed, and for a sample of 300 pictures that passed; two readers where the rule asks for two |
+| Second reader | yes: an independent reader for a sample of 300 pictures that passed; two readers where the rule asks for two |
 
 ## Goal
 
@@ -37,7 +37,7 @@ Pages have pictures with their maker, licence and a description for people who c
 7. Write the alt text of each picture that is the first of a record of importance 1 or 2 into `ingest/alt.json` (never into `data/`): what is seen, 20 to 160 signs, without a judgment.
 8. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`. In `schema/picture-links.json` take away each entry under `none` whose record has a picture now.
 9. Write `docs/work-orders/pictures-to-delete.md`: the files that must not be in the bucket, by file name and reason, for the founder. If there is none, the file says so with the day. It names no person.
-10. Second reader: every protective flag that was removed, and 300 pictures that passed (all of them when there are fewer). Repair, and run step 8 again.
+10. Second reader: 300 pictures that passed (all of them when there are fewer). Repair, and run step 8 again. No flag of `schema/flags.lock.json` is removed.
 
 ## Rules of this order
 
@@ -60,8 +60,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check depiction` and `check licences` | both pass |
 | `python3 -I docs/work-orders/proof.py pictures` | 0 waiting pictures without a row in `docs/work-orders/QUESTIONS.md`; 0 rows of `ingest/alt.json` without their three parts; 0 first pictures of importance 1 and 2 without a row |
 | `grep -c '20[0-9][0-9]-[01][0-9]-[0-3][0-9]' docs/work-orders/pictures-to-delete.md` | 1 or more: the day |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-06-reader.md` | 300 rows or all pictures that passed, and every removed flag; 0 open |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-06-reader.md` | 300 rows or all pictures that passed; 0 open |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

@@ -38,9 +38,17 @@ Five pieces of land and one border can be read with what was signed and judged i
    - The museum's own words: "the Hala'ib Triangle, which Egypt administers and Sudan claims": the same words as Egypt's museum is asked to use; every map carries both lines.
    - Left to those who use them: "occupied"; "Egyptian" or "Sudanese" as a settled fact.
 
-- **Sources, by whose account they carry:** **Core:** the result of the vote of January 2011 as its commission printed it; the final award of the Permanent Court of Arbitration of 22 July 2009, read to its dissent; the agreement of 19 January 1899 and the administrative order of 1902, in a printed edition; for al-Fashaga the treaty of 1902 between Britain and Ethiopia and the exchange of notes of 1972. **States:** official pages and published statements of Egypt, Sudan, South Sudan and Ethiopia, each with its day. **Communities:** the Ngok Dinka and the Misseriya in their submissions to the court and their own publications; Bisharin and Ababda writers. **Scholars:** the open studies that `books-by-order.md` lists. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Sources, by whose account they carry:** **Core:** the result of the vote of January 2011 as its commission printed it; the final award of the Permanent Court of Arbitration of 22 July 2009, read to its dissent; the agreement of 19 January 1899 and the administrative order of 1902, in a printed edition; for al-Fashaga the treaty of 1902 between Britain and Ethiopia and the exchange of notes of 1972. **States:** official pages and published statements of Egypt, Sudan, South Sudan and Ethiopia, each with its day. **Communities:** named witnesses of the Ngok Dinka and the Misseriya in the papers of the court, and what both peoples have published; Bisharin and Ababda writers. **Scholars:** the open studies that `books-by-order.md` lists. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Whose own voice is it?** By “A framed page”, step 3:
+
+   | Source | The community's own account |
+   |---|---|
+   | the words of a named witness of the Ngok Dinka or the Misseriya, as the papers of the court at The Hague print them | yes, for that people; the papers are named |
+   | the memorials of the two parties before the court | no: one is of the government, the other of the movement that signed the agreement of 2005 |
+   | a Bisharin or an Ababda writer | yes, for that people |
+
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/the-line-of-2011-and-the-borders.json` with the step `{ "name": "the-line-of-2011-and-the-borders", "run": "selected", "stage": "library", "list": "the-line-of-2011-and-the-borders" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `schema/sources.json` and what follows from it (“A new source”). A page without a record gets it by “Records by hand”, in `ingest/selected/the-line-of-2011-and-the-borders.json` with the step `{ "name": "the-line-of-2011-and-the-borders", "run": "selected", "stage": "library", "list": "the-line-of-2011-and-the-borders" }` at the end of `ingest/order.json`; `ingest/frames.json` for a record that an importer made; a record by hand carries `x.frame` itself.
 
 ## Steps
 
@@ -56,9 +64,9 @@ Five pieces of land and one border can be read with what was signed and judged i
 
 3. **Write this card** in `content/tensions/`, with `by`, `written`, `question`, `agreed`, `open` and `readings`, and name it in the key `x.tensions` of the record on which it stands: the theme prints a card only on a framed page.
 
-   | Card | Readings, by the row of section 5 of the frames | Stands on |
+   | Card | Readings, in the order of the accounts on its page | Stands on |
    |---|---|---|
-   | `why-the-south-left.json`, “Why the south left” | `Official position of South Sudan`; `Official position of Sudan`; `Academic consensus` | `event/the-separation-of-south-sudan-in-2011` |
+   | `why-the-south-left.json`, “Why the south left” | `Academic consensus`; `Official position of South Sudan`; `Official position of Sudan` | `event/the-separation-of-south-sudan-in-2011` |
 
 4. **The record of each page.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Where D-02 or D-04 made the record, its id and its data stay, and it gets what it lacks of this table; an item that D-04 filed under another id gets the id of this table by a row in `keep` of `ingest/wikidata.json`. Where no record is there, write it by hand as the table has it. `x.s.tie` names the source of the `tie`; if the source says a `desc` or a `tie` otherwise, write what the source says.
 
@@ -73,6 +81,8 @@ Five pieces of land and one border can be read with what was signed and judged i
    - `separation-and-abyei`: `secession`, `lost south`
    - `borders-of-1899-and-1902`: `occupied`. “Egyptian” and “Sudanese” as a settled fact are held by the readers, because the two words stand in the labels.
 
+   **The frame on the record.** A record by hand carries `x.frame` itself. These records come from an importer, which writes no frame, so each gets its row in `ingest/frames.json`: `"place/abyei": "separation-and-abyei"`, `"place/halaib-triangle": "borders-of-1899-and-1902"`, `"place/al-fashaga": "borders-of-1899-and-1902"`. If another record of the table came with an import, it gets its row in the same way. “A framed page”, step 11, says what the gate does with it.
+
 5. **The papers of the United Nations and UNESCO for this order.** “The papers of the United Nations and UNESCO” of this folder's README says how one is asked for and what stands on the page without it. No page of this order waits for one.
 
    | Paper | It carries | Without it the page |
@@ -82,7 +92,7 @@ Five pieces of land and one border can be read with what was signed and judged i
    | Letters of Egypt and Sudan to the Security Council on the triangle, from 1958 on | the claims of both states, with their days | gives each claim as an official page or an open study with the text of the letter prints it, and names both the letter and the study |
    | The notes of Ethiopia and Sudan of 1972 on their border, in the United Nations Treaty Series | what the two states agreed on the farms of al-Fashaga | tells it from an open study that quotes the notes; else the gap is named |
 
-6. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+6. For every account of a row that has no source of its holder, do what “A framed page”, step 4, says: one gap may stand under its label with its one sentence, and a page with two gaps waits. Ask `ground-work` once for the sources that are missing. The other pages of the order are merged without a page that waits.
 7. Two fresh readers for each page and each card, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -108,8 +118,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | no hit |
-| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/event/the-separation-of-south-sudan-in-2011.md content/en/place/abyei.md content/en/place/halaib-triangle.md content/en/place/al-fashaga.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I -c "import json;d={r['id'] for r in json.load(open('content/reviews/pages.json'))['reviewed']};want='event/the-separation-of-south-sudan-in-2011 place/abyei place/halaib-triangle place/al-fashaga tension/why-the-south-left'.split();print(sum(x in d for x in want))"` | 5: 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/event/the-separation-of-south-sudan-in-2011.md content/en/place/abyei.md content/en/place/halaib-triangle.md content/en/place/al-fashaga.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; a warning “longer than 1.5” stops nobody: the page says why an account is short |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-51-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 4: the award of 2009 changed the borders of an expert commission in part: the page says which part it kept and which it changed. |
 | `for p in event/the-separation-of-south-sudan-in-2011 place/abyei place/halaib-triangle place/al-fashaga; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands: run this after the lines |
 | “The proof of a content order” of this folder's README | all rows |

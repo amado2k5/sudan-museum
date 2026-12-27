@@ -6,7 +6,7 @@
 | Needs | D-09; D-66 for the quiet dress |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
-| Size | 8 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
+| Size | 9 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
 
 ## Goal
@@ -55,8 +55,17 @@ The hardest pages of the Republic before 2003 tell dates, places and counts, wit
    - Left to those who use them: "apostate" and "martyr", each under the label of who uses it.
 
 - **Sources, by whose account they carry:** **Core:** the Addis Ababa agreement of 1972; the agreements signed at Machakos and Naivasha from 2002 to 2005, as the open collection of peace agreements at `www.peaceagreements.org` prints them; the review of Operation Lifeline Sudan of 1996; the reports of the government's committee on abductions, as open studies print them; the communiqués of the African Union's Peace and Security Council of June 2019 and October 2021; the criminal act of 1983; the record of the trial of 1985 and the judgment of 1986. **Scholars:** the open studies that `books-by-order.md` lists. **States:** published statements, each with its date. **Communities:** Dinka, Nuer, Shilluk, Nuba and Baggara writers and societies; for Taha the pages of the Republican Brothers, who published the books and the last words. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Whose own voice is it?** By “A framed page”, step 3:
+
+   | Source | The community's own account |
+   |---|---|
+   | a writer or a society of the people that the label names | yes |
+   | the books and pages of the Republican Brothers | yes, for them |
+   | a named speaker of the people in a scholar's book | yes; the scholar is named |
+   | a report of the UN, of a government or of an armed movement | no |
+
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/wars-in-the-south-abductions-protests-and-the-laws-of-1983.json` with the step `{ "name": "wars-in-the-south-abductions-protests-and-the-laws-of-1983", "run": "selected", "stage": "library", "list": "wars-in-the-south-abductions-protests-and-the-laws-of-1983" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `schema/sources.json` and what follows from it (“A new source”). A page without a record gets it by “Records by hand”, in `ingest/selected/wars-in-the-south-abductions-protests-and-the-laws-of-1983.json` with the step `{ "name": "wars-in-the-south-abductions-protests-and-the-laws-of-1983", "run": "selected", "stage": "library", "list": "wars-in-the-south-abductions-protests-and-the-laws-of-1983" }` at the end of `ingest/order.json`; `ingest/frames.json` for a record that an importer made; a record by hand carries `x.frame` itself.
 
 ## Steps
 
@@ -73,6 +82,7 @@ The hardest pages of the Republic before 2003 tell dates, places and counts, wit
    | `event/the-protests-of-2018-and-2019`, “The protests of 2018 and 2019, and the killing at the sit-in on 3 June 2019” | A, `modern` | `Finding of the African Union`; `Finding of the UN human rights office`; `Academic consensus` or `Academic debate`; `Official position of Sudan` | `area/between-the-niles` |
    | `event/the-takeover-of-october-2021`, “The takeover of October 2021” | A, `modern` | the same labels, in the same order | `area/between-the-niles` |
    | `event/the-laws-of-1983-and-the-trial-of-mahmud-muhammad-taha`, “The laws of September 1983 and the trial of Mahmud Muhammad Taha” | F | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; `Finding of the Supreme Court of Sudan`; `Republican Brothers' own account` | `area/between-the-niles` |
+   | `person/mahmud-muhammad-taha`, “Mahmud Muhammad Taha” | F | the same labels, in the same order | `area/between-the-niles` |
 
 3. **The record of each page.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Where D-02 or D-04 made the record, its id and its data stay, and it gets what it lacks of this table; an item that D-04 filed under another id gets the id of this table by a row in `keep` of `ingest/wikidata.json`. Where no record is there, write it by hand as the table has it. `x.s.tie` names the source of the `tie`; if the source says a `desc` or a `tie` otherwise, write what the source says.
 
@@ -86,12 +96,15 @@ The hardest pages of the Republic before 2003 tell dates, places and counts, wit
    | `event/the-protests-of-2018-and-2019` | `protest` | `protests-and-changes-of-government` | “The protests of 2018 and 2019”: “Protests from December 2018, the end of the government of Omar al-Bashir in April 2019, and the killing at the sit-in in Khartoum on 3 June 2019.” | `start` 2018, `end` 2019; edge `occurred_at` to `place/khartoum` |
    | `event/the-takeover-of-october-2021` | `event` | `protests-and-changes-of-government` | “The takeover of October 2021”: “The army took power in Khartoum on 25 October 2021.” | `start` 2021; edge `occurred_at` to `place/khartoum` |
    | `event/the-laws-of-1983-and-the-trial-of-mahmud-muhammad-taha` | `trial` | `laws-of-1983` | “The laws of September 1983 and the trial of Mahmud Muhammad Taha”: “New criminal laws, the trial and the death of Mahmud Muhammad Taha on 18 January 1985, and the judgment of 1986 that annulled the sentence.” | `start` 1983, `end` 1986; edge `occurred_at` to `place/khartoum-north` |
+   | `person/mahmud-muhammad-taha` | `person` | `laws-of-1983` | “Mahmud Muhammad Taha”: “An engineer and religious teacher, who led the Republican Brothers and was hanged in Khartoum North on 18 January 1985.” | D-04 made it, with the id that `docs/work-orders/names.md` gives; edge `died_in` to `place/khartoum-north`. The page tells the life and the books; the laws and the trial are one dated paragraph with the link to the page above |
 
    `left_to_others`, one list for each frame:
    - `wars-in-the-south`: `mutiny`, `rebels`, `holy war`, `Arab north and African south`
    - `abductions`: `slave redemption`, `tribal custom`
    - `protests-and-changes-of-government`: `revolution`, `coup`, `martyr`
    - `laws-of-1983`: `apostate`, `martyr`
+
+   **The frame on the record.** A record by hand carries `x.frame` itself. These records come from an importer, which writes no frame, so each gets its row in `ingest/frames.json`: `"person/mahmud-muhammad-taha": "laws-of-1983"`. If another record of the table came with an import, it gets its row in the same way. “A framed page”, step 11, says what the gate does with it.
 
 4. **The papers of the United Nations and UNESCO for this order.** “The papers of the United Nations and UNESCO” of this folder's README says how one is asked for and what stands on the page without it. No page of this order waits for one.
 
@@ -102,7 +115,7 @@ The hardest pages of the Republic before 2003 tell dates, places and counts, wit
    | The papers of the UN Children's Fund on Operation Lifeline Sudan, and on the return of abducted people | food by place and month; the number of people who returned | takes the numbers from the review of 1996 and from open studies, each with who counted; else the label `Finding of the UN Children's Fund` is left out and the gap is named |
    | The reports of the UN human rights office on Sudan for 2019 and for 2021 to 2022 | the count of the dead of 3 June 2019 and after 25 October 2021 | reads them at `www.ohchr.org`, whose `robots.txt` was open on 26 December 2026; if a report is only a link to the closed site, the counts are those of the doctors' committee, with that name, and of the government, side by side |
 
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+5. For every account of a row that has no source of its holder, do what “A framed page”, step 4, says: one gap may stand under its label with its one sentence, and a page with two gaps waits. Ask `ground-work` once for the sources that are missing. The other pages of the order are merged without a page that waits.
 6. Two fresh readers for each page, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -111,7 +124,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 - No synonym is chosen for the words of a row.
 - No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
-- The communities stand A to Z by the name of the people; the people of the north and of the south stand in one list. An account that a people has not published is a gap by name (“A framed page”, step 4).
+- The communities stand A to Z by the name of the people; the people of the north and of the south stand in one list. An account that a people has not published is a gap, by “A framed page”, step 4.
 - The label of the court and that of Taha's followers are new in section 1 of the frames: the row names both holders. Add them to `labels`, and say so in the pull request.
 - An armed group from another country that fought in the south stands as “an armed group”, with what was done, where, when and to whom.
 - People who were abducted are told by name only when they themselves published it as adults. Children are never named.
@@ -131,10 +144,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | no hit |
-| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 8 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/event/the-first-war-in-the-south.md content/en/event/the-second-war-in-the-south.md content/en/event/the-famines-of-1988-and-1998.md content/en/topic/the-abductions-of-the-1980s-and-1990s.md content/en/event/the-protests-of-1964-and-1985.md content/en/event/the-protests-of-2018-and-2019.md content/en/event/the-takeover-of-october-2021.md content/en/event/the-laws-of-1983-and-the-trial-of-mahmud-muhammad-taha.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-50c-five.md 40` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: a scholar on the causes of the famine of 1988 is told to the end of the argument: the raids and the politics of relief, and not only the drought. |
-| `for p in event/the-first-war-in-the-south event/the-second-war-in-the-south event/the-famines-of-1988-and-1998 topic/the-abductions-of-the-1980s-and-1990s event/the-protests-of-1964-and-1985 event/the-protests-of-2018-and-2019 event/the-takeover-of-october-2021 event/the-laws-of-1983-and-the-trial-of-mahmud-muhammad-taha; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands: run this after the lines |
+| `python3 -I -c "import json;d={r['id'] for r in json.load(open('content/reviews/pages.json'))['reviewed']};want='event/the-first-war-in-the-south event/the-second-war-in-the-south event/the-famines-of-1988-and-1998 topic/the-abductions-of-the-1980s-and-1990s event/the-protests-of-1964-and-1985 event/the-protests-of-2018-and-2019 event/the-takeover-of-october-2021 event/the-laws-of-1983-and-the-trial-of-mahmud-muhammad-taha person/mahmud-muhammad-taha'.split();print(sum(x in d for x in want))"` | 9: 9 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/event/the-first-war-in-the-south.md content/en/event/the-second-war-in-the-south.md content/en/event/the-famines-of-1988-and-1998.md content/en/topic/the-abductions-of-the-1980s-and-1990s.md content/en/event/the-protests-of-1964-and-1985.md content/en/event/the-protests-of-2018-and-2019.md content/en/event/the-takeover-of-october-2021.md content/en/event/the-laws-of-1983-and-the-trial-of-mahmud-muhammad-taha.md content/en/person/mahmud-muhammad-taha.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; a warning “longer than 1.5” stops nobody: the page says why an account is short |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-50c-five.md 45` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: a scholar on the causes of the famine of 1988 is told to the end of the argument: the raids and the politics of relief, and not only the drought. |
+| `for p in event/the-first-war-in-the-south event/the-second-war-in-the-south event/the-famines-of-1988-and-1998 topic/the-abductions-of-the-1980s-and-1990s event/the-protests-of-1964-and-1985 event/the-protests-of-2018-and-2019 event/the-takeover-of-october-2021 event/the-laws-of-1983-and-the-trial-of-mahmud-muhammad-taha person/mahmud-muhammad-taha; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands: run this after the lines |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

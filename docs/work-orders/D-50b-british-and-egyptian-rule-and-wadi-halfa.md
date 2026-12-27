@@ -42,8 +42,16 @@ The rule of two states over a third land, the closed districts of the south, and
 **The order of the Wadi Halfa page, decided on 27 December 2026:** the page is of the kind A, with the order `modern`: the academic view; the official positions of Egypt and of Sudan; the Nubian account. If the document on `main` still puts the Nubian account first, this decision holds. The Nubians' own page is `group/nubians` of D-30a, of the kind D, with their own account first; the two pages link to each other. The page waits for nothing in the engine.
 
 - **Sources, by whose account they carry:** **Core:** the agreement of 19 January 1899; the closed districts ordinance of 1922 and the minutes of the Juba conference of 1947, each in a printed edition; the yearly reports of the governor-general; the Nile Waters Agreement of 8 November 1959, in an open edition (the table of papers names one); the volumes of the campaign for the monuments, as open studies print them; the records of the resettlement, with who counted. **The Nubian account:** the books and pages of Nubian writers and societies about the move to Khashm al-Girba, in their words. **Scholars:** the open studies that `books-by-order.md` lists; Dafalla, The Nubian Exodus, 1975, read and cited: the officer who led the move wrote it, and the page says so. **States:** the published statements of Egypt, Sudan and the United Kingdom, each with its date. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Whose own voice is it?** By “A framed page”, step 3:
+
+   | Source | The community's own account |
+   |---|---|
+   | Nubian writers and societies, and named people of the moved villages in a scholar's book | yes, for the Nubians; the scholar is named |
+   | a text by an Ansar, a Dinka or a Nuer writer | yes, for that community |
+   | a report of an officer, of the campaign for the monuments or of a government | no |
+
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/british-and-egyptian-rule-and-wadi-halfa.json` with the step `{ "name": "british-and-egyptian-rule-and-wadi-halfa", "run": "selected", "stage": "library", "list": "british-and-egyptian-rule-and-wadi-halfa" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `schema/sources.json` and what follows from it (“A new source”). A page without a record gets it by “Records by hand”, in `ingest/selected/british-and-egyptian-rule-and-wadi-halfa.json` with the step `{ "name": "british-and-egyptian-rule-and-wadi-halfa", "run": "selected", "stage": "library", "list": "british-and-egyptian-rule-and-wadi-halfa" }` at the end of `ingest/order.json`; `ingest/frames.json` for a record that an importer made; a record by hand carries `x.frame` itself.
 
 ## Steps
 
@@ -68,6 +76,8 @@ The rule of two states over a third land, the closed districts of the south, and
    - `british-and-egyptian-rule`: `protection`. “Condominium” is explained once and is therefore not in the list.
    - `wadi-halfa-1964`: `resettled`, `saved`
 
+   **The frame on the record.** A record by hand carries `x.frame` itself. These records come from an importer, which writes no frame, so each gets its row in `ingest/frames.json`: `"state/anglo-egyptian-sudan": "british-and-egyptian-rule"`. If another record of the table came with an import, it gets its row in the same way. “A framed page”, step 11, says what the gate does with it.
+
 4. **The papers of the United Nations and UNESCO for this order.** “The papers of the United Nations and UNESCO” of this folder's README says how one is asked for and what stands on the page without it. No page of this order waits for one.
 
    | Paper | It carries | Without it the page |
@@ -75,7 +85,7 @@ The rule of two states over a third land, the closed districts of the south, and
    | The Nile Waters Agreement of 8 November 1959: United Nations Treaty Series, volume 453, number 6519 | what Egypt paid, to whom, and what each side promised | cites the text as the International Water Law Project prints it (`www.internationalwaterlaw.org`, whose `robots.txt` was open on 26 December 2026), and names both |
    | UNESCO's reports on the campaign for the monuments of Nubia, 1960 to 1980 | which monuments were moved, by whom and with what money | tells the campaign from open studies, and names the villages first |
 
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+5. For every account of a row that has no source of its holder, do what “A framed page”, step 4, says: one gap may stand under its label with its one sentence, and a page with two gaps waits. Ask `ground-work` once for the sources that are missing. The other pages of the order are merged without a page that waits.
 6. Two fresh readers for each page, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -99,8 +109,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | no hit |
-| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 3 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/state/anglo-egyptian-sudan.md content/en/topic/the-separate-rule-of-the-south.md content/en/event/the-drowning-of-wadi-halfa-and-nubia-in-1964.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I -c "import json;d={r['id'] for r in json.load(open('content/reviews/pages.json'))['reviewed']};want='state/anglo-egyptian-sudan topic/the-separate-rule-of-the-south event/the-drowning-of-wadi-halfa-and-nubia-in-1964'.split();print(sum(x in d for x in want))"` | 3: 3 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/state/anglo-egyptian-sudan.md content/en/topic/the-separate-rule-of-the-south.md content/en/event/the-drowning-of-wadi-halfa-and-nubia-in-1964.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; a warning “longer than 1.5” stops nobody: the page says why an account is short |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-50b-five.md 15` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: a page on Wadi Halfa that cites the agreement of 1959 names the payment and who received it, when the source does. |
 | `for p in state/anglo-egyptian-sudan topic/the-separate-rule-of-the-south event/the-drowning-of-wadi-halfa-and-nubia-in-1964; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands: run this after the lines |
 | “The proof of a content order” of this folder's README | all rows |

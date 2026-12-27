@@ -68,7 +68,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `grep -c 'At the same time, in another direction' dist/ring/sultanates/index.html dist/ring/mahdist-state/index.html` | 1 or more in each |
 | `grep -c 'Begin at' dist/toward/*/index.html` | 1 or more in each of the five |
 | `git diff main --stat -- schema/perspectives.json content data` | empty: the test page is gone |
-| `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass |
 
 ## Hand back
 

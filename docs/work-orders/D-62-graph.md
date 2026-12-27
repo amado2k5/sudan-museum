@@ -50,7 +50,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts graph:plan` | at most 144,500 nodes and 289,000 relations |
 | `grep D-62 docs/work-orders/STATE.md` | the planned nodes and relations, and the proposal for `floors.min_nodes`, or the row of the question |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-62-pairs.md 12` | 12 rows, 0 open |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

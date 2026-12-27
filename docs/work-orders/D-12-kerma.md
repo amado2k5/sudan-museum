@@ -30,7 +30,7 @@ The page “Kerma and its neighbours” at `/ring/kerma/` tells this ring in the
 
 1. Branch `wo/D-12-kerma` from `main`. List the records of the ring by class, direction and importance, from `docs/work-orders/accounts.md` and `data/`.
 2. **The text of the ring,** as “A ring”, step 2, says. Its topics, each told only as far as an opened source says it: the town and its great mud-brick building; the burial mounds of the kings; the fine black-topped pots; the Egyptian forts at the Second Cataract and who built them; the C-Group and the Medjay; what the Egyptians wrote about Kush, told as the words of one side.
-3. **Names that must have a page:** “Kerma culture” Q1739282, “Kerma” Q1107569, “Western Deffufa”, “C-Group culture”, “Medjay” Q1423613, “Buhen” Q1002656, “Semna (Nubia)” Q1485667, “Mirgissa”, “Uronarti” Q496002, “Askut”, “Shalfak”, “Gash Group”, “Jebel Moya”. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its title and the reason; one row may hold several.
+3. **Names that must have a page:** “Kerma culture” Q1739282, “Kerma” Q1107569, “Western Deffufa”, “C-Group culture”, “Medjay” Q1423613, “Buhen” Q1002656, “Semna (Nubia)” Q1485667, “Mirgissa”, “Uronarti” Q496002, “Askut”, “Shalfak”, “Gash Group”, “Jebel Moya”. Without a record: a state, a place, a monument, an event or a work gets a row in `docs/work-orders/QUESTIONS.md` with its title and the reason; one row may hold several. A person gets none: persons without a record are one number in the pull request.
 4. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 5. Build. Look at `/ring/kerma/` and at the ring in each of the five directions, `/ring/kerma/north/` and the others: the right records, the sentence for an empty panel where there are none, **Round**, **Outward** and **Inward** lead on. Read the page aloud against its sources.
 
@@ -60,4 +60,4 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; names that are not in the import.
+“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; how many names have no record, as one number.

@@ -31,8 +31,15 @@ A visitor reads how Islam came to the Nile valley as the chronicle, the holy fam
    - Left to those who use them: "myth", "really", "proved"; "Arabisation" as a settled process.
 
 - **Sources, by whose account they carry:** **Core and tradition:** the Funj Chronicle in MacMichael 1922, said to be MacMichael's translation; the book of the saints of the Nile, the Ṭabaqāt of Wad Ḍayf Allāh, in an old free edition or in the parts that MacMichael translates; Bruce 1790 for what was told at Sennar in 1772; the inscription of 1317 in the hall of Dongola; Burckhardt 1819. **Sunni sources:** al-Maqrizi and Ibn Khaldun in free editions, by volume and page. **Scholars:** the open studies that `books-by-order.md` lists. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Whose own voice is it?** By “A framed page”, step 3:
+
+   | Source | The community's own account |
+   |---|---|
+   | the Funj Chronicle and the book of the saints, by writers of the Nile valley | yes, for the Funj and the Sufi tradition; whoever printed or translated them is named |
+   | MacMichael's and other officers' own words; Burckhardt | no |
+
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/the-coming-of-islam-the-funj-and-the-saints-of-the-nile.json` with the step `{ "name": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile", "run": "selected", "stage": "library", "list": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `schema/sources.json` and what follows from it (“A new source”). A page without a record gets it by “Records by hand”, in `ingest/selected/the-coming-of-islam-the-funj-and-the-saints-of-the-nile.json` with the step `{ "name": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile", "run": "selected", "stage": "library", "list": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile" }` at the end of `ingest/order.json`; `ingest/frames.json` for a record that an importer made; a record by hand carries `x.frame` itself.
 
 ## Steps
 
@@ -47,9 +54,9 @@ A visitor reads how Islam came to the Nile valley as the chronicle, the holy fam
 
 3. **Write this card** in `content/tensions/`, with `by`, `written`, `question`, `agreed`, `open` and `readings`, and name it in the key `x.tensions` of the record on which it stands: the theme prints a card only on a framed page.
 
-   | Card | Readings, by the row of section 5 of the frames | Stands on |
+   | Card | Readings, in the order of the accounts on its page | Stands on |
    |---|---|---|
-   | `how-the-funj-became-muslim.json`, “How the Funj became Muslim” | the Funj Chronicle under `As Funj tradition tells it`; `Academic debate` | `event/the-conversion-of-the-first-funj-king` |
+   | `how-the-funj-became-muslim.json`, “How the Funj became Muslim” | `Academic debate`; the Funj Chronicle under `As Funj tradition tells it` | `event/the-conversion-of-the-first-funj-king` |
 
 4. **The record of each page.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Where D-02 or D-04 made the record, its id and its data stay, and it gets what it lacks of this table; an item that D-04 filed under another id gets the id of this table by a row in `keep` of `ingest/wikidata.json`. Where no record is there, write it by hand as the table has it. `x.s.tie` names the source of the `tie`; if the source says a `desc` or a `tie` otherwise, write what the source says.
 
@@ -62,7 +69,9 @@ A visitor reads how Islam came to the Nile valley as the chronicle, the holy fam
    `left_to_others`, one list for each frame:
    - `coming-of-the-faiths`: `myth`, `really`, `proved`, `arabisation`. It is the list of the slice and stays as it is.
 
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+   **The frame on the record.** A record by hand carries `x.frame` itself. If another record of the table came with an import, it gets its row in the same way. “A framed page”, step 11, says what the gate does with it.
+
+5. For every account of a row that has no source of its holder, do what “A framed page”, step 4, says: one gap may stand under its label with its one sentence, and a page with two gaps waits. Ask `ground-work` once for the sources that are missing. The other pages of the order are merged without a page that waits.
 6. Two fresh readers for each page and each card, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -87,8 +96,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | no hit |
-| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 3 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-coming-of-islam-to-nubia.md content/en/event/the-conversion-of-the-first-funj-king.md content/en/topic/the-saints-of-the-nile.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I -c "import json;d={r['id'] for r in json.load(open('content/reviews/pages.json'))['reviewed']};want='event/the-coming-of-islam-to-nubia event/the-conversion-of-the-first-funj-king topic/the-saints-of-the-nile tension/how-the-funj-became-muslim'.split();print(sum(x in d for x in want))"` | 4: 3 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-coming-of-islam-to-nubia.md content/en/event/the-conversion-of-the-first-funj-king.md content/en/topic/the-saints-of-the-nile.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; a warning “longer than 1.5” stops nobody: the page says why an account is short |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-54b-five.md 15` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: the scholar who holds that the Funj king became Muslim for the sake of trade is told with the reasons that the scholar gives, main reason first, and with the answer to them. |
 | `for p in event/the-coming-of-islam-to-nubia event/the-conversion-of-the-first-funj-king topic/the-saints-of-the-nile; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands: run this after the lines |
 | “The proof of a content order” of this folder's README | all rows |

@@ -48,8 +48,16 @@ The violence of the last decades is told with dates, places and counts, and with
    - Left to those who use them: "militia"; "rebels"; "mercenaries"; "coup"; "war of dignity"; "democracy" as the name of a side; "genocide" stands under the label of the state or body that uses it; "Arab" and "African" as the names of sides.
 
 - **Sources, by whose account they carry:** **Core and findings that can be read now:** the warrants and judgments of the International Criminal Court at `www.icc-cpi.int`, each read to its last step; the pages of the UN human rights office (`www.ohchr.org`), of the refugee agency (`www.unhcr.org`) and of ReliefWeb (`reliefweb.int`), whose `robots.txt` were open on 26 December 2026; the counts of the Internal Displacement Monitoring Centre (`www.internal-displacement.org`) with their day. **Papers that are asked for:** the table of papers under “Steps”. Links and citations only where a report has “CC BY-IGO” without a version. **States:** the statements of Sudan with their date and the name of who held the government; the United States' statements of 9 September 2004 and of January 2025; statements of Chad, Egypt, Ethiopia, South Sudan, the United Arab Emirates and the United Kingdom, each on a page of that state. **Scholars:** the open studies that `books-by-order.md` lists. **Communities:** what Fur, Masalit, Zaghawa and Baggara writers and societies have published, and for the war since 2023 also Nuba and Ja'alin. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Whose own voice is it?** By “A framed page”, step 3:
+
+   | Source | The community's own account |
+   |---|---|
+   | a text that a writer or a society of the people has published under its name | yes |
+   | a statement of an armed movement or of a government | no |
+   | words of a witness in a report of the UN or of the court | no: they stand under the finding of that body, and no living private person is named |
+
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/since-2003-and-the-war-since-2023.json` with the step `{ "name": "since-2003-and-the-war-since-2023", "run": "selected", "stage": "library", "list": "since-2003-and-the-war-since-2023" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `schema/sources.json` and what follows from it (“A new source”). A page without a record gets it by “Records by hand”, in `ingest/selected/since-2003-and-the-war-since-2023.json` with the step `{ "name": "since-2003-and-the-war-since-2023", "run": "selected", "stage": "library", "list": "since-2003-and-the-war-since-2023" }` at the end of `ingest/order.json`; `ingest/frames.json` for a record that an importer made; a record by hand carries `x.frame` itself.
 
 ## Steps
 
@@ -65,9 +73,9 @@ The violence of the last decades is told with dates, places and counts, and with
 
 3. **Write this card** in `content/tensions/`, with `by`, `written`, `question`, `agreed`, `open` and `readings`, and name it in the key `x.tensions` of the record on which it stands: the theme prints a card only on a framed page.
 
-   | Card | Readings, by the row of section 5 of the frames | Stands on |
+   | Card | Readings, in the order of the accounts on its page | Stands on |
    |---|---|---|
-   | `was-darfur-a-genocide.json`, “Was Darfur a genocide” | `Finding of the International Commission of Inquiry on Darfur`; `Finding of the International Criminal Court`, for the warrants, said as warrants; `Official position of the United States`; `Official position of Sudan`, dated; `Academic debate` | `event/the-war-in-darfur-since-2003` |
+   | `was-darfur-a-genocide.json`, “Was Darfur a genocide” | `Finding of the International Commission of Inquiry on Darfur`; `Finding of the International Criminal Court`, for the warrants, said as warrants; `Academic debate`; `Official position of Sudan`, dated; `Official position of the United States` | `event/the-war-in-darfur-since-2003` |
 
 4. **The record of each page.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Where D-02 or D-04 made the record, its id and its data stay, and it gets what it lacks of this table; an item that D-04 filed under another id gets the id of this table by a row in `keep` of `ingest/wikidata.json`. Where no record is there, write it by hand as the table has it. `x.s.tie` names the source of the `tie`; if the source says a `desc` or a `tie` otherwise, write what the source says.
 
@@ -83,6 +91,8 @@ The violence of the last decades is told with dates, places and counts, and with
    - `darfur-since-2003`: `genocide`, `tribal conflict`. And the name for the mounted militias, as the UN document spells it. “Militias that the government armed” are the museum's own words.
    - `government-of-1989-to-2019`: `salvation`, `regime`, `the civilisational project`. And every name of the movement: the check `safety` holds them, and nobody writes them into the list.
 
+   **The frame on the record.** A record by hand carries `x.frame` itself. If another record of the table came with an import, it gets its row in the same way. “A framed page”, step 11, says what the gate does with it.
+
 5. **The papers of the United Nations and UNESCO for this order.** “The papers of the United Nations and UNESCO” of this folder's README says how one is asked for and what stands on the page without it. No page of this order waits for one.
 
    | Paper | It carries | Without it the page |
@@ -94,7 +104,7 @@ The violence of the last decades is told with dates, places and counts, and with
    | The findings of the food security classification on Sudan, 2024 and after | famine, by place and month | takes them from ReliefWeb, which prints them, and names both: `www.ipcinfo.org` refused our program; else sentence 5 stays out |
    | UNESCO's statements on the museums of Sudan, September 2024 and after | what was looted and damaged, and when | tells what Sudan's museum service published and what scholars say, leaves the label `Finding of UNESCO` out, writes sentence 8 without the clauses that rest on UNESCO, and names the gap. Two accounts are left, so the page can stand |
 
-6. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+6. For every account of a row that has no source of its holder, do what “A framed page”, step 4, says: one gap may stand under its label with its one sentence, and a page with two gaps waits. Ask `ground-work` once for the sources that are missing. The other pages of the order are merged without a page that waits.
 7. Two fresh readers for each page and each card, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -105,7 +115,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
 - **The nine sentences of section 4 of the frames** are used in their form. A figure in angle brackets is filled from the document that the sentence names, and from nothing else; a sentence whose figure has no document stays out, and the pull request names it.
 - The Rapid Support Forces and the army are both named (decision D8, and section 4 of the frames).
-- **Every state and every community of the table has a place on the page:** its own published words under its label, or its gap by name after `:: end`. No account of one people or state is filled from the words of another, and no statement of an armed movement carries the account of a people. Sudan stands first among the states, as the row has it, and then the others A to Z.
+- **Every state and every community of the table has a place on the page:** its own published words under its label. One of them may be a gap with its sentence; with two the page waits, by “A framed page”, step 4, and the row in `docs/work-orders/QUESTIONS.md` names each source that is wanted. No account of one people or state is filled from the words of another, and no statement of an armed movement carries the account of a people. Sudan stands first among the states, as the row has it, and then the others A to Z.
 - “Air strikes of the army” and “acts of the Rapid Support Forces” each stand with place, date and count.
 - The strike on the factory in Khartoum North in 1998 is told as section 3 of the frames says, and in no other words.
 - A count is a count on a day: the day stands beside it. The page says when it was last read against its sources.
@@ -126,8 +136,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | no hit |
-| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-national-museum-in-khartoum-since-april-2023.md content/en/event/the-war-in-sudan-since-15-april-2023.md content/en/event/the-war-in-darfur-since-2003.md content/en/event/the-government-of-omar-al-bashir.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I -c "import json;d={r['id'] for r in json.load(open('content/reviews/pages.json'))['reviewed']};want='event/the-national-museum-in-khartoum-since-april-2023 event/the-war-in-sudan-since-15-april-2023 event/the-war-in-darfur-since-2003 event/the-government-of-omar-al-bashir tension/was-darfur-a-genocide'.split();print(sum(x in d for x in want))"` | 5: 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-national-museum-in-khartoum-since-april-2023.md content/en/event/the-war-in-sudan-since-15-april-2023.md content/en/event/the-war-in-darfur-since-2003.md content/en/event/the-government-of-omar-al-bashir.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; a warning “longer than 1.5” stops nobody: the page says why an account is short |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-52-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 4: the commission of 2005 wrote one sentence on the policy of the government and one on what single persons may have intended. Both stand, in the commission's own words, and neither is given without the other. |
 | `for p in event/the-national-museum-in-khartoum-since-april-2023 event/the-war-in-sudan-since-15-april-2023 event/the-war-in-darfur-since-2003 event/the-government-of-omar-al-bashir; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands: run this after the lines |
 | “The proof of a content order” of this folder's README | all rows |

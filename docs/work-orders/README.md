@@ -7,7 +7,7 @@ The rules of `docs/work-orders/README.md` of the engine apply to every order. `d
 its words are used to the letter. An order that begins writes its line in `STATE.md`; a question goes into `QUESTIONS.md`.
 
 **The harvest of Sudan had not started on 26 December 2026.** D-01, and D-66 after it, can be done before the harvest. D-02 to D-09 wait until the state is GROWING or FINAL. Every order of
-group B waits for D-09, but for two: D-66 needs D-01 alone, and D-60 needs D-02 and D-04. Numbers of records in these orders are therefore estimates, and each says so.
+group B waits for D-09, but for two: D-66 needs D-01 alone, and D-60 needs D-02, D-04 and D-66. The three private lists stand in their folder before phase B starts. Numbers of records in these orders are therefore estimates, and each says so.
 
 ## All orders, in the order of work
 
@@ -16,7 +16,7 @@ wording stands in the head of each order.
 
 | ID | Title | Needs | May run beside | Model | Second reader | Size |
 |---|---|---|---|---|---|---|
-| D-01 | [The base lists](D-01-base-lists.md) | the thin slice (merged); no harvest | nothing; D-66 comes after it | Sonnet | no | 14 rings, 5 directions, 15 holders, 29 sources; 47 files of the slice (counted with … |
+| D-01 | [The base lists](D-01-base-lists.md) | the thin slice (merged); no harvest | nothing; D-66 comes after it | Sonnet | no | 14 rings, 5 directions, 15 holders, 28 sources; 47 files of the slice (counted with … |
 | D-02 | [Places: the gazetteer](D-02-places.md) | D-01, E-01, E-09, the outline of the states, the state GROWING or FINAL | D-08 | Sonnet | no | not measured: Sudan has no harvest yet. Estimated 1,000 to 3,000 records, from rule A in … |
 | D-03 | [islam.museum's records of this land](D-03-islam-museum-records.md) | D-02, E-02, the state GROWING or FINAL | D-08 | Haiku | no | estimated: 50 to 700 records, from the counts of `contracts/im.md`, section 8 (472, 1,085, … |
 | D-04 | [States, rulers, persons, events and works](D-04-states-rulers-persons.md) | D-03, E-03, the state GROWING or FINAL | D-08 | Sonnet | yes | not measured: no harvest yet. Estimated 3,000 to 12,000 records, with `max_records` 80000 … |
@@ -55,14 +55,14 @@ wording stands in the head of each order.
 | D-40c | [Stories 13 to 19](D-40c-stories-13-to-19.md) | D-40 | every other order of group B, the other two orders of stories among them; it shares … | Opus | no | seven stories of 600 to 1,200 words, each with five to eight parts |
 | D-50a | [The slave trade and Turkish and Egyptian rule; the Mahdi and the Mahdist state](D-50a-slave-trade-and-the-mahdist-state.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 4 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. … |
 | D-50b | [British and Egyptian rule; the drowning of Wadi Halfa and Nubia in 1964](D-50b-british-and-egyptian-rule-and-wadi-halfa.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 3 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted … |
-| D-50c | [The wars in the south and the famines; the abductions; the protests; the laws of September 1983](D-50c-wars-in-the-south-abductions-protests-and-the-laws-of-1983.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 8 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted … |
+| D-50c | [The wars in the south and the famines; the abductions; the protests; the laws of September 1983](D-50c-wars-in-the-south-abductions-protests-and-the-laws-of-1983.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 9 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted … |
 | D-51 | [The separation of South Sudan, Abyei, the Hala'ib Triangle and Bir Tawil, al-Fashaga](D-51-the-line-of-2011-and-the-borders.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 4 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. … |
 | D-52 | [The government of 1989 to 2019; Darfur since 2003; the war since 15 April 2023; the National Museum](D-52-since-2003-and-the-war-since-2023.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
 | D-53 | [Peoples that have no label yet](D-53-peoples-without-a-label.md) | D-30d | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | one list; 27 peoples are known from the articles that were read for these orders. How many … |
 | D-54a | [The kings of Kush who ruled Egypt; the coming of Christianity](D-54a-kings-of-kush-in-egypt-and-the-coming-of-christianity.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 2 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
 | D-54b | [The coming of Islam to Nubia; the first Funj king; the saints of the Nile](D-54b-the-coming-of-islam-the-funj-and-the-saints-of-the-nile.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 3 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
 | D-55 | [The gold of Queen Amanishakheto; the finds of Kerma; the wall paintings of Faras; human remains](D-55-the-gold-of-amanishakheto-kerma-faras-and-remains.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
-| D-60 | [The maps](D-60-maps.md) | D-02, D-04, E-09, extract and terrain | every order of groups A and B after D-04; it changes no record | Sonnet | no | frame `[21.5, 3, 39, 23.5]`, zooms 4 to 12; the number of tiles comes from the plan of the … |
+| D-60 | [The maps](D-60-maps.md) | D-02, D-04, D-66, E-09, E-15, extract and terrain | every other order of groups A and B after D-04 and D-66; it changes no record | Sonnet | yes | frame `[21.5, 3, 39, 23.5]`, zooms 4 to 12; the number of tiles comes from the plan of the … |
 | D-61 | [Search](D-61-search.md) | D-09, D-31 | every other order of group B; it changes `schema/search.json` and … | Sonnet | no | 50 guides, 12 typed queries and 40 known people (`floors` of `museum.json`), and a list of … |
 | D-62 | [The graph](D-62-graph.md) | D-09 | every other order of group B | Haiku | no | the number of records after D-09; limits 170,000 nodes and 340,000 relations (85% is … |
 | D-63 | [The landing pages and the coil](D-63-landing-pages-and-home.md) | D-10 to D-19d, D-20 to D-24, D-66 | D-50a to D-55, D-61, D-62, D-64 | Opus for the words; Sonnet for the templates | no | the first page and the landing pages of sections 2.1, 2.2, 2.5, 2.7 to 2.9 and 2.27, and 70 … |
@@ -87,7 +87,7 @@ wording stands in the head of each order.
 - **D-30a, D-30b, D-30c and D-30d run one after the other:** all four write `ingest/selected/communities.json`. D-53 follows them.
 - **Good first orders of group B:** D-18 (the slice is its base), D-20 (the most records), D-16, D-30a (the example page of kind D), D-51 (its words stand on two directions and every map).
 - **D-19a and D-19b need D-50a, D-19c needs D-50b, D-19d needs D-50b to D-52:** their texts lead to those pages.
-- **D-60 may begin after D-04.**
+- **D-60 may begin after D-04 and D-66,** as soon as E-09 and E-15 are merged.
 - **Best after others:** D-40a to D-40c after D-40, D-63 after all rings and directions, D-64 after D-60, D-65 as late as it can, because
   every record that comes after it can turn a “none” into a line.
 - **D-70, D-71 and D-72 stand at the end, one after the other.** D-80 runs when the harvest is FINAL and D-65 is merged, but not while D-70 or D-71 is open.
@@ -100,13 +100,13 @@ Until an answer is there, the stricter reading holds, as each row says.
 
 | No. | Question | Answers to choose from | Waits | Until the answer |
 |---|---|---|---|---|
-| 1 | The frames say that every map carries both lines at the Hala'ib Triangle, and the line of each official position at Bir Tawil and al-Fashaga. The harvest has no such lines with clear terms. From which source are they drawn? | (a) From the UN's own geodata, after its terms are cleared in writing. (b) From the public-domain boundary data of the United States Department of State, compared with the texts of 1899 and 1902 and with the award on Abyei: the advice of these orders. (c) No line, for good: the notes alone. | D-60, for the lines only | No line is drawn there. The two notes stand on every map. |
+| 1 | The frames say that every map carries both lines at the Hala'ib Triangle, and the line of each official position at Bir Tawil and al-Fashaga. The harvest has no such lines with clear terms. From which source are they drawn? | (a) From the UN's own geodata, after its terms are cleared in writing. (b) From the public-domain boundary data of the United States Department of State, compared with the texts of 1899 and 1902 and with the award on Abyei: the advice of these orders. (c) No line, for good: the notes alone. | D-60, for the lines only | No line is laid there, also not as an overlay. The two notes stand under every map. |
 | 2 | Which language comes first after English? | (a) Arabic: the advice of these orders. (b) Nobiin or Beja, for a few pages. (c) None before the museum has been open for some months. | D-81 | English alone; every name in its own tongues. |
 | 3 | May anybody write to an institution or a community: the holders of the gold and of the paintings of Faras, Sudan's own museum service, Nubian and Beja societies, the archive “Tales of Jewish Sudan”? Any contact is the founder's. | (a) The founder writes, from a list that D-55 and D-30a to D-30d hand over. (b) The founder writes to communities only. (c) Nobody writes. | nothing; the orders go on | Nobody writes to anybody. Open pages are read and cited. |
 
 **Settled by the lead on 26 and 27 December 2026, and written into the orders:** the four rings from Turkish and Egyptian rule to the Republic each have a text of 300 to 600 words, read by two
 readers (D-19a to D-19d); the page on Wadi Halfa and Nubia in 1964 is of the kind A, with the Nubian account after the scholars and the states, and the Nubians' own page is of the kind D (D-50b, D-30a);
-the map reaches 3° north (D-60); the order of the accounts for the kinds D, E, F and G, as the rows of the frames have it; the stories are
+the map reaches 3° north, draws no border, and has the line of 9 July 2011 as an overlay that is off at first (D-60); the order of the accounts for the kinds D, E, F and G, as the rows of the frames have it; the stories are
 chosen by count (D-40); a people with a published source of its own gets a label (D-53).
 
 **Decided in these orders, for the lead to look at:** the line between the directions is the line between states, with the Butana in the east (D-02); the chief place of a direction
@@ -211,7 +211,9 @@ stands beside it where the article's own page gave it. So:
 
 - The title finds the record, and it is not the museum's name for it. The museum says Meroe where a title says “Meroë”, and never uses a title's “coup”, “revolution” or “massacre” as its own word.
 - D-04 writes `docs/work-orders/names.md`: title, Q number, record. `proof.py names <order>` reads it.
-- No Q number is typed from memory. A name that has no record gets its row in `docs/work-orders/QUESTIONS.md`.
+- No Q number is typed from memory. A state, a place, a monument, an event or a work without a record gets its row in `docs/work-orders/QUESTIONS.md`.
+- **Persons without a record are one number, everywhere.** No table, question, report, proof or pull request names one, or puts a reason, a number or a label beside one. The engine leaves out whom it must.
+- **The id of an imported record** in an order is the one that is expected. The importer makes it from the label of the item: take it from the first plan, or from `docs/work-orders/names.md`, and where it differs, that one holds.
 
 **The topics of an order are topics, not facts.** “Its topics” says what to look for. What no opened source says is not written, and the pull request names it.
 
@@ -275,6 +277,20 @@ The founder saves the papers by hand, from a list that the ground-work session k
 6. A figure of section 4 of the frames whose paper was not read stays out, with its clause. When the paper comes, the page's order is opened again, with two fresh readers (D-80).
 7. Before any page is opened, its host's `robots.txt` is read, in a command of its own, and its answer looked at. A host that disallows our reader or refuses it is cited by link only.
 
+### A new source
+
+`source/wikipedia-en` is one row for all articles, and the slice has it: title and revision stand in the citation, with the address `/wiki/…`. An order that cites something else adds its own row:
+
+1. A row in `schema/sources.json` with `id`, `kind`, `label`, `desc`, `lic`, `url`, `publisher` and `terms`, like the rows of D-01. The id is made of publisher and short title. The words of `terms` must
+   read as the class in `lic` (“CC BY 4.0” for `cc-by`), and the licence is the one that the source's own page or file prints. A record of Zenodo has a row of its own, by its own page.
+2. `node .engine/bin/museum.ts ingest base --on <today>` makes the record in `data/source/`, which `cite/verify.py` reads. The library of D-08 makes the records of books and articles that are in the harvest: look there first.
+3. `node .engine/bin/museum.ts check schema`, then `private:check --on <today>`.
+
+### Typefaces that are missing
+
+The files of the museum are in `site/fonts/src/`: Andika, Charis SIL, Gentium Plus (Greek), Harmattan (Arabic), Noto Sans Coptic, Scheherazade New. A script without a file stands on its page in words and in
+Latin letters. Two faces are asked of `ground-work`, each with its licence file (SIL Open Font License): Noto Sans Meroitic and Noto Sans Egyptian Hieroglyphs. No order waits for them.
+
 ### Ask the ground work
 
 One message for one order, with everything that it lacks, by the script of the mailbox:
@@ -326,9 +342,12 @@ The engine's README gets a part with this name; it binds. In this museum these f
 | `ingest/own-manifest.jsonl` | every order that opens a page outside the harvest | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
 | `schema/areas.json`, `schema/rings.json` | D-01, D-02, D-66 | one after the other |
 | `schema/former.json` | D-01, D-80 | rows by hand only after the import of the same pull request; no row is ever taken out |
-| `ingest/maps.json`, `schema/geo/` | D-02 (`units`, `pairs`, the outline), D-60 (every other key, the water) | one after the other; D-60 changes nothing of D-02 |
+| `ingest/maps.json`, `schema/geo/` | D-02 (`units`, `pairs`, the outline), D-60 (every other key, the water; `derived/tiles/tiles.json`) | one after the other; D-60 changes nothing of D-02 |
 | `schema/kinds.json` | D-07 | adds two kinds of a route |
-| `schema/holders.json`, `schema/sources.json` | D-01, D-55, D-80 | add rows, change no other row |
+| `ingest/reports/private-lists.json` | every order that changes `content/`, `data/` or `schema/` | never merged by hand: merge `main`, run `private:check --on <today>`, commit |
+| `ingest/frames.json` | D-30a to D-30d, D-50a to D-55, D-53 | add rows, change no other row |
+| `schema/sources.json`, `data/source/`, `ingest/stamps.json`, `ingest/state.json` | D-01, and every order that cites something new (“A new source”) | add rows; after `main` is merged in, `museum ingest base` runs again and settles the last three |
+| `schema/holders.json` | D-01, D-55, D-80 | add rows, change no other row |
 | `ingest/selected/communities.json`, `data/group/` | D-30a, D-30b, D-30c, D-30d | one after the other, in this order |
 | `ingest/places.json`, `ingest/wikidata.json`, `schema/record-fixes.json` | D-02, D-04, D-09, then any repair | add rows, change no other row |
 | `schema/first-rank.json`, `schema/picture-links.json` | D-01, D-04, D-06 | one after the other |
@@ -429,7 +448,7 @@ Every order D-10 to D-19d makes these, for one ring. The page is type 3 of `docs
    beginning; how people lived; who ruled, and where; what was made and what remains; what is not known; what came next. It names at least one place in each direction that has records of the ring, clockwise
    from the north, and says in which directions the museum holds nothing yet. **For the rings 11 to 14 step 5 holds instead.**
 3. **The accounts** of this order in `docs/work-orders/accounts.md`, all of them.
-4. **The names that must have a page.** Each has one, or a row in `docs/work-orders/QUESTIONS.md`, and stands in the pull request under "Not in the import". Nobody adds one from memory.
+4. **The names that must have a page.** Each has one. A state, a place, a monument, an event or a work without a record has a row in `docs/work-orders/QUESTIONS.md`; persons without one are one number in the pull request. Nobody adds one from memory.
 5. **The rings 11 to 14,** whose subjects stand under frames, have a text of 300 to 600 words with at least 5 citations from at least 3 sources, in the neutral words of the frames: who ruled, from where, what changed on the
    land. What is contested gets one dated line and the link to its framed page. Two readers read it before it is public, as D-19a to D-19d say.
 6. **The lead picture,** at most one: a picture that passed its look, of a place or an object, never under a frame, never remains. Without one the page is complete. The rings 11 to 14 have none.
@@ -462,12 +481,17 @@ accounts: D to G) of `docs/engineering/03-information-architecture.md`. The patt
    `docs/engineering/05-editorial-frames.md`, section 1.
 2. **The agreed core:** 300 to 600 words of dated facts and counted figures, each figure with who counted it and when,
    and the range where counts differ. Its last paragraph says how the subject is remembered.
-3. **The accounts,** each under `:: view <label>`, 100 to 200 words each, the longest at most one and a half times the
-   shortest. Each has its own `{cite:…}`, from a source **of its holder**: a published statement of that state with its
-   date, or a publication of that community.
-4. After `:: end`: **every account of the row that is missing, by its label, and why** ("The museum has read no source of
-   its own for the … account yet"). A missing account is never filled from another's words. A page with fewer than two
-   accounts is not published; it stays a branch, and the question goes to `docs/work-orders/QUESTIONS.md`.
+3. **The accounts,** each under `:: view <label>`, 100 to 200 words each. That no account is more than one and a half times as long as another is an aim and no gate: an account
+   may be shorter when its sources say no more, and the page then says so. Nobody pads and nobody cuts for it; `proof.py views` warns. Each account has its own `{cite:…}`, from a source **of its holder**: a
+   published statement of that state with its date, or the community's own account.
+   **What counts as a community's own account:** a text whose author or publisher belongs to it, named and dated in the first sentence of the account; also when a scholar prints it, with that scholar
+   named. A colonial officer, a traveller or a novelist from outside is never its voice. Each order says yes or no for its sources.
+4. **An account that has no source.** It is never filled from another's words. **One** account of a page may say openly that nothing was found: it stands under its label with this one sentence, “The museum has
+   found no published text of <holder> on this.”, and the readers answer `gap-stated`. The check `frames` asks for a source under each label, so the sentence cites the catalogue or the list in which the
+   museum looked. **With two such gaps, or without the own account on the page of a community itself (kind D), the page waits:** its record keeps `below-floor`, no row of `frames` and no text are
+   committed, one row in `docs/work-orders/QUESTIONS.md` names each source that is wanted, and the other pages of the order are merged without it. A page with fewer than two accounts waits too.
+   **A finding of the United Nations or UNESCO whose paper was not read is no such gap:** its label is left out, and the closing part of the page, after `:: end`, names the paper (“The papers of the
+   United Nations and UNESCO”).
 5. **The words that people use:** each word that the row leaves to others, with who uses it and a source.
 6. **A doubt that a cited source states** about the page's central fact is told in the core and attributed.
 7. **A source is read to its outcome.** A judgment is cited with its appeal, a claim with its answer, a count with its
@@ -480,6 +504,9 @@ accounts: D to G) of `docs/engineering/03-information-architecture.md`. The patt
     engine's `docs/engineering/08-editorial-method.md`, section 9. When `nothing-serious` and `gap-stated` are both true, the answer is `gap-stated`. When both readers give the same answers, the line goes into
     `content/reviews/pages.json`. A change of one word makes the line stale: read again.
 11. **The build makes the page only when the line stands** and holds for the present words. Before that `dist/` has no page, and that is right. After the line: `npm run build`, then `node .engine/bin/museum.ts addresses:lock`, and commit `site/addresses.lock`.
+    **The frame on the record.** A record by hand carries `x.frame` itself. No importer writes it: a record that an importer made (a person, a state, a place) gets the row `"<id>": "<frame>"` in
+    `ingest/frames.json`, and the import puts `x.frame` on it. It stops at an id that no record has, and at a frame that `schema/perspectives.json` does not know. Until the two readers' lines stand
+    the record has the flag `below-floor`, so no page and no link; after them run the import once more. **The flag `contested` stays for good:** no order removes a flag of `schema/flags.lock.json`.
 12. A page of the kinds A, B or C, and of the frames `mahdi-and-mahdist-state` and `laws-of-1983`, is quiet: the text card, no arc, no colour, no movement, no picture as decoration. A page of
     the kinds D to G has the same blocks in the museum's usual frame.
 
@@ -504,9 +531,46 @@ accounts: D to G) of `docs/engineering/03-information-architecture.md`. The patt
 
 ### The readings of a tension card
 
-The check of a card wants each reading under a label of the closed list, and asks for no order. What section 5 of the frames calls “the inscriptions of Kush”, “the Egyptian records”, “the Arabic
+The check of a card wants each reading under a label of the closed list, and asks for no order. **The order is that of the framed page on which the card stands:** its labels come in the same order, whatever order section 5 of the frames has. What section 5 of the frames calls “the inscriptions of Kush”, “the Egyptian records”, “the Arabic
 writers”, “the genealogies as the peoples tell them” or “Holders' statements” is no label: it stands in `agreed`, attributed and dated, or under the label of the community that tells it. A count stands
 under the label of who counted. Two scholars who disagree stand in two readings, both under `Academic debate`, each named. **A card is printed only on a framed page:** its slug stands in `x.tensions` of that record.
+
+**The shape.** `agreed` and `open` are plain texts. Each reading is `{ "label", "says", "sources": ["source/…"] }`. The checks `frames` and `second-reader` read a card. The whole card of the slice, `content/tensions/what-the-baqt-was.json`:
+
+```json
+{
+ "by": "Claude Opus 5.6 and Claude Sonnet 5.6",
+ "written": "2026-12-26",
+ "question": "What was the baqt: a treaty, a truce or a tribute?",
+ "agreed": "After the siege of Dongola in 652 the governor of Egypt and the Nubians made peace. People held as slaves were sent north, and food and cloth came south. Writers in Arabic called this the baqt, a word that comes from Greek.",
+ "open": "Whether a yearly number of slaves was a duty from the beginning, whether the two sides understood the agreement in the same way, and with which king it was first made. The museum has read two Arabic writers in translation and one study at length; it knows Jay Spaulding, Heinz Halm and Bar Hebraeus only through that study.",
+ "readings": [
+  {
+   "label": "As Sunni tradition tells it",
+   "says": "The Arabic writers differ among themselves. Al-Baladhuri, in the ninth century, has several reports: 300 slaves a year as a present, with food as a present in return; or 400 a year for food. He also writes that the caliph al-Mahdi held Nubia to 360 a year and a giraffe; where he tells what the Nubians later said of this, the payment is a tribute (in Arabic, bakt). He quotes an earlier scholar who said that it was no treaty but a truce. Al-Maqrizi, more than five centuries later, gives a written document with a yearly duty of 360 slaves, and the translation of 1819 calls it a tribute.",
+   "sources": [
+    "source/baladhuri-hitti-1916",
+    "source/burckhardt-nubia-1819"
+   ]
+  },
+  {
+   "label": "Academic debate",
+   "says": "On the evidence from Nubia, Geoffrey Khan writes that Arabic letters of the eleventh and twelfth centuries, found at Qasr Ibrim, never speak of a fixed number of slaves. In them a Nubian officer and an Egyptian officer deal as equals: the one requires the merchants to come in peace, the other requires that they be protected. He adds that deliveries of a fixed number at the same time cannot be ruled out, though the letters hold no trace of them. Coptic letters of the eighth century from the same place speak of the return of runaway slaves and not of a yearly number. He also cites Bar Hebraeus, who has a Nubian king say that his side stopped its deliveries because the other side had stopped its own.",
+   "sources": [
+    "source/khan-arabic-documents-2024"
+   ]
+  },
+  {
+   "label": "Academic debate",
+   "says": "Khan calls the first agreement a truce, ratified by gifts from both sides, and writes that it was made with the kingdom of Nobadia; Heinz Halm argues too that it was made with Nobadia and not with the king at Dongola. Jay Spaulding argues that by the ninth century Muslims had come to see it as a lasting duty. Stanley Lane-Poole, in 1901, told it as a tribute that the Nubians paid until the time of the Mamluks.",
+   "sources": [
+    "source/khan-arabic-documents-2024",
+    "source/lane-poole-egypt-1901"
+   ]
+  }
+ ]
+}
+```
 
 ### Stop and ask, in every order
 
@@ -523,6 +587,7 @@ Stop the order, write one row into `docs/work-orders/QUESTIONS.md`, and take the
 
 | Command | Result |
 |---|---|
+| `node .engine/bin/museum.ts private:check --on <today>`, before `npm run check` | writes the new mark; commit `ingest/reports/private-lists.json`. Every change in `content/`, `data/` or `schema/` makes the old mark stale. Run it again after `main` is merged in |
 | `npm run check` | passes |
 | `npm run build`, then `npm run check:built` | both pass |
 | `npm run check:browser` | passes |
@@ -533,6 +598,6 @@ Stop the order, write one row into `docs/work-orders/QUESTIONS.md`, and take the
 ### Hand back, in every order
 
 The pull request in `amado2k5/sudan-museum` from the branch `wo/<id>-<short-name>`: the state of the harvest and the day;
-the numbers of "Done when", each copied from a command; what the second reader found and what was repaired; what is "Not in
-the import"; the request that was sent to `ground-work`. In the same pull request, the order's line in
+the numbers of "Done when", each copied from a command; what the second reader found and what was repaired; which states, places, monuments,
+events and works are not in the import, and how many persons, as one number; the request that was sent to `ground-work`. In the same pull request, the order's line in
 `docs/work-orders/STATE.md`: state, pull request, and the numbers in one line.

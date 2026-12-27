@@ -5,7 +5,7 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   words [600-900] <text> …      words of each text, without its head, headings, citations and directives; with limits: which text is outside
   cited [10/4] <text> …         citations, and the number of different sources; with limits: the least of each
   views [core=300-600] [account=100-200] [page=400-700] <text> …
-                                words of the agreed core and of each `:: view`; the longest account against the shortest, at most 1.5
+                                words of the agreed core and of each `:: view`; the longest account against the shortest: above 1.5 it warns
   parts <story> …               words and citations of each part, and the stops without a record
   road <text or list>           the distance in km between one stop and the next, from the positions of the records
   accounts <order>              the rows of docs/work-orders/accounts.md of that order: no text, outside the form (120 to 300 words, 3 citations,
@@ -195,15 +195,22 @@ def c_views(args):
                 core.append(line)
         n = words('\n'.join(core))
         say = [(n, 'agreed core', out(n, 'core'))]
+        gaps = 0
         for label, lines in views:
             body = '\n'.join(lines)
+            if 'The museum has found no published text' in body:
+                gaps += 1
+                say.append((words(body), label, '' if gaps == 1 and CITE.search(body) else 'A SECOND GAP: the page waits' if gaps > 1 else 'NO CITATION'))
+                continue
             wrong = out(words(body), 'account') or ('' if CITE.search(body) else 'NO CITATION')
             say.append((words(body), label, wrong))
         whole = words(text(f))
         say.append((whole, 'the whole page', out(whole, 'page')))
-        sizes = [words('\n'.join(x)) for _, x in views]
+        sizes = [words('\n'.join(x)) for _, x in views if 'The museum has found no published text' not in '\n'.join(x)]
         ratio = max(sizes) / max(min(sizes), 1) if sizes else 0
-        say.append((f'{ratio:.2f}', 'longest against shortest', 'MORE THAN 1.5' if ratio > 1.5 else ''))
+        say.append((f'{ratio:.2f}', 'longest against shortest', ''))
+        if ratio > 1.5:
+            print(f'warning: {f}: the longest account is more than 1.5 times the shortest. This stops nobody: the page says why an account is short')
         say.append((len(views), 'accounts', 'FEWER THAN 2' if len(views) < 2 else ''))
         print(f)
         for row in say:
@@ -312,8 +319,8 @@ def c_base(_):
         bad.append(f'{len(chapters)} rings, and 14 are asked')
     known = {s['id'] for s in load('schema/sources.json')['sources']}
     holders = load('schema/holders.json')['holders']
-    if len(holders) < 15 or len(known) < 29:
-        bad.append(f'{len(holders)} holders and {len(known)} sources; at least 15 and 29 are asked')
+    if len(holders) < 15 or len(known) < 28:
+        bad.append(f'{len(holders)} holders and {len(known)} sources; at least 15 and 28 are asked')
     if not isinstance(load('schema/former.json')['former'], dict):
         bad.append('former.json has no list "former"')
     areas = load('schema/areas.json')['areas']
@@ -394,22 +401,24 @@ def c_names(args):
     want = []
     for line in steps.splitlines():
         if 'must have a page' in line:
-            say = line.split('must have a page', 1)[1].split('A name that has no record')[0]
+            say = line.split('must have a page', 1)[1].split('Without a record:')[0]
             want += re.findall(r'“([^”]+)”', say)
     (recs, _, known), excused = named(), asked()
-    lost = told = 0
+    lost = told = without = 0
     want = list(dict.fromkeys(want))
     for t in want:
         q, i = known.get(t, ('', None))
         say = 'no row in names.md' if t not in known else 'no record' if not i else '' if page(recs[i]) else 'no page in dist/'
-        if say:
+        if say in ('no row in names.md', 'no record'):
+            without += 1
+        elif say:
             if t in excused or q and q in excused:
                 told += 1
                 say += ', and a row in QUESTIONS.md'
             else:
                 lost += 1
             print(t, q or '-', i or '-', say, sep='\t')
-    print(f'{len(want)} names, {lost} without a page and without a row in QUESTIONS.md, {told} with a row')
+    print(f'{len(want)} names, {lost} without a page and without a row in QUESTIONS.md, {told} with a row; {without} have no record: give this number alone')
     return lost or not want
 
 

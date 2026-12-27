@@ -31,9 +31,18 @@ Each community of this order has its page under the name that it uses for itself
    - Left to those who use them: names given by others; "tribe" as a rank; "pagan"; colour words used as rank.
 
 - **Sources of the communities themselves, and beside them:** what each people's own cultural societies, writers and language committees have printed or put on an open page; Browne 1799 and MacMichael 1912 and 1922 for dates and places; open articles of `books-by-order.md` for the academic side. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Whose own voice is it?** By “A framed page”, step 3:
+
+   | Source | The community's own account |
+   |---|---|
+   | what a society, a writer or a language committee of the people has printed or put on an open page | yes |
+   | a statement of an armed movement | no |
+   | Browne and MacMichael | no: a traveller and an officer |
+   | the articles of `books-by-order.md` | no, unless the author says that they belong to the people |
+
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
-- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that D-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`, with the step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json` (D-30a writes it, the other three find it); `ingest/own-manifest.jsonl`; `site/addresses.lock`.
+- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that D-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`, with the step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json` (D-30a writes it, the other three find it); `ingest/own-manifest.jsonl`; `ingest/frames.json` for a record that D-04 made; `schema/sources.json` and what follows from it (“A new source”); `site/addresses.lock`.
 
 ## Steps
 
@@ -60,10 +69,10 @@ Each community of this order has its page under the name that it uses for itself
    | `group/kababish` | nothing more | `area/west` |
    | `group/baggara` | the name of the mounted militias, as the row on Darfur leaves it to others | `area/west` |
 
-   A record that stands under this frame carries `x.frame` `people-and-faiths`.
+   A record by hand carries `x.frame` `people-and-faiths` itself. A record that an importer made gets a row `"<id>": "people-and-faiths"` in `ingest/frames.json` (“A framed page”, step 11).
 4. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made), without a heading that says what the sources agree on; “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic account beside it; the names that others gave, with who used them; the way out.
-5. **When no source of the community's own is in the harvest or on an open page,** the page is not published (“A framed page”, step 4). Look first in this order: the harvest; a society, council, club or church of the community that has a public page; a printed book by a member with a free text. Send what is missing to `ground-work`. `/people/` then prints “Its page is not written yet.” behind the name (D-66).
-6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
+5. **When no source of the community's own is in the harvest or on an open page,** the page waits (“A framed page”, step 4): its record keeps `below-floor`, no text and no frame are committed, one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted, and the other pages of the order are merged without it. Look first in this order: the harvest; a society, council, club or church of the community that has a public page; a printed book by a member with a free text. Send what is missing to `ground-work`. `/people/` then prints “Its page is not written yet.” behind the name (D-66).
+6. Two fresh readers for each page, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -87,8 +96,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `ls content/en/group/*.md` piped to `wc -l` | 11 (the texts of the orders before are among them), or fewer with one row each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200` with the texts of this order | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `ls content/en/group/fur.md content/en/group/masalit.md content/en/group/zaghawa.md content/en/group/nuba.md content/en/group/kababish.md content/en/group/baggara.md` piped to `wc -l` | 6, or fewer with one row each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200` with the texts of this order | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation; a warning “longer than 1.5” stops nobody: the page says why an account is short |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-30b-five.md 30` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: a scholar on where the Zaghawa language belongs is told to the end, with the main reason first. |
 | `for p in group/fur group/masalit group/zaghawa group/nuba group/kababish group/baggara; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. Run this after the readers' lines. Where D-04 made the record, use its id |
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |

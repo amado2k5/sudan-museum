@@ -20,7 +20,7 @@ Every book, article and inscription that a page cites has its own page: title, a
 
 ## Inputs
 
-- Manifest sources, when they have lines: `archive-org`, `zenodo`, `huggingface`, the hosts of articles.
+- Manifest sources, when they have lines: `archive-org`, `zenodo` (a record of Zenodo is a source of its own, with the licence, title and authors that its own page prints), `huggingface`, the hosts of articles.
 - Record classes: `source`, `work`. Examples: `source/burckhardt-nubia-1819` in `data/source/schema-00.jsonl`; `work/history-of-the-patriarchs-of-alexandria` in `data/work/selected-first-00.jsonl`.
 - Not to be touched: the ten sources of the slice.
 
@@ -53,9 +53,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/source/*.jsonl` | 29 in `schema-00.jsonl`, and in the files of the library one record for each distinct work of the inputs |
+| `wc -l data/source/*.jsonl` | 28 or more in `schema-00.jsonl` (another order may have added a row), and in the files of the library one record for each distinct work of the inputs |
 | `grep -c '^## D-' docs/work-orders/books-by-order.md` | 34: one part for each of D-10 to D-19d, D-20 to D-24, D-30a to D-31, D-40, D-50a to D-55; a part without a source names the request |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
 

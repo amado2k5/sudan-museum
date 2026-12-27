@@ -30,7 +30,7 @@ The page “After the New Kingdom: the centuries with few written records” at 
 
 1. Branch `wo/D-14-after-the-new-kingdom` from `main`. List the records of the ring by class, direction and importance, from `docs/work-orders/accounts.md` and `data/`.
 2. **The text of the ring,** as “A ring”, step 2, says. Its topics, each told only as far as an opened source says it: what is known: the first graves of el-Kurru and their order; the few inscriptions; what is not known, and why scholars differ on how long the time was: the long and the short count of the graves.
-3. **Names that must have a page:** “El-Kurru” Q2119834, “Napata” Q743282, “Jebel Barkal” Q499019, “Kingdom of Kush” Q241790. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its title and the reason; one row may hold several.
+3. **Names that must have a page:** “El-Kurru” Q2119834, “Napata” Q743282, “Jebel Barkal” Q499019, “Kingdom of Kush” Q241790. Without a record: a state, a place, a monument, an event or a work gets a row in `docs/work-orders/QUESTIONS.md` with its title and the reason; one row may hold several. A person gets none: persons without a record are one number in the pull request.
 4. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 5. Build. Look at `/ring/after-the-new-kingdom/` and at the ring in each of the five directions, `/ring/after-the-new-kingdom/north/` and the others: the right records, the sentence for an empty panel where there are none, **Round**, **Outward** and **Inward** lead on. Read the page aloud against its sources.
 
@@ -59,4 +59,4 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; names that are not in the import.
+“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; how many names have no record, as one number.
