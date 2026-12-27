@@ -4,7 +4,7 @@ The decisions of the museum of Sudan, each with what was decided, why, and how t
 decisions (E1 and following) are in `docs/decisions.md` of `amado2k5/museum-engine`. Phase B adds its own decisions
 below these, with the next number.
 
-All decisions below are of 26 December 2026.
+All decisions below are of 26 December 2026, unless the decision names another day.
 
 ## D1 · The idea: The Confluence
 
@@ -149,3 +149,19 @@ AA.
 
 **To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.
+
+## D13 · An emblem, letters to the museum, and Volunteer, Shop and Donate on every page
+
+**Decided on 27 December 2026.** The emblem of the museum is two rivers that meet and run on side by side; it takes the place of
+the coil as the icon of the browser. It stands in the black band, in the footer and in the panel of About, Volunteer and
+Donate. The address for letters is `sudan@islam.museum`. The black band and the footer of every page lead to
+`/about/volunteer/`, `https://shop.islam.museum/` and `/about/donate/`. The band became a line higher on phones, and the
+field stands in it from 1360 px instead of 1240 px. The footer also leads to `/meeting/`, which no plain link reached.
+
+**Why.** The founder asked all museums for the emblem, the address and the three ways. Volunteer names the rings that are
+not told yet, read from the records. It asks nobody to take a risk, because the country is at war. Donate says that the
+gifts to all museums flow together at islam.museum and are not aid for people in Sudan.
+
+**To reverse.** Take `HELP` out of `site/templates/shell.ts`, the two pages out of `aboutPages` in
+`site/templates/tools.ts`, and their addresses out of `site/addresses.lock` with a redirect to `/about/`. For the first
+icon, take `favicon.svg` and `apple-touch-icon.png` from the commit before this decision. The link to `/meeting/` stays.

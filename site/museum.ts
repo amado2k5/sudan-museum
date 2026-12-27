@@ -21,7 +21,7 @@ export default {
     area: (r) => `/toward/${slugOf(r.id)}/`,
     topic: (r) => (r.kind === 'language' ? `/language/${slugOf(r.id)}/` : null),
   },
-  llms: () => 'The Confluence tells the history of Sudan in rings and directions: `/ring/` lists the ages from the first outwards, `/toward/` the five directions of the land, and `/ring/<ring>/<direction>/` one age in one direction. `/by-name/` lists every record by name.',
+  llms: () => 'The Confluence tells the history of Sudan in rings and directions: `/ring/` lists the ages from the first outwards, `/toward/` the five directions of the land, and `/ring/<ring>/<direction>/` one age in one direction. `/by-name/` lists every record by name. `/about/volunteer/` says what is not told yet and `/about/donate/` how to give. Letters: sudan@islam.museum.',
   pages(ctx) {
     homePage(ctx);
     ringsPage(ctx);

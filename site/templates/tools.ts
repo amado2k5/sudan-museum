@@ -18,7 +18,8 @@ import type { R, Store } from '#engine/site/lib/store.ts';
 import { t } from '#engine/site/lib/strings.ts';
 import { rings, shortOf, sign, slugOf } from './coil.ts';
 import { LISTED } from './names.ts';
-import { block, field, frame, link, plate, rows, ways } from './shell.ts';
+import { block, field, frame, link, plate, rows, ways, letters, SHOP } from './shell.ts';
+import { donate, volunteer } from './help.ts';
 
 const words = (prefix: string, keys: readonly string[]): Record<string, string> => Object.fromEntries(keys.map((k) => [k, t(`${prefix}.${k}`)]));
 const lede = (text: string): Raw => h`<p class="lede">${text}</p>`;
@@ -78,23 +79,33 @@ export function aboutPages(ctx: Ctx): void {
   const { store } = ctx;
   const { title } = config();
   const { parent } = family();
-  const PAGES = ['', 'method', 'names', 'sources', 'data', 'cite', 'accessibility', 'privacy', 'colophon'] as const;
+  const PAGES = ['', 'method', 'names', 'sources', 'data', 'cite', 'accessibility', 'privacy', 'colophon', 'volunteer', 'donate'] as const;
   const url = (k: string) => (k ? `/about/${k}/` : '/about/');
   const name = (k: string) => t(`about.${k || 'home'}`);
-  const page = (k: (typeof PAGES)[number], first: string, body: Raw) => ctx.page(url(k), frame(store, { url: url(k), title: name(k), desc: first, page: 'about' }, h`${plate({ title: name(k) })}<section class="block prose">${lede(first)}${body}</section>
+  const write = (k: string, first: string, top: Raw) => ctx.page(url(k), frame(store, { url: url(k), title: name(k), desc: first, page: 'about' }, h`${top}
 ${block('others', t('about.others'), h`<ul class="short wide">${PAGES.filter((x) => x !== k).map((x) => h`<li><a href="${url(x)}">${name(x)}</a></li>`)}</ul>`)}${ways([{ text: t('ways.rings'), href: '/ring/' }, { text: t('ways.directions'), href: '/toward/' }])}`), { family: k === 'method' ? 'method' : 'about' });
+  const page = (k: (typeof PAGES)[number], first: string, body: Raw) => write(k, first, h`${plate({ title: name(k) })}<section class="block prose">${lede(first)}${body}</section>`);
+  /** A page that carries the emblem: its first sentence stands beside it, in the panel. */
+  const marked = (k: (typeof PAGES)[number], first: string, body: Raw) => write(k, first, h`${plate({ title: name(k), lines: [lede(first)], emblem: true })}${body}`);
   const sources = (store.byClass.get('source') ?? []).slice().sort((a, b) => (a.sort < b.sort ? -1 : 1));
   const data = sources.filter((s) => ['dataset', 'museum-collection'].includes(s.kind));
   const file = (f: string) => h`<a href="/data/${f}">${f}</a>`;
 
-  page('', `${title} is a museum of the history of Sudan on the web. A visitor enters where two Niles meet, and time winds outwards from there in rings.`,
-    h`<p>A ring is an age. A direction is a part of the land: the north, the east, the land between the Niles, the south and the west. Three words lead on. “Outward” goes to the next in time, “Inward” to the one before, and “Round” to the next direction in the same age. The meeting of the rivers is where a visitor starts. It is not the centre of the history: each direction has a history of its own.</p>
+  marked('', `${title} is a museum of the history of Sudan on the web. A visitor enters where two Niles meet, and time winds outwards from there in rings.`,
+    h`<section class="block prose"><p>A ring is an age. A direction is a part of the land: the north, the east, the land between the Niles, the south and the west. Three words lead on. “Outward” goes to the next in time, “Inward” to the one before, and “Round” to the next direction in the same age. The meeting of the rivers is where a visitor starts. It is not the centre of the history: each direction has a history of its own.</p>
 <h2>What the museum holds</h2><p>The museum is at its beginning. It holds <span data-claim="records">${num(total(store))}</span> records, and each one names its sources. <a href="/by-name/">${t('names.title')}</a> lists them.</p>
-<p>${title} is one of the museums of the family of <a href="${parent.url}" rel="external">${parent.name}</a>.</p>
-<h2>How to report a mistake</h2><p>A mistake can be reported in the open repository of the museum: <a href="${repositoryUrl()}/issues" rel="external">${t('about.report')}</a>.</p>`);
+<p>${title} is one of the museums of the family of <a href="${parent.url}" rel="external">${parent.name}</a>.</p></section>
+${block('letters', 'Write to the museum', h`<p>The address for every letter is ${letters()}. Questions, comments and concerns are welcome, and so are schools, libraries and museums that would like to work with us, and people who would like to help.</p>
+<p>Did you find a mistake? Tell us the page and what is wrong, and name the book or the page that says it right. If you use GitHub, you can also <a href="${repositoryUrl()}/issues" rel="external">${t('about.report')}</a> in the open repository of the museum.</p>`, 'prose')}
+${block('help', 'Help the museum', h`<ul class="rows"><li><p class="name"><a href="/about/volunteer/">${name('volunteer')}</a></p><p class="desc">The rings that are not told yet, and what you can bring.</p></li><li><p class="name"><a href="/about/donate/">${name('donate')}</a></p><p class="desc">How to give, and what a gift pays for.</p></li><li><p class="name"><a href="${SHOP}" rel="external">${t('help.shop')}</a></p><p class="desc">The shop of the family of islam.museum.</p></li></ul>`)}
+${block('emblem', 'The emblem', h`<p>The emblem shows two rivers that come from the south, meet, and run on side by side. The Blue Nile and the White Nile do so at Khartoum, each in its own colour for a stretch. The dark red ground is the land between them. ChatGPT drew it for this museum in December 2026.</p>`, 'prose')}
+${block('names-meet', t('meeting.title'), h`<p>The museum can also show how two of its records are tied to each other. <a href="/meeting/">Choose two names</a>.</p>`, 'prose')}`);
+
+  marked('volunteer', ...volunteer(store));
+  marked('donate', ...donate());
 
   page('method', 'AI agents built this museum under the direction of the founder of islam.museum.',
-    h`<p>The agents are AI models. They wrote the programs that make the pages, they collected the records, and they wrote the texts from named sources. Each text names the model that wrote it and the day.</p>
+    h`<p>The agents are AI models. They wrote the programs that make the pages, they collected the records, and they wrote the texts from named sources. Each text names the model that wrote it and the day. No human historian has reviewed the texts yet. If you know the subject of a page, <a href="/about/volunteer/">you can help</a>.</p>
 <h2>Records and sources</h2><p>Every record names its sources. A number beside a statement leads to the source that proves it. Where no source could be opened, the museum says nothing.</p>
 <h2>What programs check</h2><p>Programs check each record before it is shown: that it names a source, that its dates stand in the right order, that every link leads somewhere, and that the page can be read in both themes and with a keyboard. A program cannot judge whether a sentence says what its source says, or whether something important was left out.</p>
 <h2>The second reader</h2><p>Some matters are told in more than one way. For these the museum first says what the sources agree on, and then gives each account under the name of those who hold it, in an order that is fixed beforehand. Such a page is shown only after a second reader has read it. The second reader is an AI model too, and had no part in writing the page.</p>
@@ -127,13 +138,15 @@ ${block('others', t('about.others'), h`<ul class="short wide">${PAGES.filter((x)
   page('accessibility', 'The museum is made to be read by everyone, on any screen and with any tool.',
     h`<h2>What works</h2><ul><li>Every page can be used with the keyboard alone. The first link of a page leads past the header to the text.</li><li>Every page can be read without scripts. “${t('find.button')}”, the map and “${t('meeting.title')}” have a list behind them.</li><li>The page follows the light or dark setting of the device, and the footer has a switch for it.</li><li>The drawings of the rings are hidden from a screen reader, and the words beside them say the same.</li><li>One thing moves: the mark on a ring turns to the next direction. It does not move where the device asks for less movement.</li></ul>
 <h2>What does not work yet</h2><p>The map shows points and a net of degrees, and no rivers, coast or roads. The list below it holds the same places. No person who uses a screen reader has tested the museum yet.</p>
-<h2>How to tell the museum</h2><p>A fault can be reported in the open repository: <a href="${repositoryUrl()}/issues" rel="external">${t('about.report')}</a>.</p>`);
+<h2>How to tell the museum</h2><p>If a page does not work for you, write to ${letters()}. A fault can also be reported in the open repository: <a href="${repositoryUrl()}/issues" rel="external">${t('about.report')}</a>.</p>`);
 
   page('privacy', 'The museum sets no cookies and has no accounts.',
     h`<p>The field “${t('find.field')}” works in the browser. The words that are typed stand behind the sign # in the address, and a browser sends that part to nobody. To answer, the page asks the host for small files of names, and a file is called after the first letters of a word.</p>
 <p>“${t('meeting.title')}” sends the two chosen names to the museum's own service, and nothing about the visitor.</p>
 <p>The choice of the theme stays on the device.</p>
-<p>The host of the site, Cloudflare, adds one script to each page, <code>/.webmcp/bridge.js</code>. It lets a program that the visitor uses ask for the tools of the page.</p>`);
+<h2>Letters and gifts</h2><p>A letter to ${letters()} is an e-mail. It gives the museum your address and the words that you wrote. No page of the museum asks you for them.</p>
+<p>When you follow a link to the shop or to a way to give, you leave the museum, and the rules of that site hold. The payment is made there. The museum never sees your card.</p>
+<h2>The script of the host</h2><p>The host of the site, Cloudflare, adds one script to each page, <code>/.webmcp/bridge.js</code>. It lets a program that the visitor uses ask for the tools of the page.</p>`);
 
   page('colophon', 'How the museum looks, and what it is made with.',
     h`<h2>The coil</h2><p>The rings are drawn after the tabaq, the round cover of dyed straw that lies over the food in a Sudanese house. It is coiled from its centre outwards. The rings show the order of time and carry no scale.</p>

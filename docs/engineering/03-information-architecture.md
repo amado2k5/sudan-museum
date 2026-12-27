@@ -61,6 +61,8 @@ reads from the data. Words in quotation marks are the words that the visitor rea
 /about/accessibility/                 accessibility
 /about/privacy/                       privacy
 /about/colophon/                      colophon
+/about/volunteer/                     Volunteer
+/about/donate/                        Donate
 
 /404.html   /sitemap.xml   /sitemaps/pages-<nn>.xml   /robots.txt   /llms.txt   /data/index.json
 ```
@@ -895,15 +897,28 @@ words are whole without the colours. No place is measured from Khartoum or from 
 
 | Address | Title | What it holds, in order |
 |---|---|---|
-| `/about/` | About The Confluence | The idea; what the museum holds; the other pages; how to report a mistake |
+| `/about/` | About The Confluence | The idea; what the museum holds; how to write to the museum and report a mistake; the three ways to help; the emblem; the way to `/meeting/`; the other pages |
 | `/about/method/` | Who built The Confluence, and how | Who built the museum, records, sources, what programs check, the second reader |
 | `/about/names/` | Names, dates and words | Order of names, calendars, labels, the public sentence |
 | `/about/sources/` | Sources and licences | Every source with its licence; the licence of the texts; pictures |
 | `/about/data/` | Open data | The files, their size and their terms |
 | `/about/cite/` | How to cite | One example, the parts of a citation, the state of the museum |
 | `/about/accessibility/` | Accessibility | What works, what does not yet, how to tell the museum |
-| `/about/privacy/` | Privacy | No cookies, no accounts, what is kept on the device, the host's script |
+| `/about/privacy/` | Privacy | No cookies, no accounts, what is kept on the device, letters and gifts, the host's script |
 | `/about/colophon/` | Colophon | The coil and the tabaq, the typefaces, the engine, the family |
+| `/about/volunteer/` | Volunteer | The rings that are not told yet, what else is missing, what one can bring, safety, how to start |
+| `/about/donate/` | Donate | One river for all the museums, the seven ways to give, what a gift is and is not, help without money |
+
+- **The emblem** stands large in the heading panel of `/about/`, `/about/volunteer/` and `/about/donate/`, beside the
+  first sentence of the page.
+- **The address for letters** is `sudan@islam.museum`. It stands on these three pages, on `/about/accessibility/` and on
+  `/about/privacy/`. No other address is given.
+- **`/about/volunteer/` reads what is missing** from the records: the rings without a page, the directions without a
+  place, the languages. It asks nobody to go into danger, to take photographs where that is unsafe or forbidden, to dig,
+  or to say where people are.
+- **`/about/donate/` names** the ways to give of islam.museum (`site/templates/help.ts`; `tests/help.test.mjs` holds
+  their addresses). It says that the money goes to the whole family, that no access is sold, and that a gift is not aid
+  for people in Sudan.
 
 - **The public sentence** stands on `/about/names/`, word for word: "This museum names an armed group of the modern
   period only if it became a government, an army or a legal party, or signed a published agreement with a state, and
@@ -943,29 +958,40 @@ The header stands in the black band. On a quiet page it stands on the plain grou
 | 4 | People | `/people/` |
 | 5 | Things | `/things/` |
 | 6 | Languages | `/language/` |
-| 7 | the field "Look for a name", with "Find" | `/search/` |
+| 7 | Volunteer | `/about/volunteer/` |
+| 8 | Shop | `https://shop.islam.museum/` |
+| 9 | Donate | `/about/donate/` |
+| 10 | the field "Look for a name", with "Find" | `/search/` |
+
+- **The emblem** stands before the museum's name and belongs to the same link. It has no words of its own.
+- **Volunteer, Shop, Donate** are a list of their own, "Help the museum", at the end of the line of the five words.
 
 - The word of the part in which the page stands has `aria-current`: "page" on its landing page, and "true" below it.
   Rings, ring pages and events belong to **Rings**; directions, places, monuments and roads to **Directions**;
   persons, groups and states to **People**; objects, works, holders and subjects to **Things**.
-- **On a phone** the header has two lines. The first has the name and the link "Find" to `/search/` in place of the
-  field. The second has the five words. They wrap to a third line when the width or a large text size needs it. The
+- **On a phone** the first line of the header has the name and the link "Find" to `/search/` in place of the field.
+  The five words follow, and the three ways to help stand on the line below them. The words wrap when the width or a
+  large text size needs it. The
   band is as high as its lines need: it has no fixed height, and every target in it is at least 44 px high. There is
   no menu button.
 - **On a low, wide phone** everything stands in one line, with "Find" as a link.
+- **From 1024 px** everything stands in one line. The field has room from 1360 px; below that, "Find" is a link.
 - The header is never fixed to the top of the screen.
 
 ### 3.2 The footer
+
+First the emblem with the museum's name, a link to `/`. Then Volunteer, Shop and Donate. Then:
 
 | Order | Words | Address |
 |---|---|---|
 | 1 | About The Confluence | `/about/` |
 | 2 | Sources and licences | `/about/sources/` |
 | 3 | Open data | `/about/data/` |
-| 4 | islam.museum | the parent museum |
-| 5 | the names of the sisters that are live | their addresses |
-| 6 | the theme switch | none |
-| 7 | one line: the licence of the texts and the terms of the data | none |
+| 4 | Where two names meet | `/meeting/` |
+| 5 | islam.museum | the parent museum |
+| 6 | the names of the sisters that are live | their addresses |
+| 7 | the theme switch | none |
+| 8 | one line: the licence of the texts and the terms of the data | none |
 
 The other pages about the museum are reached from "About The Confluence". The links to the family come from
 `family()`, which leaves out a sister that is not live.
@@ -1097,6 +1123,7 @@ each one stands in an element with `data-claim`.
 | "<n> places", and the same for each class | `store.byClass`; `data-claim="records:place"` and so on |
 | "<n> collections of data", on `/about/sources/` | sources of kinds `dataset`, `museum-collection`; `data-sources` |
 | "<n> small coils" | `store.stories`; `data-claim="stories"` |
+| "The museum tells <n> so far", of the rings, on `/about/volunteer/` | the records of the class `period`; `data-claim="records:period"` |
 | "<n> records", on a ring | `total` of `chapterView` |
 | "<n> records", on a direction | `total` of `areaView` |
 | "<n> records", on a ring in one direction | `total` of `crossingView` |

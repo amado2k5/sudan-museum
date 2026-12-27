@@ -180,17 +180,29 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - The museum's own structures: `/ring/<slug>/`, `/toward/<slug>/`, `/language/<slug>/`.
 - A class whose page stands at an own address: `period` at `/ring/<slug>/`; `area` at `/toward/<slug>/`; `topic:language` at `/language/<slug>/`. The class address redirects to it (engine decision E16).
 - Lists by name stand under `/by-name/`, and the page that ties two records is `/meeting/`.
-- The header: Rings, Directions, People, Things, Languages. The field in it says "Look for a name". The move
+- The header: Rings, Directions, People, Things, Languages; and apart from them Volunteer, Shop, Donate. The field in it says "Look for a name". The move
   words: Outward, Inward, Round.
 - The caption that says where a thing is kept: "In the care of <holder>, <city>". It never has "From here." before
   it.
 - The footer has this museum's own words: "About The Confluence", "Sources and licences", "Open data".
+- The pages on helping the museum stand at `/about/volunteer/` and `/about/donate/`.
 - The page on how this museum was made has the title "Who built The Confluence, and how" and stands at
   `/about/method/`.
 - The directions: north at `/toward/north/`; east at `/toward/east/`; the land between the Niles at
   `/toward/between-the-niles/`; south at `/toward/south/`; west at `/toward/west/`.
 - No map draws a border line (decision E30 of the engine). The note stands under the map and also says that South
   Sudan became independent on 9 July 2011.
+
+### 3.2 The emblem
+
+Two rivers that come from below, meet, and run on to the top side by side: one of straw, one of light plum. Between
+them lies the land in dark plum, and the tile is the black of the band, square and full to its corners. The drawing comes from ChatGPT and is never redrawn here.
+
+- Files: `site/static/emblem.svg`, the same drawing as `favicon.svg`; `apple-touch-icon.png`, 180 by 180 px.
+- One drawing serves both themes, because it stands on its own tile. Its colours are its own; the two dye colours of
+  "From here" are not in it.
+- It stands before the name in the header (36 px), in the footer (44 px), in the browser's tab, and large in the heading
+  panel of About, Volunteer and Donate (6 rem, and 9 rem from 1280 px up). It never takes the place of the coil.
 
 ## 4. Motion
 
