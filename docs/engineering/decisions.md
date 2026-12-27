@@ -165,3 +165,21 @@ gifts to all museums flow together at islam.museum and are not aid for people in
 **To reverse.** Take `HELP` out of `site/templates/shell.ts`, the two pages out of `aboutPages` in
 `site/templates/tools.ts`, and their addresses out of `site/addresses.lock` with a redirect to `/about/`. For the first
 icon, take `favicon.svg` and `apple-touch-icon.png` from the commit before this decision. The link to `/meeting/` stays.
+
+## D14 · The base lists
+
+**Decided on 27 December 2026, order D-01.** The fourteen rings have their years in `schema/periods.json`, letter by letter
+as the order states them. Four rings stand beside others (`beside` in `schema/rings.json`). Each direction has its chief
+place (`chief` in `schema/areas.json`). `schema/holders.json` holds 15 holders and `schema/sources.json` 40 sources: the
+slice had grown to 22 sources after the order was written, and all of them stay. `schema/states.json`,
+`caution.json`, `first-rank.json` and `former.json` are empty in the shape that the engine reads.
+
+**The addresses of the holders** are the official website (P856) of each item of Wikidata, as it was read on 26 December
+2026 for order A-01 of the museum of Algeria and for the museums of Egypt and Morocco, or from the entity files of the
+harvests of Sudan and Egypt. No website was opened for this order.
+
+**Not done.** Nobody opened the `url` of a source to compare its licence words (step 8 of the order): this order had no
+browser. The rows stand as the order states them. D-05, D-06, D-08 and D-60 compare `lic` and `terms` with the manifest
+line of the first file that they import.
+
+**To reverse.** Change the row in its file under `schema/` and run the step `base` again.
