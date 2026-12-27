@@ -7,7 +7,13 @@
   "As Coptic tradition tells it",
   "As Nubian Christian tradition tells it",
   "Academic consensus",
-  "Academic debate"
+  "Academic debate",
+  "Finding of UNESCO",
+  "Official position of Sudan",
+  "Finding of the Permanent Court of Arbitration",
+  "Official position of South Sudan",
+  "Ngok Dinka's own account",
+  "Misseriya's own account"
  ],
  "frames": {
   "event/baqt-and-church-of-old-dongola": {
@@ -18,8 +24,48 @@
     "Academic debate",
     "As Coptic tradition tells it"
    ],
-   "left_to_others": ["myth", "really", "proved", "arabisation"],
+   "left_to_others": [
+    "myth",
+    "really",
+    "proved",
+    "arabisation"
+   ],
    "way_out": "area/north"
+  },
+  "event/the-national-museum-in-khartoum-since-april-2023": {
+   "frame": "war-since-2023",
+   "kind": "C",
+   "labels": [
+    "Finding of UNESCO",
+    "Academic debate",
+    "Official position of Sudan"
+   ],
+   "left_to_others": [
+    "militia",
+    "rebels",
+    "mercenaries",
+    "coup",
+    "war of dignity",
+    "democracy",
+    "genocide"
+   ],
+   "way_out": "area/between-the-niles"
+  },
+  "place/abyei": {
+   "frame": "separation-and-abyei",
+   "kind": "B",
+   "labels": [
+    "Finding of the Permanent Court of Arbitration",
+    "Official position of South Sudan",
+    "Official position of Sudan",
+    "Ngok Dinka's own account",
+    "Misseriya's own account"
+   ],
+   "left_to_others": [
+    "secession",
+    "lost south"
+   ],
+   "way_out": "area/south"
   }
  }
 }

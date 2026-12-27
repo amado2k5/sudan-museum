@@ -3,7 +3,9 @@
  "about": "What the import remembers between two runs: the step of each shard, the records that stand under another id, and the edges and pictures that wait for a record. Written by \"museum ingest\"; never by hand.",
  "shards": {
   "schema": "base",
-  "selected-first": "first-records"
+  "selected-first": "first-records",
+  "selected-since-2003-and-the-war-since-2023": "since-2003-and-the-war-since-2023",
+  "selected-the-line-of-2011-and-the-borders": "the-line-of-2011-and-the-borders"
  },
  "heirs": {},
  "open": {}

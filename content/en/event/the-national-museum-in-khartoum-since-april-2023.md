@@ -1,0 +1,41 @@
+---
+by: Claude Opus 5.6
+written: 2026-12-26
+---
+The National Museum of Sudan stands in Khartoum, on the avenue along the Nile, close to the place where the White and the Blue Nile meet {cite:ahmed-emberling-2025 the section Sudan National Museum}. It opened in 1971 {cite:ahmed-emberling-2025 the section Sudan National Museum}. Before the war it held an estimated 100,000 objects, from prehistory to Kush, the Christian kingdoms of Nubia and the Islamic period {cite:ahmed-emberling-2025 the section Sudan National Museum}. Many had been dug up, and whole buildings moved, in the 1960s, before the water of the High Dam at Aswan covered their land {cite:ahmed-emberling-2025 the section Sudan National Museum}.
+
+On 15 April 2023 fighting began in Khartoum between the army and the Rapid Support Forces, a paramilitary force {cite:ahmed-emberling-2025 the sections Background: recent political history and Destruction of Sudan’s cultural heritage}. The galleries of the museum were empty that day: a renovation was about to begin, and the objects lay packed in crates in the storerooms {cite:ahmed-emberling-2025 the section Sudan National Museum}. All who worked for the national antiquities service in Khartoum fled in the first months {cite:ahmed-emberling-2025 the section Destruction of Sudan’s cultural heritage}.
+
+Within a few weeks the Rapid Support Forces held most of Khartoum {cite:ahmed-emberling-2025 the section Destruction of Sudan’s cultural heritage}. The National Museum in Khartoum was looted between April 2023 and March 2025, when the Rapid Support Forces held that part of the city {cite:ahmed-emberling-2025 the sections Destruction of Sudan’s cultural heritage and Update: March–July 2025} {cite:unesco-sudan-museum-store-2026 the paragraph on the assessment of 28 March 2025}. On 12 September 2024 UNESCO spoke in public of reports that the museum was being looted {cite:unesco-sudan-heritage-2024 the first and third paragraphs}. In March 2025 the army took this part of the city back {cite:ahmed-emberling-2025 the section Update: March–July 2025}. A first look at the damage followed on 28 March 2025 {cite:unesco-sudan-museum-store-2026 the paragraph on the assessment of 28 March 2025}.
+
+After the army had cleared shells and weapons from the ground, staff of the antiquities service began to write down what was broken and what was gone {cite:ahmed-emberling-2025 the section Update: March–July 2025}. They sent a first list of missing objects to Interpol and one to UNESCO {cite:ahmed-emberling-2025 the section Update: March–July 2025}. No source that the museum has read gives a final number of the objects that were taken.
+
+Many of the objects are remembered in pictures and lists. The French archaeological unit in Sudan, the antiquities service and the Louvre have begun a virtual museum of the pieces that used to be on show {cite:ahmed-emberling-2025 the section Action of the international community}.
+
+:: view Finding of UNESCO
+
+On 12 September 2024 UNESCO wrote that it was deeply concerned by reports of possible looting and damage “by armed groups” at several museums in Sudan, the National Museum among them {cite:unesco-sudan-heritage-2024 the first paragraph}. It did not say which groups. It wrote that it was still checking the reports, and it asked the public and the art market not to buy or move cultural property from Sudan {cite:unesco-sudan-heritage-2024 the fourth and fifth paragraphs}. It reminded all parties to the war that the law forbids them to damage or loot such property, or to use it for military ends {cite:unesco-sudan-heritage-2024 the third paragraph}.
+
+On a page about its emergency fund, for the year 2026, UNESCO writes that an assessment of 28 March 2025 confirmed destroyed galleries, systematic looting and the collapse of important parts of the museum {cite:unesco-sudan-museum-store-2026 the paragraph on the assessment of 28 March 2025}. Its own staff went to the museum too. They found great damage to a store that holds more than 10,000 objects from the Nubian campaign of the 1960s: part of the roof destroyed, parts of the walls fallen, the main door no longer safe {cite:unesco-sudan-museum-store-2026 the paragraph on the assessment of 28 March 2025}. The fund gives 50,000 US dollars to repair the store and to list what survives and what is missing {cite:unesco-sudan-museum-store-2026 the paragraph on the assessment and the line Amount}.
+
+:: view Academic debate
+
+The museum has read one study, by the archaeologists Habab Idriss Ahmed and Geoff Emberling, printed in the journal Antiquity in October 2025. They write as people who took part in the work to protect the heritage {cite:ahmed-emberling-2025 the section Conclusions}.
+
+They name the Rapid Support Forces as those who took the objects away: it was widely reported, they write, that the force moved truckloads of them to western Sudan {cite:ahmed-emberling-2025 the section Destruction of Sudan’s cultural heritage}. They say where this comes from: Sudan's central intelligence agency, supported by international organisations, with the trucks seen on satellite pictures {cite:ahmed-emberling-2025 the section Destruction of Sudan’s cultural heritage}. The army stopped one truck as it crossed into South Sudan. Some pieces were reported to be found in it, but no details were made public {cite:ahmed-emberling-2025 the section Destruction of Sudan’s cultural heritage}.
+
+They also say what was hard to know. The force let neither the antiquities service nor observers from abroad into the museum, so for much of two years everyone relied on reports by people who were not specialists {cite:ahmed-emberling-2025 the section Destruction of Sudan’s cultural heritage}. A few items offered for sale “may have been” from the museum {cite:ahmed-emberling-2025 the section Destruction of Sudan’s cultural heritage}.
+
+:: view Official position of Sudan
+
+The Ministry of Foreign Affairs in the government led by the army published Press Statement 31/25 on 1 April 2025 {cite:sudan-mfa-statement-31-2025 the heading and the last line} {cite:ahmed-emberling-2025 the section Background: recent political history}. It says that the National Museum was destroyed on purpose and that all its precious objects were looted {cite:sudan-mfa-statement-31-2025 the third paragraph}. It accuses the Rapid Support Forces, which it calls a “militia”, and a “regional sponsor” that it does not name {cite:sudan-mfa-statement-31-2025 the first and third paragraphs}. In its words this was “a premeditated design to erase Sudan’s national cultural identity” {cite:sudan-mfa-statement-31-2025 the fourth paragraph}.
+
+The ministry says that the archaeological collections were smuggled across two neighbouring countries {cite:sudan-mfa-statement-31-2025 the fourth paragraph}. It lists other museums in the capital that were ransacked, and one in el-Fasher {cite:sudan-mfa-statement-31-2025 the third paragraph}. It calls the acts war crimes, and names the Rome Statute and the conventions of 1954 and 1970 on cultural property {cite:sudan-mfa-statement-31-2025 the fifth paragraph}. The government says that it will work with UNESCO and Interpol to bring the objects back and those responsible to account {cite:sudan-mfa-statement-31-2025 the sixth paragraph}.
+
+:: end
+
+The accounts do not agree on everything. The ministry writes that all the precious objects were looted; UNESCO still counts surviving ones {cite:sudan-mfa-statement-31-2025 the third paragraph} {cite:unesco-sudan-museum-store-2026 the paragraph on the assessment of 28 March 2025}.
+
+The museum has read no answer of the Rapid Support Forces to these accusations. It has not read the list of missing objects, nor a report that says which side's fire damaged which part of the building, so this page does not say it. It was last read against its sources on 26 December 2026 {cite:sudan-museum the sources of this page}.
+
+This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and only if it stands on no official list of banned groups. For every other group it tells what was done, where, when and to whom {cite:sudan-museum the rule on names}.
