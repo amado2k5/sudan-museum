@@ -1,5 +1,5 @@
 {
- "about": "One address of every page family of The Confluence, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, sections 2 and 2.0.1). The page of the family `accounts` waits for its second reader and gets its line when it is there.",
+ "about": "One address of every page family of The Confluence, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, sections 2 and 2.0.1).",
  "families": {
   "home": "/",
   "rings": "/ring/",
@@ -12,6 +12,7 @@
   "languages": "/language/",
   "language": "/language/old-nubian/",
   "place": "/place/old-dongola/",
+  "accounts": "/event/baqt-and-church-of-old-dongola/",
   "monument": "/monument/throne-hall-of-dongola/",
   "person": "/person/georgios-i/",
   "state": "/state/makuria/",

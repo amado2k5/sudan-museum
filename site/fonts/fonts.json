@@ -4,9 +4,9 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/charis-sil-italic-latin-774f9bb17f.woff2",
-  "bytes": 14796,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+2013, U+201C-201D",
+  "file": "text/charis-sil-italic-latin-b2d1108828.woff2",
+  "bytes": 14860,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -17,9 +17,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/charis-sil-regular-latin-ea00e715e8.woff2",
-  "bytes": 13772,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+2013, U+201C-201D",
+  "file": "text/charis-sil-regular-latin-c72cd58ff9.woff2",
+  "bytes": 13836,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -30,9 +30,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/charis-sil-bold-latin-5c39134c1b.woff2",
-  "bytes": 13632,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+2013, U+201C-201D",
+  "file": "text/charis-sil-bold-latin-8be789278d.woff2",
+  "bytes": 13720,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -82,9 +82,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/andika-regular-latin-ebd1fc399b.woff2",
-  "bytes": 11592,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+2013, U+201C-201D",
+  "file": "text/andika-regular-latin-a9ba49d38f.woff2",
+  "bytes": 11636,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -95,9 +95,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/andika-bold-latin-a5ae24f0ee.woff2",
-  "bytes": 11696,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+2013, U+201C-201D",
+  "file": "text/andika-bold-latin-f7847c8c5d.woff2",
+  "bytes": 11744,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],

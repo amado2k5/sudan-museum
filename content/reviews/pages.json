@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "reviewed": [
+  {
+   "id": "event/baqt-and-church-of-old-dongola",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "30eb17ede1805fd425e57a6351faf0005bd291bdd223a9e23335ce2f77b2e3e6",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Read heads 0bd31a6 and a613291 (two full stops); checked each changed sentence against local texts of Khan (pages 11, 34, 107, 113, 237-241, 435) and Burckhardt 511; other sources as read at head adacb9b; Khan's publisher not opened (bot check).",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "tension/what-the-baqt-was",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "40f24d1976e52aa28e5099799f6e4356b0d20d69d939800dbe74ce501608a595",
+   "answers": {
+    "left_out": "nothing-serious",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Compared with local texts of Khan, al-Baladhuri, Burckhardt and Lane-Poole at the relevant pages; Khan's publisher not opened (bot check).",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  }
+ ]
+}
