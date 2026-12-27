@@ -41,6 +41,18 @@
   }
  },
  {
+  "id": "Q207950",
+  "en": "2011 South Sudanese independence referendum",
+  "ar": "استفتاء جنوب السودان 2011",
+  "fr": "Référendum sur l'indépendance du Soudan du Sud",
+  "desc": "independence referendum",
+  "sitelinks": 40,
+  "wiki_en": "2011 South Sudanese independence referendum",
+  "kind": [
+   "Q1219394"
+  ]
+ },
+ {
   "id": "Q842380",
   "en": "Second Sudanese Civil War",
   "ar": "الحرب الأهلية السودانية الثانية",
@@ -85,6 +97,22 @@
   }
  },
  {
+  "id": "Q109229068",
+  "en": "2021 Sudanese coup d'état",
+  "ar": "انقلاب أكتوبر 2021 في السودان",
+  "fr": "coup d'État de 2021 au Soudan",
+  "desc": "successful coup against the Sovereignty Council of Sudan",
+  "sitelinks": 30,
+  "wiki_en": "2021 Sudanese coup d'état",
+  "kind": [
+   "Q45382"
+  ],
+  "coord": {
+   "lat": 15.502777777777778,
+   "lon": 32.5625
+  }
+ },
+ {
   "id": "Q371967",
   "en": "Operation Moses",
   "ar": "عملية موسى",
@@ -103,6 +131,22 @@
   }
  },
  {
+  "id": "Q63096026",
+  "en": "2019 Sudanese coup d'état",
+  "ar": "انقلاب 2019 في السودان",
+  "fr": "coup d'État soudanais de 2019",
+  "desc": "military coup against Sudanese President Omar al-Bashir on 10 April 2019",
+  "sitelinks": 23,
+  "wiki_en": "2019 Sudanese coup d'état",
+  "kind": [
+   "Q45382"
+  ],
+  "coord": {
+   "lat": 15.50055556,
+   "lon": 32.56
+  }
+ },
+ {
   "id": "Q60289711",
   "en": "Sudanese Revolution",
   "ar": "الثورة السودانية",
@@ -113,6 +157,30 @@
   "kind": [
    "Q175331",
    "Q1673271"
+  ]
+ },
+ {
+  "id": "Q98929935",
+  "en": "2020 Sudan floods",
+  "ar": "فيضانات السودان 2020",
+  "fr": "Inondations au Soudan en 2020",
+  "desc": "floods in Sudan",
+  "sitelinks": 18,
+  "wiki_en": "2020 Sudan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q136673545",
+  "en": "El Fasher massacre",
+  "ar": "مجزرة الفاشر",
+  "fr": "Massacre d'El Fasher",
+  "desc": "2025 Sudanese civil war massacre of civilians",
+  "sitelinks": 18,
+  "wiki_en": "El Fasher massacre",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -175,6 +243,22 @@
   }
  },
  {
+  "id": "Q64481622",
+  "en": "Khartoum massacre",
+  "ar": "مجزرة القيادة العامة",
+  "fr": "massacre de Khartoum",
+  "desc": "Military Headquarter massacre in Khartoum, Sudan",
+  "sitelinks": 14,
+  "wiki_en": "Khartoum massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 15.61,
+   "lon": 32.545
+  }
+ },
+ {
   "id": "Q7443083",
   "en": "Second battle of Dongola",
   "ar": "معركة دنقلا الثانية",
@@ -189,6 +273,29 @@
    "lat": 18.223056,
    "lon": 30.743889
   }
+ },
+ {
+  "id": "Q42915906",
+  "en": "Darfur genocide",
+  "ar": "الإبادة الجماعية في دارفور",
+  "fr": "génocide du Darfour",
+  "desc": "2003–2005 genocide in western Sudan",
+  "sitelinks": 13,
+  "wiki_en": "Darfur genocide (2003–2005)",
+  "kind": [
+   "Q41397"
+  ]
+ },
+ {
+  "id": "Q100744326",
+  "en": "Israel–Sudan normalization agreement",
+  "ar": "اتفاق تطبيع العلاقات بين إسرائيل والسودان",
+  "desc": "2020 agreement between Israel and Sudan",
+  "sitelinks": 13,
+  "wiki_en": "Israel–Sudan normalization agreement",
+  "kind": [
+   "Q625298"
+  ]
  },
  {
   "id": "Q117747625",
@@ -223,6 +330,18 @@
   }
  },
  {
+  "id": "Q108622320",
+  "en": "September 2021 Sudanese coup d'état attempt",
+  "ar": "محاولة انقلاب 2021 في السودان",
+  "fr": "tentative de coup d'État de 2021 au Soudan",
+  "desc": "Sudanese coup d'état attempt",
+  "sitelinks": 11,
+  "wiki_en": "September 2021 Sudanese coup attempt",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
   "id": "Q1785947",
   "en": "Battle of Gallabat",
   "ar": "معركة القلابات",
@@ -244,6 +363,50 @@
   "kind": [
    "Q178561"
   ]
+ },
+ {
+  "id": "Q16146801",
+  "en": "Invasion of Darfur",
+  "ar": "التجريدة الإنجليزية المصرية على دارفور",
+  "fr": "invasion anglo-égyptienne du Darfour",
+  "desc": "1916 military operation by British Empire and the Sultanate of Egypt",
+  "sitelinks": 10,
+  "wiki_en": "Invasion of Darfur (1916)",
+  "kind": [
+   "Q1384277"
+  ],
+  "coord": {
+   "lat": 13,
+   "lon": 25
+  }
+ },
+ {
+  "id": "Q28162775",
+  "en": "Turco-Egyptian conquest of Sudan",
+  "ar": "حملة محمد علي باشا على السودان",
+  "fr": "conquête turco-égyptienne du Soudan (1820–1824)",
+  "desc": "1820–1824 conquest",
+  "sitelinks": 10,
+  "wiki_en": "Turco-Egyptian conquest of Sudan (1820–1824)",
+  "kind": [
+   "Q1361229"
+  ]
+ },
+ {
+  "id": "Q606081",
+  "en": "1989 Sudanese coup d'état",
+  "ar": "انقلاب 1989 في السودان",
+  "fr": "coup d'État du 30 juin 1989 au Soudan",
+  "desc": "conflict",
+  "sitelinks": 9,
+  "wiki_en": "1989 Sudanese coup d'état",
+  "kind": [
+   "Q45382"
+  ],
+  "coord": {
+   "lat": 15.50055556,
+   "lon": 32.56
+  }
  },
  {
   "id": "Q118219527",
@@ -298,6 +461,29 @@
   ]
  },
  {
+  "id": "Q126937295",
+  "en": "2024 Sudan famine",
+  "ar": "المجاعة في السودان 2024",
+  "desc": "man-made famine during 2023–4 Sudanese civil war",
+  "sitelinks": 8,
+  "wiki_en": "Famine in Sudan (2024–present)",
+  "kind": [
+   "Q168247"
+  ]
+ },
+ {
+  "id": "Q16209296",
+  "en": "Bor massacre",
+  "ar": "مذبحة بور",
+  "fr": "Massacre de Bor",
+  "desc": "massacre of an estimated 2,000 civilians in Bor, South Sudan",
+  "sitelinks": 8,
+  "wiki_en": "Bor massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q3636373",
   "en": "Battle of Kassala",
   "ar": "معركة كسلا",
@@ -307,6 +493,40 @@
   "wiki_en": "Battle of Kassala",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q16202932",
+  "en": "2013 Sudan floods",
+  "ar": "فيضانات السودان 2013",
+  "fr": "Inondations au Soudan en 2013",
+  "sitelinks": 7,
+  "wiki_en": "2013 Sudan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q21515053",
+  "en": "1969 Sudanese coup d'état",
+  "ar": "انقلاب 1969 في السودان",
+  "desc": "Military overthrow of President Ismail al-Azhari",
+  "sitelinks": 7,
+  "wiki_en": "1969 Sudanese coup d'état",
+  "kind": [
+   "Q45382"
+  ]
+ },
+ {
+  "id": "Q92803835",
+  "en": "2018 Sudan floods",
+  "ar": "فيضانات السودان 2018",
+  "fr": "Inondations au Soudan en 2018",
+  "desc": "natural disaster in Sudan",
+  "sitelinks": 7,
+  "wiki_en": "2018 Sudan floods",
+  "kind": [
+   "Q8068"
   ]
  },
  {
@@ -332,6 +552,55 @@
   "kind": [
    "Q178561"
   ]
+ },
+ {
+  "id": "Q123466017",
+  "en": "Masalit genocide",
+  "ar": "مجازر المساليت (2023-حتى الآن)",
+  "fr": "génocide de Masalit",
+  "desc": "ongoing genocide in West Darfur, Sudan",
+  "sitelinks": 7,
+  "wiki_en": "Masalit genocide",
+  "kind": [
+   "Q3199915",
+   "Q154278"
+  ],
+  "coord": {
+   "lat": 13.45,
+   "lon": 22.45
+  }
+ },
+ {
+  "id": "Q123469637",
+  "en": "Ardamata massacre",
+  "ar": "مذبحة أرداماتا",
+  "fr": "massacre d'Ardamata",
+  "desc": "2023 mass murder in Sudan",
+  "sitelinks": 7,
+  "wiki_en": "Ardamata massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 13.124875,
+   "lon": 22.16182222
+  }
+ },
+ {
+  "id": "Q126370903",
+  "en": "Wad An Nora massacre",
+  "ar": "مجزرة ود النورة",
+  "fr": "massacre de Wad Al-Noura",
+  "desc": "massacre that occurred on June 5, 2024",
+  "sitelinks": 7,
+  "wiki_en": "Wad An Nora massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 14.515833333333333,
+   "lon": 32.51138888888889
+  }
  },
  {
   "id": "Q3921576",
@@ -393,6 +662,46 @@
   }
  },
  {
+  "id": "Q63099653",
+  "en": "1985 Sudanese coup d'état",
+  "ar": "انقلاب 1985 في السودان",
+  "fr": "coup d'État du 6 avril 1985 au Soudan",
+  "desc": "Military overthrow of President Gaafar Nimeiry",
+  "sitelinks": 6,
+  "wiki_en": "1985 Sudanese coup d'état",
+  "kind": [
+   "Q45382"
+  ],
+  "coord": {
+   "lat": 15.500555555555556,
+   "lon": 32.56
+  }
+ },
+ {
+  "id": "Q104856693",
+  "en": "2020 African Sahel floods",
+  "ar": "فيضانات الساحل الإفريقي 2020",
+  "fr": "Inondations du Sahel africain en 2020",
+  "desc": "extreme flooding due to excessive rainfall in West, Central and East Africa",
+  "sitelinks": 6,
+  "wiki_en": "2020 African Sahel floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q113675134",
+  "en": "2022 Sudan floods",
+  "ar": "فيضانات السودان 2022",
+  "fr": "Inondations au Soudan en 2022",
+  "desc": "natural disaster in the Sudan",
+  "sitelinks": 6,
+  "wiki_en": "2022 Sudan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
   "id": "Q117842500",
   "en": "Operation Kaveri",
   "ar": "عملية كافيري",
@@ -414,6 +723,29 @@
   "wiki_en": "Battle of Kutum",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q122831253",
+  "en": "Misterei massacre",
+  "ar": "مجزرة مستيري",
+  "fr": "Massacre de Misterei",
+  "desc": "mass killing in West Darfur during 2023 Sudan war",
+  "sitelinks": 6,
+  "wiki_en": "Misterei massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q136868651",
+  "en": "Darfur genocide (2023–present)",
+  "ar": "الإبادة الجماعية في دارفور (2023 - الآن)",
+  "desc": "ongoing mass killings in Darfur, Sudan",
+  "sitelinks": 6,
+  "wiki_en": "Darfur genocide (2023–present)",
+  "kind": [
+   "Q41397"
   ]
  },
  {
@@ -468,6 +800,55 @@
   }
  },
  {
+  "id": "Q4574675",
+  "en": "1971 Sudanese coup d'état",
+  "ar": "انقلاب 1971 في السودان",
+  "desc": "Short-lived communist coup against President Gaafar Nimeiry",
+  "sitelinks": 5,
+  "wiki_en": "1971 Sudanese coup d'état",
+  "kind": [
+   "Q45382"
+  ]
+ },
+ {
+  "id": "Q4594006",
+  "en": "1998 Sudan famine",
+  "ar": "مجاعة السودان 1998",
+  "fr": "Famine de 1998 au Soudan",
+  "sitelinks": 5,
+  "wiki_en": "1998 Sudan famine",
+  "kind": [
+   "Q168247"
+  ]
+ },
+ {
+  "id": "Q4597535",
+  "en": "2000 Jarafa mosque massacre",
+  "ar": "مذبحة مسجد الجرافة",
+  "fr": "massacre de la mosquée Jarafa en 2000",
+  "desc": "2000 massacre in Sudan",
+  "sitelinks": 5,
+  "wiki_en": "2000 Jarafa mosque massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 15.65,
+   "lon": 32.483333
+  }
+ },
+ {
+  "id": "Q4609345",
+  "en": "2007 Sudan floods",
+  "ar": "فيضانات السودان 2007",
+  "fr": "Inondations de 2007 au Soudan",
+  "sitelinks": 5,
+  "wiki_en": "2007 Sudan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
   "id": "Q4872453",
   "en": "Battle of Suakin",
   "ar": "معركة سواكن",
@@ -477,6 +858,18 @@
   "wiki_en": "Battle of Suakin",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q39046853",
+  "en": "1993 Sudan famine",
+  "ar": "مجاعة السودان 1993",
+  "fr": "Famine de 1993 au Soudan du Sud",
+  "desc": "1993 famine in Sudan",
+  "sitelinks": 5,
+  "wiki_en": "1993 Sudan famine",
+  "kind": [
+   "Q168247"
   ]
  },
  {
@@ -514,6 +907,22 @@
   ]
  },
  {
+  "id": "Q123052433",
+  "en": "Kreinik massacre",
+  "ar": "مجزرة كرينك",
+  "fr": "Massacre de Kreinik",
+  "desc": "2022 massacre in Darfur",
+  "sitelinks": 5,
+  "wiki_en": "Kreinik massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 13.366667,
+   "lon": 22.883333
+  }
+ },
+ {
   "id": "Q123915813",
   "en": "Battle of Wad Madani",
   "ar": "معركة ود مدني",
@@ -534,6 +943,18 @@
   "wiki_en": "Siege of Babanusa",
   "kind": [
    "Q188055"
+  ]
+ },
+ {
+  "id": "Q129259515",
+  "en": "Galgani massacre",
+  "ar": "مجزرة جالجاني",
+  "fr": "massacre de Galgani",
+  "desc": "2024 massacre of villagers by the Rapid Support Forces",
+  "sitelinks": 5,
+  "wiki_en": "Galgani massacre",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -637,6 +1058,17 @@
   ]
  },
  {
+  "id": "Q73977119",
+  "en": "Late-2019 Sudanese protests",
+  "ar": "الاحتجاجات السودانية أواخر 2019",
+  "desc": "protests against the military of Sudan",
+  "sitelinks": 4,
+  "wiki_en": "2019–2022 Sudanese protests",
+  "kind": [
+   "Q273120"
+  ]
+ },
+ {
   "id": "Q118076388",
   "en": "Operation Sagittaire",
   "ar": "عملية القوس",
@@ -683,6 +1115,19 @@
   ]
  },
  {
+  "id": "Q128996056",
+  "en": "2024 Sudan floods",
+  "ar": "فيضانات السودان 2024",
+  "fr": "inondations de 2024 au Soudan",
+  "desc": "natural disaster during the 2023-4 Sudanese civil war",
+  "sitelinks": 4,
+  "wiki_en": "2024 Sudan floods",
+  "kind": [
+   "Q8068",
+   "Q8065"
+  ]
+ },
+ {
   "id": "Q130251365",
   "en": "Battle of Dilling",
   "ar": "معركة الدلنج",
@@ -691,6 +1136,18 @@
   "wiki_en": "Battle of Dilling",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q131056289",
+  "en": "2024 eastern Gezira State massacres",
+  "ar": "مجازر ولاية الجزيرة 2024",
+  "fr": "massacres de 2024 dans l'est de l'État de Gezira",
+  "desc": "retaliatory civilian massacres by the RSF",
+  "sitelinks": 4,
+  "wiki_en": "2024 eastern Gezira State massacres",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -727,6 +1184,16 @@
   ]
  },
  {
+  "id": "Q138775728",
+  "en": "1988 Sudan famine",
+  "desc": "famine in Sudan (1988)",
+  "sitelinks": 4,
+  "wiki_en": "1988 Sudan famine",
+  "kind": [
+   "Q168247"
+  ]
+ },
+ {
   "id": "Q2888593",
   "en": "Battle of Gedaref",
   "ar": "معركة القضارف",
@@ -736,6 +1203,17 @@
   "wiki_en": "Battle of Gedaref",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q7633400",
+  "en": "Sudanese presidency referendum, 1971",
+  "ar": "استفتاء الرئاسة السودانية 1971",
+  "sitelinks": 3,
+  "wiki_en": "1971 Sudanese presidency referendum",
+  "kind": [
+   "Q43109",
+   "Q40231"
   ]
  },
  {
@@ -768,6 +1246,18 @@
   "wiki_en": "2021 Darfur clashes",
   "kind": [
    "Q1190554"
+  ]
+ },
+ {
+  "id": "Q105729471",
+  "en": "2012 Sudanese coup d'état attempt",
+  "ar": "محاولة انقلاب 2012 في السودان",
+  "fr": "tentative de coup d'État soudanais de 2012",
+  "desc": "2012 coup attempt in Niger",
+  "sitelinks": 3,
+  "wiki_en": "2012 Sudanese coup attempt",
+  "kind": [
+   "Q25906438"
   ]
  },
  {
@@ -826,6 +1316,29 @@
   ]
  },
  {
+  "id": "Q121408548",
+  "en": "1957 Sudanese coup d'état attempt",
+  "fr": "tentative de coup d'État de 1957 au Soudan",
+  "desc": "coup d'état attempt in Sudan",
+  "sitelinks": 3,
+  "wiki_en": "1957 Sudanese coup attempt",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
+  "id": "Q127260118",
+  "en": "1987 Dhein massacre",
+  "ar": "مذبحة الضعين",
+  "fr": "massacre de Dhein en 1987",
+  "desc": "1987 massacre in Sudan",
+  "sitelinks": 3,
+  "wiki_en": "1987 Dhein massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q133445789",
   "en": "2025 Nasir clashes",
   "fr": "Affrontements de 2025 à Nasir",
@@ -838,6 +1351,22 @@
   "coord": {
    "lat": 8.606944444444444,
    "lon": 33.04388888888889
+  }
+ },
+ {
+  "id": "Q134178826",
+  "en": "Zamzam and Abu Shouk refugee camp massacres",
+  "ar": "مجزرة مخيم زمزم ومخيم أبو شوك للاجئين",
+  "fr": "massacres des camps de réfugiés de Zamzam et d'Abu Shouk",
+  "desc": "2025 civilian attacks during Sudanese civil war",
+  "sitelinks": 3,
+  "wiki_en": "Zamzam and Abu Shouk refugee camp massacres",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 13.48852222222222,
+   "lon": 25.310666666666666
   }
  },
  {
@@ -904,6 +1433,62 @@
   ]
  },
  {
+  "id": "Q7630458",
+  "en": "Suakin Expedition",
+  "fr": "expédition Suakin",
+  "desc": "1884 British military expedition as part of the Mahdist War",
+  "sitelinks": 2,
+  "wiki_en": "Suakin Expedition",
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
+  "id": "Q7633379",
+  "en": "Sudanese constitutional referendum, 1998",
+  "ar": "الاستفتاء الدستوري السوداني 1998",
+  "sitelinks": 2,
+  "wiki_en": "1998 Sudanese constitutional referendum",
+  "kind": [
+   "Q2515494"
+  ]
+ },
+ {
+  "id": "Q12238897",
+  "en": "Shawa Massacre",
+  "ar": "مجزرة شاوا",
+  "fr": "massacre de Shawa",
+  "sitelinks": 2,
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q22948603",
+  "en": "1977 Sudan Juba attempted coup d'état",
+  "ar": "محاولة انقلاب 1977 في السودان",
+  "sitelinks": 2,
+  "wiki_en": "1977 Sudan Juba coup attempt",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
+  "id": "Q81364127",
+  "en": "1990 Sudanese coup d'état attempt",
+  "ar": "محاولة انقلاب 1990 في السودان",
+  "desc": "failed Sudanese coup d'état",
+  "sitelinks": 2,
+  "wiki_en": "1990 Sudanese coup attempt",
+  "kind": [
+   "Q25906438"
+  ],
+  "coord": {
+   "lat": 15.500555555555556,
+   "lon": 32.559999999999995
+  }
+ },
+ {
   "id": "Q97358505",
   "en": "Battle of Bor",
   "desc": "2013 one of the first battles of the South Sudanese Civil War",
@@ -933,6 +1518,28 @@
   }
  },
  {
+  "id": "Q105559934",
+  "en": "2016 Sudanese protests",
+  "ar": "الاحتجاجات السودانية 2016",
+  "desc": "Anti austerity protests in Sudan",
+  "sitelinks": 2,
+  "wiki_en": "2016 Sudanese protests",
+  "kind": [
+   "Q273120"
+  ]
+ },
+ {
+  "id": "Q105752813",
+  "en": "2004 Sudanese coup d'état attempt",
+  "ar": "محاولات الانقلاب السودانية 2004",
+  "desc": "2004 coup attempt in Sudan",
+  "sitelinks": 2,
+  "wiki_en": "2004 Sudanese coup attempts",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
   "id": "Q115517775",
   "en": "Battle of Suakin",
   "desc": "1541 battle",
@@ -940,6 +1547,60 @@
   "wiki_en": "Battle of Suakin (1541)",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q120972481",
+  "en": "1975 Sudanese coup d'état attempt",
+  "ar": "انقلاب 1975",
+  "sitelinks": 2,
+  "wiki_en": "1975 Sudanese coup attempt",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
+  "id": "Q121308675",
+  "en": "1976 Sudanese coup d'état attempt",
+  "ar": "انقلاب 1976",
+  "desc": "attempted military coup d'état in Sudan",
+  "sitelinks": 2,
+  "wiki_en": "1976 Sudanese coup attempt",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
+  "id": "Q121409041",
+  "en": "1959 Sudanese coup d'état attempt",
+  "ar": "محاولة إنقلاب 1959 السودان",
+  "desc": "coup d'état attempt in Sudan",
+  "sitelinks": 2,
+  "wiki_en": "1959 Sudanese coup attempt",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
+  "id": "Q121811463",
+  "en": "1992 Sudanese coup attempt",
+  "ar": "محاولة الانقلاب السوداني عام 1992",
+  "desc": "coup d'état attempt in Sudan",
+  "sitelinks": 2,
+  "wiki_en": "1992 Sudanese coup attempt",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
+  "id": "Q123774093",
+  "en": "November 2023 Abyei border attacks",
+  "ar": "هجمات على حدود أبيي في نوفمبر 2023",
+  "fr": "attaques frontalières d'Abyei en novembre 2023",
+  "sitelinks": 2,
+  "wiki_en": "November 2023 Abyei border attacks",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -963,6 +1624,33 @@
   ]
  },
  {
+  "id": "Q133092132",
+  "en": "Al-Kadaris and Al-Khelwat massacres",
+  "ar": "مجزرتا الكداريس والخلوات",
+  "fr": "massacres d'Al-Kadaris et d'Al-Khelwat",
+  "desc": "2025 war crime during the Sudanese civil war",
+  "sitelinks": 2,
+  "wiki_en": "Al-Kadaris and Al-Khelwat massacres",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q133799808",
+  "en": "Conquest of Darfur",
+  "fr": "invasion turco-égyptienne du Darfour",
+  "desc": "Egyptian conquest of Darfur 1873–1874",
+  "sitelinks": 2,
+  "wiki_en": "Conquest of Darfur (1873–1874)",
+  "kind": [
+   "Q1361229"
+  ],
+  "coord": {
+   "lat": 13,
+   "lon": 25
+  }
+ },
+ {
   "id": "Q137168156",
   "en": "Battle of Al Maliha",
   "desc": "battle in Sudan",
@@ -981,6 +1669,17 @@
   "wiki_en": "Battle of En Nahud",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q138798714",
+  "en": "1965 Juba and Wau massacres",
+  "fr": "massacres de Juba et de Wau en 1965",
+  "desc": "massacres during the first Sudanese civil war",
+  "sitelinks": 2,
+  "wiki_en": "1965 Juba and Wau massacres",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -1058,6 +1757,14 @@
   ]
  },
  {
+  "id": "Q11771067",
+  "fr": "massacre de Duk Padiet",
+  "sitelinks": 1,
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q22684531",
   "en": "Khartoum Agreement 1974",
   "ar": "اتفاقية الخرطوم 1974",
@@ -1084,6 +1791,28 @@
   ]
  },
  {
+  "id": "Q118148404",
+  "en": "Tangi and Bir Dagig massacres",
+  "fr": "massacres de Tangi et Bir Dagig",
+  "desc": "2022 massacres in Sudan",
+  "sitelinks": 1,
+  "wiki_en": "Tangi and Bir Dagig massacres",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q130218686",
+  "en": "Krinding massacre",
+  "fr": "massacre de Krinding",
+  "desc": "2021 massacre in Sudan",
+  "sitelinks": 1,
+  "wiki_en": "Krinding massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q133321750",
   "en": "Capture of Al-Fulah",
   "desc": "2024 battle",
@@ -1103,6 +1832,17 @@
   ]
  },
  {
+  "id": "Q136762995",
+  "en": "Al Jamia mosque massacre",
+  "fr": "massacre de la mosquée Al Jamia",
+  "desc": "2025 massacre",
+  "sitelinks": 1,
+  "wiki_en": "Al Jamia mosque massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q137134674",
   "en": "Battle of Hafir",
   "desc": "Last major engagement in The Anglo-Egyptian expedition of Sudan",
@@ -1113,6 +1853,44 @@
   ]
  },
  {
+  "id": "Q138275571",
+  "en": "Kajbar massacre",
+  "ar": "مجزرة كجبار",
+  "fr": "massacre de Kajbar",
+  "desc": "2007 massacre",
+  "sitelinks": 1,
+  "wiki_en": "Kajbar massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q138775770",
+  "en": "2019 El Obeid massacre",
+  "fr": "massacre d'El Obeid en 2019",
+  "desc": "2019 massacre in Sudan",
+  "sitelinks": 1,
+  "wiki_en": "2019 El Obeid massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 13.183333333333334,
+   "lon": 30.216666666666665
+  }
+ },
+ {
+  "id": "Q138942390",
+  "en": "1989 El Jebelein massacre",
+  "fr": "massacre d'El Jebelein de 1989",
+  "desc": "massacre in Sudan",
+  "sitelinks": 1,
+  "wiki_en": "1989 El Jebelein massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q139760413",
   "en": "Battle of Tina",
   "desc": "2003 battle",
@@ -1120,6 +1898,39 @@
   "wiki_en": "Battle of Tina (2003)",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q139760850",
+  "en": "Aba Island massacre",
+  "fr": "massacre de l'île d'Aba",
+  "desc": "1970 massacre in Sudan",
+  "sitelinks": 1,
+  "wiki_en": "Aba Island massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q139761232",
+  "en": "1965 Babanusa massacre",
+  "fr": "massacre de Babanusa en 1965",
+  "desc": "massacre in Sudan",
+  "sitelinks": 1,
+  "wiki_en": "1965 Babanusa massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q140245459",
+  "en": "Barah massacre",
+  "fr": "massacre de Barah",
+  "desc": "2026 massacre",
+  "sitelinks": 1,
+  "wiki_en": "Bara massacre (India)",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -1204,5 +2015,58 @@
    "lat": 4.85,
    "lon": 31.6
   }
+ },
+ {
+  "id": "Q110774795",
+  "en": "2020 Sudanese coup d'état attempt",
+  "sitelinks": 0,
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
+  "id": "Q115253517",
+  "en": "5. German Innerafrican Research Expedition",
+  "desc": "One of many expeditions through Africa led by Leo Frobenius from Germany in 1912.",
+  "sitelinks": 0,
+  "kind": [
+   "Q366301"
+  ]
+ },
+ {
+  "id": "Q115253727",
+  "en": "8. German Innerafrican Research Expedition",
+  "desc": "One of many expeditions through Africa led by Leo Frobenius from Germany in 1926.",
+  "sitelinks": 0,
+  "kind": [
+   "Q366301"
+  ]
+ },
+ {
+  "id": "Q134290757",
+  "en": "Taylor Sudan Expedition (1926-1927)",
+  "desc": "expedition to the Sudan in 1926 to 1927",
+  "sitelinks": 0,
+  "kind": [
+   "Q366301"
+  ]
+ },
+ {
+  "id": "Q137907749",
+  "en": "Hemprich Ehrenberg Expedition",
+  "desc": "research expedition to the Near East and Arabia (1820–1825)",
+  "sitelinks": 0,
+  "kind": [
+   "Q366301"
+  ]
+ },
+ {
+  "id": "Q139802034",
+  "en": "Third Africa expedition Carlo von Erlanger",
+  "desc": "Research expedition through Somalia, Ethiopia and the Sudan with Carlo von Erlanger and Oscar Neumann in 1900-1901, temporarily seperate",
+  "sitelinks": 0,
+  "kind": [
+   "Q366301"
+  ]
  }
 ]

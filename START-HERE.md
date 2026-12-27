@@ -14,18 +14,18 @@ This is the ground work for the museum of Sudan: the sources, the lists and the 
 
 **Ready**
 
-- Wikidata: 51,051 items in `index/wikidata/compact.jsonl.gz`, for Sudan and South Sudan.
-- Check lists in `index/must-not-miss/`: 38 states and dynasties (10 with rulers, 2,268 ruler rows; read the office first: decision 6), 1,495 people, 1,000 places, 162 buildings and sites, 101 events, 32 works. 7 rows were left out by the hard block.
+- Wikidata: 51,067 items in `index/wikidata/compact.jsonl.gz`, for Sudan and South Sudan.
+- Check lists in `index/must-not-miss/`: 38 states and dynasties (10 with rulers, 2,268 ruler rows; read the office first: decision 6), 1,495 people, 1,000 places, 162 buildings and sites, 173 events (repaired on 27 December: coups, famines, floods, massacres and conquests were missing; see the end of `sources-raw/decisions.md`), 32 works. 7 rows were left out by the hard block.
 - Places: 38,357 in Sudan and 9,017 in South Sudan, two separate files.
 - Land: heights and land cover for 21.5 to 39 E, 3 to 23.5 N. Outlines of both countries, their states and districts. The disputed areas with each claimant.
 - Museums: nine are done. Penn has 5,838 records, the Smithsonian's libraries 2,548.
 - Open data and texts on Zenodo: 48 records asked, one of them closed. Dotawo 1 to 9 and Griffith's Meroitic studies are among them.
 - Agreements and laws: 142 peace agreements in full, 1899, 1959, the Abyei award, the constitutions, resolutions of the Security Council.
-- Articles: 34 from PubMed Central.
+- Articles: "Sudan & Nubia", all 480 (read and cite only), 34 from PubMed Central and 61 other open articles.
 
 **Not ready**
 
-- "Sudan & Nubia" (480 articles) and 141 other open articles: arriving now.
+- 80 other articles stay links: a licence that forbids it, or a site that is closed to scripts.
 - Books: 93 are on the list. None has arrived.
 - Pictures from Wikimedia Commons: 173 sets, at most 9,545 files. None has arrived.
 - Text recognition (OCR): not started. It needs the books.
@@ -37,9 +37,6 @@ Each job can be started again: it skips what its manifest already holds. First c
 
 | Job | Pid | Log | Start again |
 |---|---|---|---|
-| "Sudan & Nubia" | 70483 | `logs/sudan-nubia.log` | `HARVEST_MANIFEST=sudan-nubia python3 -u scripts/sudan_nubia.py` |
-| Open articles | 76928 | `logs/articles-publishers.log` | `HARVEST_MANIFEST=articles-publishers python3 -u scripts/article_pdfs.py sudan` |
-| Treaties, constitutions, Wikisource | 59971 | `logs/docs.log` | `scripts/run/sudan_docs.sh` |
 | Books, then their index | 82562, waits for Yemen's books (79460) | `logs/books-waiter.log` | `scripts/run/sudan_books_after_yemen.sh <pid to wait for>` |
 | Commons pictures, then the picture check | 26174, waits for Yemen's pictures (79470) | `logs/commons-waiter.log` | `scripts/run/sudan_commons_after_yemen.sh <pid to wait for>` |
 

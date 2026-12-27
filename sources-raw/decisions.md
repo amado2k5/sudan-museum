@@ -26,3 +26,11 @@
 24. **Disputed lands.** Natural Earth (public domain) draws Hala'ib, Bir Tawil and the claim on Abyei, and names who holds and who claims each (`places/disputed/`). It draws no line for al-Fashaga: no open file with that line was found. Natural Earth's area of Abyei is one map maker's shape: the award of 2009 in `modern/treaties/` is the text to follow.
 25. **Texts in the languages.** The Universal Declaration of Human Rights in Fur, Bari, Otuho, Shilluk and Uduk; short stories in Anywaa, Zande and Kakwa with the translators' names. Dinka, Nuer, Beja and Nubian texts wait in the books of the queue and in Zenodo. **Nothing yet in Zaghawa beyond the article of 1912.** The declaration's files name no translator and have no licence file: read and cite.
 26. **Two hits of the safety reading stay in the lists** (27 December 2026): a politician who belonged to no listed organisation, and a former detainee against whom nothing was proven (see 8).
+
+## Events that the first lists missed (27 December 2026)
+
+- **Found:** the script knew only some kinds of event. The Turco-Egyptian conquest, the coups, famines, floods, massacres and expeditions were left out, although their entries had been downloaded. `scripts/event_gaps.py` shows what a list leaves out.
+- **Repaired:** more kinds in `must_not_miss.py`, and Sudan's own in `event_types` of `countries/sudan.json`. 16 topics that were named but never downloaded as entries were fetched.
+- **Left out by hand (`drop`):** events at sea or in other countries, and events in South Sudan after its independence on 9 July 2011. Events there before that day stay: it was one country then.
+- **Safety check:** the screen of names was widened; one text of this list was flagged, read, and its event dropped because it is not about Sudan.
+- **Two manifest lines are held back:** two articles of "Sudan & Nubia" (numbers 1767 and 2386, issues 27 and 29) on the temple of an ancient Egyptian goddess at Wad Ben Naga. The safety check of the engine stops at the goddess's name. The files are on the drive; only the founder adds exceptions to that check.
