@@ -1,0 +1,681 @@
+{
+ "written": "2026-12-27T09:39:52+00:00",
+ "manifest_lines": 1689,
+ "manifest_counted_from": "manifests/harvest_manifest.classified.jsonl",
+ "manifest_by_source": {
+  "copernicus-dem": 415,
+  "wellcome": 261,
+  "met": 165,
+  "wikisource": 137,
+  "zenodo": 123,
+  "wikidata": 103,
+  "pmc": 102,
+  "sudan-and-nubia": 63,
+  "hdx": 52,
+  "ground-work-index": 48,
+  "esa-worldcover": 42,
+  "cleveland": 20,
+  "mia": 18,
+  "pam-journal.pl": 17,
+  "african-storybook": 12,
+  "smithsonian": 11,
+  "wydawnictwo.pan.pl": 10,
+  "unicode": 9,
+  "rijksmuseum": 9,
+  "natural-earth": 8,
+  "walters": 8,
+  "google-fonts": 6,
+  "geoboundaries": 6,
+  "pa-x": 5,
+  "udhr-xml": 5,
+  "pleiades": 4,
+  "www.mdpi.com": 3,
+  "journals.sub.uni-hamburg.de": 3,
+  "journals.openedition.org": 3,
+  "constitute": 3,
+  "dx.plos.org": 2,
+  "world-bank": 2,
+  "aic": 1,
+  "jwsr.pitt.edu": 1,
+  "apcz.umk.pl": 1,
+  "www.frontiersin.org": 1,
+  "journals.uj.ac.za": 1,
+  "ojs.cvut.cz": 1,
+  "jhsonline.org": 1,
+  "journals.uhk.cz": 1,
+  "periodo": 1,
+  "al-thurayya": 1,
+  "awmc": 1,
+  "unts": 1,
+  "riaa": 1,
+  "penn-museum": 1
+ },
+ "manifest_by_license_class": {
+  "cc0": 669,
+  "copernicus": 415,
+  "cc-by": 294,
+  "pd": 145,
+  "read-only": 124,
+  "odbl": 15,
+  "cc-by-sa": 10,
+  "unicode": 9,
+  "ofl": 6,
+  "us-gov": 2
+ },
+ "folders": {
+  "articles": {
+   "files": 211,
+   "gb": 0.455,
+   "images": 0,
+   "pdf": 142,
+   "top_ext": {
+    ".pdf": 142,
+    ".json": 35,
+    ".xml": 34
+   },
+   "sub": {
+    "apcz.umk.pl": {
+     "files": 1,
+     "gb": 0.002,
+     "images": 0
+    },
+    "dx.plos.org": {
+     "files": 2,
+     "gb": 0.016,
+     "images": 0
+    },
+    "frontiersin.org": {
+     "files": 1,
+     "gb": 0.001,
+     "images": 0
+    },
+    "jhsonline.org": {
+     "files": 1,
+     "gb": 0.005,
+     "images": 0
+    },
+    "journals.openedition.org": {
+     "files": 3,
+     "gb": 0.002,
+     "images": 0
+    },
+    "journals.sub.uni-hamburg.de": {
+     "files": 3,
+     "gb": 0.0,
+     "images": 0
+    },
+    "journals.uhk.cz": {
+     "files": 1,
+     "gb": 0.0,
+     "images": 0
+    },
+    "journals.uj.ac.za": {
+     "files": 1,
+     "gb": 0.001,
+     "images": 0
+    },
+    "jwsr.pitt.edu": {
+     "files": 1,
+     "gb": 0.001,
+     "images": 0
+    },
+    "mdpi.com": {
+     "files": 3,
+     "gb": 0.006,
+     "images": 0
+    },
+    "ojs.cvut.cz": {
+     "files": 1,
+     "gb": 0.01,
+     "images": 0
+    },
+    "pam-journal.pl": {
+     "files": 17,
+     "gb": 0.052,
+     "images": 0
+    },
+    "pmc": {
+     "files": 103,
+     "gb": 0.139,
+     "images": 0
+    },
+    "sudan-and-nubia": {
+     "files": 63,
+     "gb": 0.191,
+     "images": 0
+    },
+    "wydawnictwo.pan.pl": {
+     "files": 10,
+     "gb": 0.028,
+     "images": 0
+    }
+   }
+  },
+  "cleveland-open-access": {
+   "files": 21,
+   "gb": 0.002,
+   "images": 10,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 10,
+    ".jpg": 10,
+    ".jsonl": 1
+   },
+   "sub": {
+    "images": {
+     "files": 10,
+     "gb": 0.002,
+     "images": 10
+    },
+    "metadata": {
+     "files": 10,
+     "gb": 0.0,
+     "images": 0
+    }
+   }
+  },
+  "datasets": {
+   "files": 123,
+   "gb": 1.05,
+   "images": 0,
+   "pdf": 43,
+   "top_ext": {
+    ".json": 60,
+    ".pdf": 43,
+    ".csv": 5,
+    ".xlsx": 5,
+    ".xml": 3,
+    ".mp4": 3
+   },
+   "sub": {
+    "zenodo": {
+     "files": 123,
+     "gb": 1.05,
+     "images": 0
+    }
+   }
+  },
+  "index": {
+   "files": 17,
+   "gb": 0.013,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 14,
+    ".jsonl": 2,
+    ".gz": 1
+   },
+   "sub": {
+    "gazetteer": {
+     "files": 6,
+     "gb": 0.009,
+     "images": 0
+    },
+    "must-not-miss": {
+     "files": 9,
+     "gb": 0.001,
+     "images": 0
+    },
+    "wikidata": {
+     "files": 2,
+     "gb": 0.003,
+     "images": 0
+    }
+   }
+  },
+  "land": {
+   "files": 457,
+   "gb": 18.768,
+   "images": 457,
+   "pdf": 0,
+   "top_ext": {
+    ".tif": 457
+   },
+   "sub": {
+    "copernicus-dem-glo30": {
+     "files": 415,
+     "gb": 15.712,
+     "images": 415
+    },
+    "esa-worldcover-2021": {
+     "files": 42,
+     "gb": 3.056,
+     "images": 42
+    }
+   }
+  },
+  "manifests": {
+   "files": 25,
+   "gb": 0.002,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".jsonl": 25
+   }
+  },
+  "met-open-access": {
+   "files": 169,
+   "gb": 0.098,
+   "images": 81,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 86,
+    ".jpg": 81,
+    ".jsonl": 1,
+    ".txt": 1
+   },
+   "sub": {
+    "images": {
+     "files": 81,
+     "gb": 0.098,
+     "images": 81
+    },
+    "metadata": {
+     "files": 84,
+     "gb": 0.0,
+     "images": 0
+    }
+   }
+  },
+  "modern": {
+   "files": 30,
+   "gb": 0.056,
+   "images": 0,
+   "pdf": 7,
+   "top_ext": {
+    ".csv": 12,
+    ".pdf": 7,
+    ".xlsx": 4,
+    ".html": 3,
+    ".zip": 2,
+    ".json": 2
+   },
+   "sub": {
+    "hdx": {
+     "files": 18,
+     "gb": 0.046,
+     "images": 0
+    },
+    "law": {
+     "files": 3,
+     "gb": 0.001,
+     "images": 0
+    },
+    "treaties": {
+     "files": 7,
+     "gb": 0.009,
+     "images": 0
+    },
+    "world-bank": {
+     "files": 2,
+     "gb": 0.001,
+     "images": 0
+    }
+   }
+  },
+  "museums": {
+   "files": 328,
+   "gb": 0.046,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 298,
+    ".jsonl": 27,
+    ".csv": 3
+   },
+   "sub": {
+    "aic": {
+     "files": 1,
+     "gb": 0.0,
+     "images": 0
+    },
+    "mia": {
+     "files": 20,
+     "gb": 0.0,
+     "images": 0
+    },
+    "penn": {
+     "files": 2,
+     "gb": 0.003,
+     "images": 0
+    },
+    "rijksmuseum": {
+     "files": 12,
+     "gb": 0.0,
+     "images": 0
+    },
+    "smithsonian": {
+     "files": 22,
+     "gb": 0.007,
+     "images": 0
+    },
+    "walters": {
+     "files": 9,
+     "gb": 0.035,
+     "images": 0
+    },
+    "wellcome": {
+     "files": 262,
+     "gb": 0.002,
+     "images": 0
+    }
+   }
+  },
+  "periods": {
+   "files": 1,
+   "gb": 0.008,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 1
+   },
+   "sub": {
+    "periodo": {
+     "files": 1,
+     "gb": 0.008,
+     "images": 0
+    }
+   }
+  },
+  "places": {
+   "files": 47,
+   "gb": 0.534,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".zip": 16,
+    ".json": 10,
+    ".geojson": 8,
+    ".gz": 6,
+    ".html": 4,
+    ".xlsx": 3
+   },
+   "sub": {
+    "admin-divisions": {
+     "files": 6,
+     "gb": 0.004,
+     "images": 0
+    },
+    "al-thurayya": {
+     "files": 1,
+     "gb": 0.093,
+     "images": 0
+    },
+    "awmc": {
+     "files": 1,
+     "gb": 0.168,
+     "images": 0
+    },
+    "disputed": {
+     "files": 2,
+     "gb": 0.001,
+     "images": 0
+    },
+    "hdx": {
+     "files": 27,
+     "gb": 0.052,
+     "images": 0
+    },
+    "natural-earth": {
+     "files": 6,
+     "gb": 0.028,
+     "images": 0
+    },
+    "pleiades": {
+     "files": 4,
+     "gb": 0.188,
+     "images": 0
+    }
+   }
+  },
+  "scripts": {
+   "files": 106,
+   "gb": 0.001,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".py": 79,
+    ".json": 12,
+    ".sh": 9,
+    ".txt": 3,
+    ".pyc": 3
+   },
+   "sub": {
+    "__pycache__": {
+     "files": 3,
+     "gb": 0.0,
+     "images": 0
+    },
+    "countries": {
+     "files": 15,
+     "gb": 0.0,
+     "images": 0
+    },
+    "run": {
+     "files": 9,
+     "gb": 0.0,
+     "images": 0
+    }
+   }
+  },
+  "scripts-and-languages": {
+   "files": 35,
+   "gb": 0.004,
+   "images": 0,
+   "pdf": 7,
+   "top_ext": {
+    ".md": 12,
+    ".pdf": 7,
+    ".txt": 5,
+    ".xml": 5,
+    ".ttf": 3,
+    ".csv": 2
+   },
+   "sub": {
+    "fonts": {
+     "files": 6,
+     "gb": 0.001,
+     "images": 0
+    },
+    "hdx": {
+     "files": 3,
+     "gb": 0.0,
+     "images": 0
+    },
+    "storybooks": {
+     "files": 12,
+     "gb": 0.0,
+     "images": 0
+    },
+    "udhr": {
+     "files": 5,
+     "gb": 0.0,
+     "images": 0
+    },
+    "unicode": {
+     "files": 9,
+     "gb": 0.004,
+     "images": 0
+    }
+   }
+  },
+  "sources-raw": {
+   "files": 3,
+   "gb": 0.0,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".md": 1,
+    ".jsonl": 1,
+    ".txt": 1
+   }
+  },
+  "texts": {
+   "files": 138,
+   "gb": 0.006,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".wiki": 69,
+    ".html": 69
+   },
+   "sub": {
+    "wikisource": {
+     "files": 138,
+     "gb": 0.006,
+     "images": 0
+    }
+   }
+  },
+  "wikidata": {
+   "files": 134,
+   "gb": 0.04,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".gz": 103,
+    ".json": 29,
+    ".txt": 2
+   },
+   "sub": {
+    "entities": {
+     "files": 100,
+     "gb": 0.025,
+     "images": 0
+    },
+    "entities-extra": {
+     "files": 3,
+     "gb": 0.013,
+     "images": 0
+    },
+    "queries": {
+     "files": 13,
+     "gb": 0.001,
+     "images": 0
+    },
+    "queries-extra": {
+     "files": 16,
+     "gb": 0.0,
+     "images": 0
+    }
+   }
+  }
+ },
+ "index/gazetteer/southsudan-summary.json": {
+  "places": 9017,
+  "divisions": {},
+  "with_wikidata": 379,
+  "with_geonames": 0,
+  "with_osm": 8672,
+  "with_arabic_name": 124,
+  "with_coordinates": 8988,
+  "coord_order": "lat, lon",
+  "osm_place_kinds": {
+   "city": 10,
+   "town": 86,
+   "village": 663,
+   "locality": 97,
+   "hamlet": 2037,
+   "neighbourhood": 46,
+   "isolated_dwelling": 5729,
+   "island": 1,
+   "quarter": 3
+  },
+  "built": "2026-12-27T06:22:07Z",
+  "licences": {
+   "wikidata": "CC0",
+   "geonames": "CC BY 4.0",
+   "osm": "ODbL 1.0 (credit OpenStreetMap contributors; share-alike on derived databases)",
+   "divisions": "CC BY 4.0 (openadmindata.org)"
+  }
+ },
+ "index/gazetteer/sudan-summary.json": {
+  "places": 38357,
+  "divisions": {},
+  "with_wikidata": 715,
+  "with_geonames": 0,
+  "with_osm": 37963,
+  "with_arabic_name": 9175,
+  "with_coordinates": 38094,
+  "coord_order": "lat, lon",
+  "osm_place_kinds": {
+   "city": 65,
+   "hamlet": 20062,
+   "town": 446,
+   "village": 10821,
+   "locality": 959,
+   "neighbourhood": 159,
+   "suburb": 27,
+   "island": 295,
+   "isolated_dwelling": 5129
+  },
+  "built": "2026-12-27T06:21:38Z",
+  "licences": {
+   "wikidata": "CC0",
+   "geonames": "CC BY 4.0",
+   "osm": "ODbL 1.0 (credit OpenStreetMap contributors; share-alike on derived databases)",
+   "divisions": "CC BY 4.0 (openadmindata.org)"
+  }
+ },
+ "index/wikidata/compact-summary.json": {
+  "items": 51051,
+  "labels_by_language": {
+   "en": 42524,
+   "ar": 23955,
+   "fr": 8460,
+   "es": 3442,
+   "de": 3259,
+   "arz": 1527,
+   "fa": 1455,
+   "he": 1422,
+   "tr": 1247,
+   "ur": 1148,
+   "id": 1081,
+   "hi": 1054,
+   "bn": 1006,
+   "el": 895,
+   "hy": 715,
+   "ka": 565,
+   "pnb": 368,
+   "ckb": 341,
+   "ku": 262,
+   "hyw": 221,
+   "pa": 205,
+   "ary": 204,
+   "ps": 164,
+   "diq": 161,
+   "sd": 136,
+   "kab": 134,
+   "ks": 116,
+   "lad": 88,
+   "zgh": 55,
+   "sa": 53,
+   "arc": 47,
+   "shi": 40,
+   "ady": 39,
+   "skr": 31,
+   "kbd": 28,
+   "pi": 21,
+   "lzz": 19,
+   "brh": 13,
+   "rif": 13,
+   "bgn": 11,
+   "ota": 5,
+   "apc": 4
+  },
+  "source": "Wikidata (CC0), fetched by scripts/wikidata.py",
+  "file": "index/wikidata/compact.jsonl.gz",
+  "dates": "Wikidata time values kept as given, with precision and calendar (julian or gregorian)"
+ },
+ "index/must-not-miss/summary.json": {
+  "states_and_dynasties": 38,
+  "state_keys_with_rulers": 10,
+  "ruler_rows": 2268,
+  "people-top-1500.json": 1495,
+  "places-top-1000.json": 1000,
+  "buildings-and-sites-top-800.json": 162,
+  "events-top-800.json": 101,
+  "works-top-500.json": 32,
+  "rows_left_out_by_the_hard_block": 7
+ }
+}

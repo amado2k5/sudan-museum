@@ -1,0 +1,16 @@
+[
+ [
+  "natural-earth",
+  "ne_10m_admin_0_disputed_areas",
+  "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_disputed_areas.geojson",
+  "places/disputed/ne_10m_admin_0_disputed_areas.geojson",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "ne_10m_admin_0_boundary_lines_disputed_areas",
+  "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_boundary_lines_disputed_areas.geojson",
+  "places/disputed/ne_10m_admin_0_boundary_lines_disputed_areas.geojson",
+  "Public domain (Natural Earth)"
+ ]
+]

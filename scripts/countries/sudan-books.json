@@ -1,0 +1,563 @@
+{
+ "note": "Internet Archive items for Sudan, chosen from the work orders' list and the archive's catalogue; every record checked on 27 December 2026 (sources-raw/ia-candidates-checked.jsonl). pd = published before 1931 (US public domain); read-only = edition or rights not established: read and cite, never republished. The two volumes of The River War (1.2 GB) come last. Left out: rosettaproject_nus_detail-1 (six pages of Westermann's Nuer Language) and 20211108_20211108_2021 (a modern edition of Shuqayr in copyright). The title page wins over the words here.",
+ "items": [
+  [
+   "ancientrecordsof01brea",
+   "Breasted, Ancient Records of Egypt, volume 1, 1906",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "ancientrecordsof02breauoft",
+   "Breasted, Ancient Records of Egypt, volume 2, 1906",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "ancientrecordsof03brea",
+   "Breasted, Ancient Records of Egypt, volume 3, 1906",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "ancientrecordsof04brea",
+   "Breasted, Ancient Records of Egypt, volume 4, 1906",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "ancientrecordsof05brea",
+   "Breasted, Ancient Records of Egypt, volume 5 (index), 1907",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "monumentsofsudan01breauoft",
+   "Breasted, The Monuments of Sudanese Nubia, part 1, 1908",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "monumentsofsudan02breauoft",
+   "Breasted, The Monuments of Sudanese Nubia, part 2, 1908",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "egyptiansdni01budguoft",
+   "Budge, The Egyptian Sudan, volume 1, 1907",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "egyptiansdni02budguoft",
+   "Budge, The Egyptian Sudan, volume 2, 1907",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "bwb_T3-CBR-656_2",
+   "Budge, Annals of Nubian Kings, 1912",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "merocityofethiop00gars",
+   "Garstang, Meroe, the City of the Ethiopians, 1911",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "karangmeroitic00grifuoft",
+   "Griffith, Karanog: the Meroitic Inscriptions, 1911",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "karangromanonu00wool",
+   "Woolley and Randall-MacIver, Karanog: the Romano-Nubian Cemetery, 1910",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "karangtown00wool",
+   "Woolley, Karanog, the Town, 1911",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "nubiantextsofchr00grif",
+   "Griffith, The Nubian Texts of the Christian Period, 1913",
+   "pd",
+   "2-christian"
+  ],
+  [
+   "churchesinlowern00mile",
+   "Mileham, Churches in Lower Nubia, 1910",
+   "pd",
+   "2-christian"
+  ],
+  [
+   "dasklosteramisis00junk",
+   "Junker, Das Kloster am Isisberg, 1922",
+   "pd",
+   "2-christian"
+  ],
+  [
+   "areika00rand",
+   "Randall-MacIver and Woolley, Areika, 1909",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "buhen07rand",
+   "Randall-MacIver and Woolley, Buhen, text, 1911",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "EBCJEtN8Plates",
+   "Randall-MacIver and Woolley, Buhen, plates, 1911",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "platesarchaeolog02egypuoft",
+   "The Archaeological Survey of Nubia, report for 1907-1908, plates, 1910",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "excavationsatker0005geor",
+   "Reisner, Excavations at Kerma, parts 1 to 3, 1923",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "cennosugliscavio00ferl",
+   "Ferlini, Cenno sugli scavi operati nella Nubia, 1837",
+   "pd",
+   "1-ancient"
+  ],
+  [
+   "travelsinafricae00brow",
+   "Browne, Travels in Africa, Egypt, and Syria, 1799",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "travelstodiscove01bruc",
+   "Bruce, Travels to Discover the Source of the Nile, volume 1, 1790",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "travelstodiscove02bruc",
+   "Bruce, Travels to Discover the Source of the Nile, volume 2, 1790",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "travelstodiscove03bruc",
+   "Bruce, Travels to Discover the Source of the Nile, volume 3, 1790",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "travelstodiscove04bruc",
+   "Bruce, Travels to Discover the Source of the Nile, volume 4, 1790",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "travelstodiscove05bruc",
+   "Bruce, Travels to Discover the Source of the Nile, volume 5, 1790",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "b29328792_0001",
+   "Cailliaud, Voyage a Meroe, volume 1, 1826",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "voyageamroaufle02goog",
+   "Cailliaud, Voyage a Meroe, volume 2, 1826",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "voyageamroaufle03goog",
+   "Cailliaud, Voyage a Meroe, volume 3, 1826",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "voyageamroaufle00goog",
+   "Cailliaud, Voyage a Meroe, volume 4, 1826",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "mobot31753003757751",
+   "Cailliaud, Voyage a Meroe, atlas 1, 1826",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "mobot31753003757744",
+   "Cailliaud, Voyage a Meroe, atlas 2, 1826",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "travelsinnubia00burc",
+   "Burckhardt, Travels in Nubia, 1819",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "journalavisitto00hanbgoog",
+   "Waddington and Hanbury, Journal of a Visit to some Parts of Ethiopia, 1822",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "anarrativeexped01englgoog",
+   "English, A Narrative of the Expedition to Dongola and Sennaar, 1822",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "in.ernet.dli.2015.24920",
+   "Hoskins, Travels in Ethiopia, 1835",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "travelsinkordofa00pallrich",
+   "Pallme, Travels in Kordofan, 1844",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "voyageaudarfour00mohagoog",
+   "al-Tunisi, Voyage au Darfour (Perron), 1845",
+   "pd",
+   "3-islamic"
+  ],
+  [
+   "lettersfromegypt00lepsuoft",
+   "Lepsius, Letters from Egypt, Ethiopia, and the Peninsula of Sinai, 1853",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "egyptsoudanandc01pethgoog",
+   "Petherick, Egypt, the Soudan and Central Africa, 1861",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "voyageenthiopie00piegoog",
+   "Tremaux, Voyage en Ethiopie, au Soudan oriental, volume 1, 1862",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "ismailanarrati01bake",
+   "Baker, Ismailia, volume 1, 1874",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "ismailianarrativ02bakeiala",
+   "Baker, Ismailia, volume 2, 1874",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "heartofafricathr01schw",
+   "Schweinfurth, The Heart of Africa, volume 1, 1874",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "heartofafricathr02schw",
+   "Schweinfurth, The Heart of Africa, volume 2, 1874",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "reisenimgebiete00marngoog",
+   "Marno, Reisen im Gebiete des blauen und weissen Nil, 1874",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "bub_gb_3cMNAAAAQAAJ",
+   "Nachtigal, Sahara und Sudan (volume to be read from its title page), 1879",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "bub_gb_hxwGAAAAQAAJ",
+   "Nachtigal, Sahara und Sudan (volume to be read from its title page), 1879",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "bub_gb_rxwGAAAAQAAJ",
+   "Nachtigal, Sahara und Sudan (volume to be read from its title page), 1879",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "saharasudan03nach",
+   "Nachtigal, Sahara und Sudan, volume 3, 1889",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "travelsafricadur01junk",
+   "Junker, Travels in Africa, volume 1, 1890",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "travelsinafricad02junk",
+   "Junker, Travels in Africa, volume 2, 1891",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "travelsinafricad03junk",
+   "Junker, Travels in Africa, volume 3, 1892",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "eminpashaincentr00emin",
+   "Emin Pasha in Central Africa, 1888",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "tenyearsinequato01casa",
+   "Casati, Ten Years in Equatoria, volume 1, 1891",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "tenyearsinequato02casa",
+   "Casati, Ten Years in Equatoria, volume 2, 1891",
+   "pd",
+   "4-travellers"
+  ],
+  [
+   "journalsofmajorg00gorduoft",
+   "Gordon, The Journals at Kartoum, 1885",
+   "pd",
+   "5-mahdist"
+  ],
+  [
+   "mahdiismandegyp00winggoog",
+   "Wingate, Mahdiism and the Egyptian Sudan, 1891",
+   "pd",
+   "5-mahdist"
+  ],
+  [
+   "tenyearscaptivit00ohrwuoft",
+   "Ohrwalder, Ten Years' Captivity in the Mahdi's Camp, 1892",
+   "pd",
+   "5-mahdist"
+  ],
+  [
+   "fireandswordins01winggoog",
+   "Slatin, Fire and Sword in the Sudan, 1896",
+   "pd",
+   "5-mahdist"
+  ],
+  [
+   "prisonerofkhalee00neufuoft",
+   "Neufeld, A Prisoner of the Khaleefa, 1899",
+   "pd",
+   "5-mahdist"
+  ],
+  [
+   "angloegyptiansud01gleiuoft",
+   "Gleichen, The Anglo-Egyptian Sudan, volume 1, 1905",
+   "pd",
+   "6-condominium"
+  ],
+  [
+   "angloegyptiansud02glei",
+   "Gleichen, The Anglo-Egyptian Sudan, volume 2, 1905",
+   "pd",
+   "6-condominium"
+  ],
+  [
+   "physiographyofri00egyp",
+   "Lyons, The Physiography of the River Nile and its Basin, 1906",
+   "pd",
+   "6-condominium"
+  ],
+  [
+   "englandinsudan00artiuoft",
+   "Artin, England in the Sudan, 1911",
+   "pd",
+   "6-condominium"
+  ],
+  [
+   "sudaninevolution00mart",
+   "Martin, The Sudan in Evolution, 1921",
+   "pd",
+   "6-condominium"
+  ],
+  [
+   "reportofwellcome41911well",
+   "Wellcome Tropical Research Laboratories, fourth report (volume A or B: read the title page), 1911",
+   "pd",
+   "6-condominium"
+  ],
+  [
+   "tribesofnorthern00macmuoft",
+   "MacMichael, The Tribes of Northern and Central Kordofan, 1912",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "brandsusedbychie00macmrich",
+   "MacMichael, Brands used by the Chief Camel-owning Tribes of Kordofan, 1913",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "historyofarabsin01macm",
+   "MacMichael, A History of the Arabs in the Sudan, volume 1, 1922",
+   "pd",
+   "3-islamic"
+  ],
+  [
+   "historyofarabsin02macm",
+   "MacMichael, A History of the Arabs in the Sudan, volume 2, 1922",
+   "pd",
+   "3-islamic"
+  ],
+  [
+   "shillukpeoplethe00west",
+   "Westermann, The Shilluk People, 1912",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "sprachenvonnord03reingoog",
+   "Reinisch, Die Nuba-Sprache, 1879",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "wrterbuchderbea00reingoog",
+   "Reinisch, Woerterbuch der Bedauye-Sprache, 1895",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "diebischarisprac00almkuoft",
+   "Almkvist, Die Bischari-Sprache, 1881",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "nubischegrammati00leps_0",
+   "Lepsius, Nubische Grammatik, 1880",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "NubisheTexte",
+   "Schaefer, Nubische Texte im Dialekte der Kunuzi, 1917",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "NubischeTexte12",
+   "Junker and Schaefer, Nubische Texte im Kenzi-Dialekt, 1921",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "diedinkasprache00mittgoog",
+   "Mitterrutzner, Die Dinka-Sprache in Central-Afrika, 1866",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "diesprachederba00mittgoog",
+   "Mitterrutzner, Die Sprache der Bari in Central-Afrika, 1867",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "englisharabicvoc00ameriala",
+   "Amery, English-Arabic Vocabulary for the Anglo-Egyptian Sudan, 1905",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "nbd-19250000-01",
+   "Hillelson, Sudan Arabic: an English-Arabic Vocabulary, 1925",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "jehovahnissilife00kathiala",
+   "Kathish, Jehovah-Nissi: the Life-story of Hatashil-Masha-Kathish, of the Dinka, 1901",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "AmthalAlAwamFeyMisrWaAlSudanWaAlSham",
+   "Shuqayr, Amthal al-awamm fi Misr wa-l-Sudan wa-l-Sham, 1894",
+   "pd",
+   "7-peoples"
+  ],
+  [
+   "sudannotesrecord01philuoft",
+   "Sudan Notes and Records, volume 1, 1918",
+   "pd",
+   "6-condominium"
+  ],
+  [
+   "20210214_20210214_0831",
+   "Tabaqat Wad Dayfallah (edition and year not established)",
+   "read-only",
+   "3-islamic"
+  ],
+  [
+   "in.ernet.dli.2015.158194",
+   "Trimingham, Islam in the Sudan, 1949",
+   "read-only",
+   "3-islamic"
+  ],
+  [
+   "in.ernet.dli.2015.57118",
+   "Seligman, Pagan Tribes of the Nilotic Sudan, 1932",
+   "read-only",
+   "7-peoples"
+  ],
+  [
+   "1899RiverWarVol1",
+   "Churchill, The River War, volume 1, 1899",
+   "pd",
+   "5-mahdist"
+  ],
+  [
+   "1899RiverWarVol2",
+   "Churchill, The River War, volume 2, 1899",
+   "pd",
+   "5-mahdist"
+  ]
+ ]
+}

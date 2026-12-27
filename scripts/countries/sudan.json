@@ -1,0 +1,643 @@
+{
+ "country": "sudan",
+ "note": "Settings for the Sudan harvest (27 December 2026). Scope (founder, 26 Dec 2026): today's Sudan in every era; the south is told as part of it up to 9 July 2011, the day of South Sudan's independence. Frame 21.5 to 39 E, 3 to 23.5 N. Painful modern history as labelled perspectives from UN, academic and official sources, no verdict, under the hard block (listed organisations never named, no picture of the war). English prose first. Every number was looked up on Wikidata on 27 December 2026 and its description read.",
+ "wikidata": {
+  "country": "Q1049",
+  "civilisations": [
+   "Q241790",
+   "Q1739282",
+   "Q277797",
+   "Q1022291",
+   "Q1665306",
+   "Q737648",
+   "Q568523",
+   "Q829356",
+   "Q449639",
+   "Q934374",
+   "Q770426",
+   "Q1475713",
+   "Q1474791",
+   "Q21849682",
+   "Q50825947",
+   "Q1111926",
+   "Q55229963",
+   "Q3482103",
+   "Q115803917",
+   "Q2464621",
+   "Q3125368",
+   "Q541455",
+   "Q3486796",
+   "Q5866728",
+   "Q1450495",
+   "Q111692884",
+   "Q371883"
+  ],
+  "extra_areas": [
+   "Q958"
+  ],
+  "religions": [],
+  "states_query": "states (subclass of Q3024240 historical country) whose capital lies in Q1049",
+  "states_exclude": [],
+  "positions": [
+   "Q14948193",
+   "Q30100623",
+   "Q28056140",
+   "Q38037531",
+   "Q615170",
+   "Q14957157",
+   "Q14954314",
+   "Q130712496",
+   "Q1346407",
+   "Q888768"
+  ],
+  "subjects": [
+   "Q135028",
+   "Q630356",
+   "Q46733",
+   "Q867052",
+   "Q255572",
+   "Q803639",
+   "Q796684",
+   "Q620634",
+   "Q336494",
+   "Q56573",
+   "Q36503",
+   "Q2268",
+   "Q13366",
+   "Q1164926",
+   "Q33025",
+   "Q33364",
+   "Q37007",
+   "Q56466",
+   "Q33675",
+   "Q56557",
+   "Q36522",
+   "Q35015",
+   "Q1280105",
+   "Q15140604",
+   "Q1124032",
+   "Q212106",
+   "Q822279",
+   "Q1134682",
+   "Q813961",
+   "Q793575",
+   "Q12189996",
+   "Q7462404",
+   "Q3434027",
+   "Q799892",
+   "Q882739",
+   "Q4814791",
+   "Q1427120",
+   "Q1921988",
+   "Q1265064",
+   "Q433112",
+   "Q1107569",
+   "Q584387",
+   "Q499019",
+   "Q571215",
+   "Q180921",
+   "Q1963",
+   "Q5780",
+   "Q743282",
+   "Q2119834",
+   "Q1760360",
+   "Q286426",
+   "Q997838",
+   "Q309475",
+   "Q49677083",
+   "Q2274450",
+   "Q109284535",
+   "Q806461",
+   "Q31944",
+   "Q1137302",
+   "Q823730",
+   "Q842380",
+   "Q190758",
+   "Q60289711",
+   "Q105840120",
+   "Q1740599",
+   "Q7314574",
+   "Q2082182",
+   "Q1424647",
+   "Q207950",
+   "Q1283007",
+   "Q19893522",
+   "Q5110571",
+   "Q3322729",
+   "Q3381462",
+   "Q4117103",
+   "Q7633380",
+   "Q54874526",
+   "Q3197476",
+   "Q3062431",
+   "Q307678",
+   "Q5774986"
+  ],
+  "place_name": "Sudan"
+ },
+ "pleiades_bbox": [
+  21.5,
+  3.0,
+  39.0,
+  23.5
+ ],
+ "position_states": {
+  "Q14948193": "Q1049",
+  "Q30100623": "Q1049",
+  "Q28056140": "Q541455",
+  "Q38037531": "Q241790",
+  "Q615170": "Q241790",
+  "Q14957157": "Q829356",
+  "Q14954314": "Q1475713",
+  "Q130712496": "Q1474791",
+  "Q1346407": "Q568523"
+ },
+ "land": {
+  "note": "states: their citizens, works and participants count as the land's; also_states: kept in the state list only (centre elsewhere); not_land_countries: neighbours inside the box. South Sudan (Q958) counts up to 9 July 2011.",
+  "states": [
+   "Q1049",
+   "Q958",
+   "Q241790",
+   "Q1739282",
+   "Q277797",
+   "Q1022291",
+   "Q1665306",
+   "Q568523",
+   "Q829356",
+   "Q449639",
+   "Q934374",
+   "Q770426",
+   "Q1475713",
+   "Q1474791",
+   "Q21849682",
+   "Q50825947",
+   "Q1111926",
+   "Q55229963",
+   "Q3482103",
+   "Q115803917",
+   "Q2464621",
+   "Q3125368",
+   "Q541455",
+   "Q3486796",
+   "Q5866728",
+   "Q1450495",
+   "Q111692884",
+   "Q371883"
+  ],
+  "also_states": [
+   "Q737648"
+  ],
+  "not_land_countries": [
+   "Q79",
+   "Q986",
+   "Q115",
+   "Q114",
+   "Q1036",
+   "Q974",
+   "Q929",
+   "Q657",
+   "Q1016",
+   "Q851"
+  ],
+  "bbox": [
+   21.5,
+   3.0,
+   39.0,
+   23.5
+  ],
+  "drop": [
+   "Q39938",
+   "Q99555",
+   "Q171876",
+   "Q878766",
+   "Q2063948",
+   "Q3054706",
+   "Q3491398",
+   "Q4013164",
+   "Q5314062",
+   "Q5322232",
+   "Q5727518",
+   "Q6143876",
+   "Q6280229",
+   "Q7097461",
+   "Q7396202",
+   "Q7698366",
+   "Q8008087",
+   "Q9014203",
+   "Q12190650",
+   "Q12406510",
+   "Q12406512",
+   "Q12407495",
+   "Q12810590",
+   "Q16065851",
+   "Q16722863",
+   "Q18220775",
+   "Q21587631",
+   "Q22688382",
+   "Q22690795",
+   "Q23959278",
+   "Q28913510",
+   "Q56318646",
+   "Q89642273",
+   "Q110863733",
+   "Q124618589",
+   "Q133287207",
+   "Q136956947",
+   "Q136956963",
+   "Q136956982",
+   "Q136957047",
+   "Q136957050",
+   "Q136957051",
+   "Q136957053",
+   "Q136957054",
+   "Q136957055",
+   "Q136957057",
+   "Q136957058",
+   "Q136957059",
+   "Q136957060",
+   "Q136957061",
+   "Q136957062",
+   "Q136957063",
+   "Q136957064",
+   "Q136957065",
+   "Q136957066",
+   "Q136957067",
+   "Q136957068",
+   "Q136957069",
+   "Q136957071",
+   "Q136957072",
+   "Q136957074",
+   "Q136957075",
+   "Q136957076",
+   "Q136957077",
+   "Q136957078",
+   "Q136957079",
+   "Q136957080",
+   "Q136957081",
+   "Q136957082",
+   "Q136957084",
+   "Q136957085",
+   "Q136957086",
+   "Q136957088",
+   "Q136957089",
+   "Q136957090",
+   "Q136957091",
+   "Q136957092",
+   "Q136957093",
+   "Q136957094",
+   "Q136957095",
+   "Q136957096",
+   "Q136957097",
+   "Q136957098",
+   "Q136957099",
+   "Q136957100",
+   "Q136957101",
+   "Q136957102",
+   "Q136957104",
+   "Q136957105",
+   "Q136957106",
+   "Q136957107",
+   "Q136957108",
+   "Q136957109",
+   "Q136957110",
+   "Q136957111",
+   "Q136957112",
+   "Q136957113",
+   "Q136957114",
+   "Q136957115",
+   "Q136957139",
+   "Q136957205",
+   "Q136957206",
+   "Q136957207",
+   "Q136957208",
+   "Q136957209",
+   "Q136957210",
+   "Q136957211",
+   "Q136957212",
+   "Q136957213",
+   "Q136957214",
+   "Q136957215",
+   "Q136957216",
+   "Q136957218",
+   "Q136957219",
+   "Q136957220",
+   "Q136957222",
+   "Q136957223",
+   "Q136957224",
+   "Q136957225",
+   "Q136957226",
+   "Q136957227",
+   "Q136957228",
+   "Q136957229",
+   "Q136957230",
+   "Q136957231",
+   "Q136957232",
+   "Q136957233",
+   "Q136957234",
+   "Q136957235",
+   "Q136957237",
+   "Q136957246"
+  ],
+  "drop_note": "Looked at on 27 Dec 2026: people whose only tie is death in the Red Sea or the Nile, naval actions on the Red Sea, and books on Somalia that Wikidata marks with country Sudan."
+ },
+ "gazetteer": {
+  "wikidata_country": "Q1049",
+  "note": "GeoNames' dump host is closed by robots.txt; OpenStreetMap names come from the world file cut on this drive.",
+  "osm": "~/.cache/gaz/sd-places.osm.pbf",
+  "osm_outline": "~/.cache/gaz/sd-border.geojson",
+  "osm_note": "place=* nodes of osm/extracts/sudan.osm.pbf inside relation 192789 (Sudan as OpenStreetMap drew it on 21 December 2026, north line at 22 N): one source, one date, no ruling. Hala'ib, Bir Tawil and Abyei are told with each claim."
+ },
+ "museum_filters": {
+  "met_search": [
+   {
+    "q": "Sudan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sudanese",
+    "hasImages": "true"
+   },
+   {
+    "q": "South Sudan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Nubia",
+    "hasImages": "true"
+   },
+   {
+    "q": "Nubian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Meroe",
+    "hasImages": "true"
+   },
+   {
+    "q": "Meroitic",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kush",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kushite",
+    "hasImages": "true"
+   },
+   {
+    "q": "Napata",
+    "hasImages": "true"
+   },
+   {
+    "q": "Napatan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kerma",
+    "hasImages": "true"
+   },
+   {
+    "q": "Gebel Barkal",
+    "hasImages": "true"
+   },
+   {
+    "q": "Nuri",
+    "hasImages": "true"
+   },
+   {
+    "q": "el-Kurru",
+    "hasImages": "true"
+   },
+   {
+    "q": "Semna",
+    "hasImages": "true"
+   },
+   {
+    "q": "Buhen",
+    "hasImages": "true"
+   },
+   {
+    "q": "Faras",
+    "hasImages": "true"
+   },
+   {
+    "q": "Uronarti",
+    "hasImages": "true"
+   },
+   {
+    "q": "Gammai",
+    "hasImages": "true"
+   },
+   {
+    "q": "Firka",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sai Island",
+    "hasImages": "true"
+   },
+   {
+    "q": "C-Group",
+    "hasImages": "true"
+   },
+   {
+    "q": "Pan-Grave",
+    "hasImages": "true"
+   },
+   {
+    "q": "Dongola",
+    "hasImages": "true"
+   },
+   {
+    "q": "Khartoum",
+    "hasImages": "true"
+   },
+   {
+    "q": "Omdurman",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sennar",
+    "hasImages": "true"
+   },
+   {
+    "q": "Suakin",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kordofan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Darfur",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mahdist",
+    "hasImages": "true"
+   },
+   {
+    "q": "Shilluk",
+    "hasImages": "true"
+   },
+   {
+    "q": "Dinka",
+    "hasImages": "true"
+   },
+   {
+    "q": "Nuer",
+    "hasImages": "true"
+   },
+   {
+    "q": "Zande",
+    "hasImages": "true"
+   },
+   {
+    "q": "Hadendoa",
+    "hasImages": "true"
+   },
+   {
+    "q": "Beja",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Sudan",
+    "q": "*"
+   },
+   {
+    "geoLocation": "South Sudan",
+    "q": "*"
+   },
+   {
+    "geoLocation": "Nubia",
+    "q": "*"
+   },
+   {
+    "geoLocation": "Kush",
+    "q": "*"
+   }
+  ],
+  "cleveland_search": [
+   "Sudan",
+   "Sudanese",
+   "South Sudan",
+   "Nubia",
+   "Nubian",
+   "Meroe",
+   "Meroitic",
+   "Kush",
+   "Kushite",
+   "Napata",
+   "Napatan",
+   "Kerma",
+   "Gebel Barkal",
+   "Nuri",
+   "el-Kurru",
+   "Semna",
+   "Buhen",
+   "Faras",
+   "Uronarti",
+   "Gammai",
+   "Firka",
+   "Sai Island",
+   "C-Group",
+   "Pan-Grave",
+   "Dongola",
+   "Khartoum",
+   "Omdurman",
+   "Sennar",
+   "Suakin",
+   "Kordofan",
+   "Darfur",
+   "Mahdist",
+   "Shilluk",
+   "Dinka",
+   "Nuer",
+   "Zande",
+   "Hadendoa",
+   "Beja"
+  ],
+  "culture_words": [
+   "sudan",
+   "soudan",
+   "nubia",
+   "meroe",
+   "meroë",
+   "meroitic",
+   "kush",
+   "napata",
+   "kerma",
+   "barkal",
+   "kurru",
+   "semna",
+   "buhen",
+   "faras",
+   "uronarti",
+   "gammai",
+   "firka",
+   "c-group",
+   "pan-grave",
+   "dongola",
+   "khartoum",
+   "omdurman",
+   "sennar",
+   "suakin",
+   "kordofan",
+   "darfur",
+   "mahdist",
+   "shilluk",
+   "dinka",
+   "nuer",
+   "zande",
+   "hadendoa",
+   "beja",
+   "nuba",
+   "bongo",
+   "latuka"
+  ],
+  "text_words": [
+   "s(?:o)?udan\\w*",
+   "nubian?",
+   "mero[eë]",
+   "meroitic",
+   "kushit\\w*",
+   "kush",
+   "napatan?",
+   "kerma",
+   "barkal",
+   "kurru",
+   "semna",
+   "buhen",
+   "faras",
+   "uronarti",
+   "gammai",
+   "firka",
+   "dongola",
+   "khartoum",
+   "omdurman",
+   "sennar",
+   "suakin",
+   "kordofan",
+   "darfur",
+   "mahdist",
+   "shilluk",
+   "dinka",
+   "nuer",
+   "a?zande",
+   "hadendoa"
+  ],
+  "wellcome_queries": [
+   "sudan",
+   "sudanese",
+   "khartoum",
+   "omdurman",
+   "nubia",
+   "nubian",
+   "shilluk",
+   "dinka",
+   "kordofan",
+   "darfur"
+  ]
+ }
+}

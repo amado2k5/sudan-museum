@@ -1,0 +1,73 @@
+# Wikisource pages on Sudan, from its categories (27 December 2026)
+en	United Nations Security Council Resolution 112	0
+en	United Nations Security Council Resolution 1547	0
+en	United Nations Security Council Resolution 1556	0
+en	United Nations Security Council Resolution 1564	0
+en	United Nations Security Council Resolution 1569	0
+en	United Nations Security Council Resolution 1574	0
+en	United Nations Security Council Resolution 1590	0
+en	United Nations Security Council Resolution 1591	0
+en	United Nations Security Council Resolution 1593	0
+en	United Nations Security Council Resolution 1627	0
+en	United Nations Security Council Resolution 1651	0
+en	United Nations Security Council Resolution 1663	0
+en	United Nations Security Council Resolution 1665	0
+en	United Nations Security Council Resolution 1672	0
+en	United Nations Security Council Resolution 1679	0
+en	United Nations Security Council Resolution 1706	0
+en	United Nations Security Council Resolution 1709	0
+en	United Nations Security Council Resolution 1713	0
+en	United Nations Security Council Resolution 1714	0
+en	United Nations Security Council Resolution 1716	0
+en	United Nations Security Council Resolution 1755	0
+en	United Nations Security Council Resolution 1769	0
+en	United Nations Security Council Resolution 1779	0
+en	United Nations Security Council Resolution 1784	0
+en	United Nations Security Council Resolution 1812	0
+en	United Nations Security Council Resolution 1828	0
+en	United Nations Security Council Resolution 1870	0
+en	United Nations Security Council Resolution 1881	0
+en	United Nations Security Council Resolution 1891	0
+en	United Nations Security Council Resolution 1919	0
+en	United Nations Security Council Resolution 1935	0
+en	United Nations Security Council Resolution 1945	0
+en	United Nations Security Council Resolution 1978	0
+en	United Nations Security Council Resolution 1982	0
+en	United Nations Security Council Resolution 1990	0
+en	United Nations Security Council Resolution 1995	0
+en	United Nations Security Council Resolution 1997	0
+en	United Nations Security Council Resolution 1999	0
+en	United Nations Security Council Resolution 2003	0
+en	Sudan Convention (1899)	0
+en	Machakos Protocol	0
+en	The Transitional Constitution of the Republic of the Sudan (2005)	1
+en	Political Agreement on establishing the structures and institutions of the transitional period between the Transitional Military Council and the Declaration of Freedom and Change Forces	0
+en	Reply to Chief Sudanese Negotiators	0
+en	Suakin, 1885	1
+en	The Empire and the century/British Rule in the Sudan	0
+en	The Empire and the century/The Nile as I saw it	0
+en	The Commonweal/Volume 1/Number 2/Gordon and the Soudan	0
+en	Executive Order 13067	0
+en	Executive Order 13400	0
+en	Executive Order 13412	0
+en	Executive Order 13664	0
+ar	دساتير السودان	1
+ar	الدستور المؤقت للسودان لسنة 1956	1
+ar	دستور جمهورية السودان الموقت لسنة 1964	1
+ar	دستور السودان المؤقت (المعدل سنة 1964) (تعديل) رقم 2 لسنة 1965	1
+ar	دستور السودان المؤقت (المعدل سنة 1964) (تعديل) لسنة 1966	1
+ar	دستور السودان المؤقت (المعدل سنة 1964) (تعديل) رقم 6 لسنة 1968	1
+ar	الدستور الدائم لجمهورية السودان الديمقراطية لسنة 1973	1
+ar	دستور جمهورية السودان لسنة 1988	1
+ar	دستور جمهورية السودان الانتقالي لعام 2005	1
+ar	الأوامر الدستورية خلال فترة الحكم العسكري (1958–1964)	1
+ar	الأمر الدستوري الأول لسنة 1958	1
+ar	الأمر الدستوري رقم 2 لسنة 1958	1
+ar	الأمر الدستوري رقم 3 لسنة 1958	1
+ar	الأمر الدستوري رقم 4 لسنة 1959	1
+ar	الأمر الدستوري رقم 5 لسنة 1959	1
+ar	دستور السودان	1
+ar	نص خطاب إسماعيل الأزهري بمناسبة إعلان إستقلال السودان يوم 1 يناير 1956	1
+ar	قانون حماية حق المؤلف لسنة 1974 (السودان)	1
+ar	قانون حماية حق المؤلف والحقوق المجاورة لسنة 1996 (السودان)	1
+ar	قانون النظام العام (السودان)	1

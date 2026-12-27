@@ -1,0 +1,1894 @@
+[
+ {
+  "id": "Q499019",
+  "en": "Jebel Barkal",
+  "ar": "جبل البركل",
+  "fr": "Gebel Barkal",
+  "desc": "mountain",
+  "sitelinks": 47,
+  "wiki_en": "Jebel Barkal",
+  "kind": [
+   "Q8502",
+   "Q839954",
+   "Nubian pyramids"
+  ],
+  "coord": {
+   "lat": 18.5368,
+   "lon": 31.8276
+  }
+ },
+ {
+  "id": "Q743282",
+  "en": "Napata",
+  "ar": "نبتة",
+  "fr": "Napata",
+  "desc": "city",
+  "sitelinks": 46,
+  "wiki_en": "Napata",
+  "kind": [
+   "Q515",
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 18.53333333,
+   "lon": 31.81666667
+  }
+ },
+ {
+  "id": "Q449639",
+  "en": "Alodia",
+  "ar": "مملكة علوة",
+  "fr": "Alodie",
+  "desc": "medieval Nubian kingdom",
+  "sitelinks": 36,
+  "wiki_en": "Alodia",
+  "kind": [
+   "Q3024240",
+   "Q839954",
+   "Q6256"
+  ],
+  "coord": {
+   "lat": 17.65,
+   "lon": 33.983333
+  }
+ },
+ {
+  "id": "Q1002656",
+  "en": "Buhen",
+  "ar": "بوهين",
+  "fr": "Bouhen",
+  "desc": "fortress",
+  "sitelinks": 27,
+  "wiki_en": "Buhen",
+  "kind": [
+   "Q57831",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 21.91666667,
+   "lon": 31.28333333
+  }
+ },
+ {
+  "id": "Q1107569",
+  "en": "Kerma",
+  "ar": "كرمة",
+  "fr": "Kerma",
+  "desc": "Capital of the independent Nubian Kerma kingdom in present-day Sudan; not part of the Egyptian UNESCO serial site from Abu Simbel to Philae.",
+  "sitelinks": 26,
+  "wiki_en": "Kerma",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 19.600802,
+   "lon": 30.409731
+  }
+ },
+ {
+  "id": "Q433112",
+  "en": "Old Dongola",
+  "ar": "دنقلا العجوز",
+  "fr": "Vieux Dongola",
+  "desc": "human settlement",
+  "sitelinks": 23,
+  "wiki_en": "Old Dongola",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 18.223055555556,
+   "lon": 30.743888888889
+  }
+ },
+ {
+  "id": "Q2119834",
+  "en": "El-Kurru",
+  "ar": "الكرو",
+  "fr": "El-Kourrou",
+  "desc": "cemetery in Sudan",
+  "sitelinks": 23,
+  "wiki_en": "El-Kurru",
+  "kind": [
+   "Q839954",
+   "Q39614"
+  ],
+  "coord": {
+   "lat": 18.409230555555556,
+   "lon": 31.771002777777777
+  }
+ },
+ {
+  "id": "Q2119839",
+  "en": "Nuri",
+  "ar": "نوري",
+  "fr": "Nouri",
+  "desc": "village in Sudan",
+  "sitelinks": 23,
+  "wiki_en": "Nuri",
+  "kind": [
+   "Q532",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 18.5667,
+   "lon": 31.9167
+  }
+ },
+ {
+  "id": "Q1739282",
+  "en": "Kerma kingdom",
+  "ar": "حضارة كرمة",
+  "fr": "royaume de Kerma",
+  "desc": "Ancient Sudanese kingdom",
+  "sitelinks": 22,
+  "wiki_en": "Kerma culture",
+  "kind": [
+   "Q839954",
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": 19.600802,
+   "lon": 30.409731
+  }
+ },
+ {
+  "id": "Q584387",
+  "en": "Faras",
+  "ar": "فرس",
+  "fr": "Faras",
+  "desc": "archaeological site in Sudan (Nubia)",
+  "sitelinks": 21,
+  "wiki_en": "Faras",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 22.2,
+   "lon": 31.46
+  }
+ },
+ {
+  "id": "Q1760360",
+  "en": "Naqa",
+  "ar": "النقعة",
+  "fr": "Naqa",
+  "desc": "Ruined ancient city in Sudan, a UNESCO World Heritage Site",
+  "sitelinks": 16,
+  "wiki_en": "Naqa",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 16.269444,
+   "lon": 33.275
+  }
+ },
+ {
+  "id": "Q286426",
+  "en": "Musawarat",
+  "ar": "المصورات الصفراء",
+  "fr": "Musawwarat es-Sofra",
+  "desc": "large Meroitic temple complex in modern Sudan",
+  "sitelinks": 15,
+  "wiki_en": "Musawwarat es-Sufra",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 16.41583333,
+   "lon": 33.32361111
+  }
+ },
+ {
+  "id": "Q1457914",
+  "en": "Soleb",
+  "ar": "صوليب",
+  "fr": "temple d'Amon",
+  "desc": "town in Sudan",
+  "sitelinks": 15,
+  "wiki_en": "Soleb",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 20.43333333,
+   "lon": 30.33333333
+  }
+ },
+ {
+  "id": "Q1380487",
+  "en": "Saï",
+  "ar": "جزيرة صاي",
+  "fr": "île de Saï",
+  "desc": "island in Sudan",
+  "sitelinks": 14,
+  "wiki_en": "Saï",
+  "kind": [
+   "Q162602",
+   "Q23442",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 20.70833333,
+   "lon": 30.325
+  }
+ },
+ {
+  "id": "Q2422252",
+  "en": "Cemetery 117",
+  "ar": "جبل الصحابة",
+  "desc": "Prehistoric cemetery site in the Nile Valley",
+  "sitelinks": 14,
+  "wiki_en": "Jebel Sahaba",
+  "kind": [
+   "Q39614",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 21.98333333,
+   "lon": 31.33333333
+  }
+ },
+ {
+  "id": "Q458467",
+  "en": "Sudan University of Science and Technology",
+  "ar": "جامعة السودان للعلوم والتكنولوجيا",
+  "fr": "Université de science et de technologie du Soudan",
+  "desc": "university in Khartoum State, Sudan",
+  "sitelinks": 12,
+  "wiki_en": "Sudan University of Science and Technology",
+  "kind": [
+   "Q41176",
+   "Q3918"
+  ],
+  "coord": {
+   "lat": 15.599167,
+   "lon": 32.513333
+  }
+ },
+ {
+  "id": "Q451698",
+  "en": "Amada",
+  "ar": "عمدا",
+  "desc": "archaeological site in Egypt",
+  "sitelinks": 11,
+  "kind": [
+   "Q839954",
+   "Q111051152"
+  ],
+  "coord": {
+   "lat": 22.729821,
+   "lon": 32.253242
+  }
+ },
+ {
+  "id": "Q4022362",
+  "en": "Al-Nilin Mosque",
+  "ar": "مسجد النيلين",
+  "desc": "mosque in Sudan",
+  "sitelinks": 11,
+  "wiki_en": "Al-Nilin Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.617639,
+   "lon": 32.487694
+  }
+ },
+ {
+  "id": "Q11951235",
+  "ar": "عمدا",
+  "fr": "Temple d'Amon (Amada)",
+  "desc": "UNESCO World Heritage Site in New Amada, Egypt",
+  "sitelinks": 11,
+  "wiki_en": "Temple of Amada",
+  "kind": [
+   "Q839954",
+   "Q855747"
+  ],
+  "coord": {
+   "lat": 22.731103581054033,
+   "lon": 32.262576518287844
+  }
+ },
+ {
+  "id": "Q16878222",
+  "en": "Khalifa House Museum",
+  "ar": "متحف بيت الخليفه بامدرمان",
+  "desc": "museum in Sudan",
+  "sitelinks": 11,
+  "wiki_en": "Khalifa House Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 15.383,
+   "lon": 32.29
+  }
+ },
+ {
+  "id": "Q926195",
+  "en": "Kumma",
+  "ar": "حصن قمنة (النوبة)",
+  "fr": "Kouma",
+  "desc": "building in Africa",
+  "sitelinks": 10,
+  "wiki_en": "Kumma (Nubia)",
+  "kind": [
+   "Q839954",
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 21.5,
+   "lon": 30.96666667
+  }
+ },
+ {
+  "id": "Q20170884",
+  "en": "Jebel Dosha",
+  "ar": "جبل دوشا",
+  "fr": "Jebel Dosha",
+  "desc": "archaeological site in Sudan",
+  "sitelinks": 10,
+  "wiki_en": "Jebel Dosha",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 20.5,
+   "lon": 30.3
+  }
+ },
+ {
+  "id": "Q456939",
+  "en": "Pyramids of Meroe",
+  "ar": "قائمة أهرامات مروي",
+  "fr": "pyramides de Meroe",
+  "desc": "pyramids in Sudan",
+  "sitelinks": 9,
+  "wiki_en": "Pyramids of Meroë",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 16.93833333,
+   "lon": 33.74916667
+  }
+ },
+ {
+  "id": "Q481660",
+  "en": "Temple of Amun, Jebel Barkal",
+  "ar": "معبد امون (جبل البركل)",
+  "fr": "temple d'Amon à Napata",
+  "desc": "Temple at archaeological site at Jebel Barkal in Northern State, Sudan",
+  "sitelinks": 9,
+  "wiki_en": "Temple of Amun, Jebel Barkal",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 18.53513889,
+   "lon": 31.83055833
+  }
+ },
+ {
+  "id": "Q3700731",
+  "en": "Dabenarti",
+  "ar": "جزيرة دابينارتي",
+  "fr": "Dabenarti",
+  "desc": "island in Sudan",
+  "sitelinks": 9,
+  "wiki_en": "Dabenarti",
+  "kind": [
+   "Q162602",
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q732310",
+  "en": "Askut",
+  "ar": "أسكوت",
+  "fr": "Askut",
+  "desc": "geographical object",
+  "sitelinks": 8,
+  "wiki_en": "Askut",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 21.633333333333,
+   "lon": 31.1
+  }
+ },
+ {
+  "id": "Q1424316",
+  "en": "Sanam",
+  "ar": "سنام",
+  "desc": "village and archaeological site in Sudan",
+  "sitelinks": 8,
+  "wiki_en": "Sanam, Sudan",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 18.48343611,
+   "lon": 31.81914167
+  }
+ },
+ {
+  "id": "Q1457296",
+  "en": "Tombos",
+  "ar": "تومبوس",
+  "fr": "Tombos",
+  "desc": "island",
+  "sitelinks": 8,
+  "wiki_en": "Tombos (Nubia)",
+  "kind": [
+   "Q23442",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 19.7,
+   "lon": 30.38333
+  }
+ },
+ {
+  "id": "Q3954148",
+  "en": "Sedeinga",
+  "ar": "أهرامات صادنقا",
+  "fr": "Sedeinga",
+  "desc": "group of 35 small pyramids near Sedeinga, Sudan",
+  "sitelinks": 8,
+  "wiki_en": "Sedeinga pyramids",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 20.3849,
+   "lon": 30.326042
+  }
+ },
+ {
+  "id": "Q168588",
+  "en": "Meinarti",
+  "ar": "مينارتي",
+  "fr": "Meinarti",
+  "desc": "island in Sudan",
+  "sitelinks": 7,
+  "wiki_en": "Meinarti",
+  "kind": [
+   "Q839954",
+   "Q23442"
+  ],
+  "coord": {
+   "lat": 21.00694,
+   "lon": 30.57778
+  }
+ },
+ {
+  "id": "Q933214",
+  "en": "Shalfak",
+  "ar": "شلفاك",
+  "fr": "forteresse de Shalfak",
+  "desc": "archaeological site in Sudan",
+  "sitelinks": 7,
+  "wiki_en": "Shalfak",
+  "kind": [
+   "Q57831",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 21.54166667,
+   "lon": 31.04027778
+  }
+ },
+ {
+  "id": "Q1152173",
+  "en": "Berenice Panchrysos",
+  "ar": "برنيس الذهبية",
+  "fr": "Bérénice Pancrisia",
+  "desc": "town in Sudan",
+  "sitelinks": 7,
+  "wiki_en": "Berenice Panchrysos",
+  "kind": [
+   "Q515",
+   "Q2264924",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 21.9473,
+   "lon": 35.1396
+  }
+ },
+ {
+  "id": "Q2274450",
+  "en": "Sesebi",
+  "ar": "سيسبي",
+  "fr": "Sesebi",
+  "desc": "New Kingdom Egyptian town on the west bank of the Nile",
+  "sitelinks": 7,
+  "wiki_en": "Sesebi",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 20.10972222,
+   "lon": 30.54305556
+  }
+ },
+ {
+  "id": "Q2386614",
+  "en": "Tabo",
+  "ar": "تابو (النوبة)",
+  "fr": "Tabo",
+  "desc": "Archaeological site of Nubia, today Sudan",
+  "sitelinks": 6,
+  "wiki_en": "Tabo (Nubia)",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 19.48466667,
+   "lon": 30.42672222
+  }
+ },
+ {
+  "id": "Q16831583",
+  "en": "Monastery in Ghazali",
+  "ar": "دير الغزالي",
+  "fr": "Ghazali",
+  "desc": "monastery in the Bayuda Desert, Sudan",
+  "sitelinks": 6,
+  "wiki_en": "Monastery in Ghazali",
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 18.44166667,
+   "lon": 31.93138889
+  }
+ },
+ {
+  "id": "Q22936321",
+  "en": "Sabu-Jaddi",
+  "ar": "سبو جدي",
+  "fr": "Geddi-Sabu",
+  "desc": "site of prehistoric rock art in Northern Sudan",
+  "sitelinks": 6,
+  "wiki_en": "Sabu-Jaddi",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 19.925,
+   "lon": 30.541667
+  }
+ },
+ {
+  "id": "Q55640121",
+  "en": "Jebel Moya",
+  "ar": "جبل موية",
+  "desc": "archaeological site in Sudan",
+  "sitelinks": 6,
+  "wiki_en": "Jebel Moya",
+  "kind": [
+   "Q839954",
+   "Q8502"
+  ],
+  "coord": {
+   "lat": 13.5,
+   "lon": 33.333333
+  }
+ },
+ {
+  "id": "Q1397224",
+  "en": "Farouq mosque, Khartoum",
+  "ar": "جامع فاروق",
+  "desc": "building in Sudan",
+  "sitelinks": 5,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.60466667,
+   "lon": 32.52055556
+  }
+ },
+ {
+  "id": "Q7257098",
+  "en": "Ptolemais Theron",
+  "fr": "Ptolémaïs Theron",
+  "desc": "Greco-Egyptian settlement on the Red Sea coast",
+  "sitelinks": 5,
+  "wiki_en": "Ptolemais Theron",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ]
+ },
+ {
+  "id": "Q115517727",
+  "en": "New Amada",
+  "ar": "عمدا الجديدة",
+  "desc": "archaeological site in Egypt",
+  "sitelinks": 5,
+  "wiki_en": "New Amada",
+  "kind": [
+   "Q839954",
+   "Q505963"
+  ],
+  "coord": {
+   "lat": 22.73115,
+   "lon": 32.26261
+  }
+ },
+ {
+  "id": "Q430901",
+  "en": "Al-Meragh",
+  "ar": "المراغ",
+  "desc": "archaeological site in Sudan",
+  "sitelinks": 4,
+  "wiki_en": "Al-Meragh",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 17.551167,
+   "lon": 31.626
+  }
+ },
+ {
+  "id": "Q1548296",
+  "en": "Khartoum Grand Mosque",
+  "ar": "المسجد الكبير",
+  "desc": "mosque in Khartoum, Sudan",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.60311111,
+   "lon": 32.52611111
+  }
+ },
+ {
+  "id": "Q3632771",
+  "en": "Badi",
+  "ar": "ميناء بادي",
+  "desc": "medieval city on the west coast of the Red Sea in Sudan",
+  "sitelinks": 4,
+  "wiki_en": "Badi, Sudan",
+  "kind": [
+   "Q839954",
+   "Q486972"
+  ],
+  "coord": {
+   "lat": 18.155555555555555,
+   "lon": 38.43472222222222
+  }
+ },
+ {
+  "id": "Q20400457",
+  "en": "Sudanese Ethnography Museum",
+  "ar": "متحف الإثنوغرافيا السوداني",
+  "desc": "Museum in Khartoum, Sudan",
+  "sitelinks": 4,
+  "wiki_en": "Sudan Ethnographic Museum",
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q47007875",
+  "en": "Temple of Soleb",
+  "ar": "معبد صولب",
+  "fr": "temple d'Amon",
+  "desc": "temple",
+  "sitelinks": 4,
+  "kind": [
+   "Q839954",
+   "Q44539"
+  ],
+  "coord": {
+   "lat": 20.436361,
+   "lon": 30.334056
+  }
+ },
+ {
+  "id": "Q60752107",
+  "en": "Throne Hall of Dongola",
+  "ar": "قاعة العرش في دنقلا",
+  "desc": "9th century, largely extant, building in northern Sudan",
+  "sitelinks": 4,
+  "wiki_en": "Throne Hall of Dongola",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 18.22472222,
+   "lon": 30.74555556
+  }
+ },
+ {
+  "id": "Q721829",
+  "en": "Ash-Shahid mosque Khartoum",
+  "ar": "مسجد الشهيد",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.60683333,
+   "lon": 32.50333333
+  }
+ },
+ {
+  "id": "Q965191",
+  "en": "Hamadab",
+  "ar": "الحماداب",
+  "desc": "archaeological site",
+  "sitelinks": 3,
+  "wiki_en": "Hamadab",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 16.91166667,
+   "lon": 33.69194444
+  }
+ },
+ {
+  "id": "Q3817443",
+  "en": "Kurgus",
+  "ar": "القرقص",
+  "desc": "archaeological site in River Nile, Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Kanisah Kurgus",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 19.230771352008954,
+   "lon": 33.47723539694876
+  }
+ },
+ {
+  "id": "Q11924169",
+  "en": "Ghaba",
+  "ar": "غابا",
+  "desc": "cemetery in Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Ghaba",
+  "kind": [
+   "Q39614",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 16.67,
+   "lon": 33.4496
+  }
+ },
+ {
+  "id": "Q16964645",
+  "en": "Dokki Gel",
+  "fr": "Doukki Gel",
+  "desc": "archaeological site in Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Doukki Gel",
+  "kind": [
+   "Q839954",
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 19.61002004496352,
+   "lon": 30.412737063673244
+  }
+ },
+ {
+  "id": "Q17007642",
+  "en": "Kulubnarti church",
+  "ar": "كنيسة كولوبنارتي",
+  "fr": "église de Kulubnarti",
+  "desc": "Sudanese church",
+  "sitelinks": 3,
+  "wiki_en": "Kulubnarti church",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q71551737",
+  "en": "Western deffufa",
+  "ar": "الدفوفا الغربية",
+  "fr": "Western Deffufa",
+  "desc": "fortifications in Kerma, Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Western Deffufa",
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 19.60083,
+   "lon": 30.4099
+  }
+ },
+ {
+  "id": "Q84573232",
+  "en": "Abu Nafisa fort",
+  "ar": "حصن أبو نفيسة",
+  "desc": "ruin in Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Abu Nafisa fort",
+  "kind": [
+   "Q839954",
+   "Q1785071"
+  ],
+  "coord": {
+   "lat": 16.01393,
+   "lon": 32.55397
+  }
+ },
+ {
+  "id": "Q85767329",
+  "en": "Hosh el-Kab fort",
+  "ar": "حصن حوش إلكاب",
+  "desc": "fort in Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Hosh el-Kab fort",
+  "kind": [
+   "Q1785071",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 16.010277777777777,
+   "lon": 32.55027777777777
+  }
+ },
+ {
+  "id": "Q97323975",
+  "en": "Greek Orthodox Church of the Annunciation",
+  "ar": "كنيسة البشارة",
+  "fr": "église de l'Annonciation",
+  "desc": "church in Khartoum, Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Greek Orthodox Church of the Annunciation, Khartoum",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 15.6067902,
+   "lon": 32.5331823
+  }
+ },
+ {
+  "id": "Q109284524",
+  "en": "Esh Shaheinab",
+  "ar": "الشهيناب",
+  "desc": "archaeological site in Central Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Esh Shaheinab",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 16.0624,
+   "lon": 32.5394
+  }
+ },
+ {
+  "id": "Q2139815",
+  "en": "Abd al-Gadir",
+  "fr": "Église d'Abd el Gadir",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q4505031",
+  "desc": "building in Africa",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 15.529173,
+   "lon": 32.561194
+  }
+ },
+ {
+  "id": "Q7396467",
+  "en": "Sabu, Sudan",
+  "ar": "سبو، السودان",
+  "desc": "village in Northern Sudan near the Rock Art site of Sabu-Jaddi",
+  "sitelinks": 2,
+  "wiki_en": "Sabu, Sudan",
+  "kind": [
+   "Q187971",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 19.93333,
+   "lon": 30.55
+  }
+ },
+ {
+  "id": "Q11917692",
+  "en": "Dorginarti",
+  "ar": "دورجينارتي",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 21.840269,
+   "lon": 31.26556
+  }
+ },
+ {
+  "id": "Q14212781",
+  "en": "Karkur Talh",
+  "ar": "كركور طلح",
+  "fr": "Karkur Talh",
+  "desc": "valley in Gebel Uweinat",
+  "sitelinks": 2,
+  "kind": [
+   "Q39816",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 21.972777777778,
+   "lon": 25.148333333333
+  }
+ },
+ {
+  "id": "Q30282087",
+  "en": "National Centre for Research",
+  "ar": "المركز القومي للبحوث السودان",
+  "desc": "facility in Khartoum, Sudan",
+  "sitelinks": 2,
+  "wiki_en": "National Centre for Research (Sudan)",
+  "kind": [
+   "Q13226383"
+  ],
+  "coord": {
+   "lat": 15.508779,
+   "lon": 32.547175
+  }
+ },
+ {
+  "id": "Q85875354",
+  "en": "Papa Costa",
+  "ar": "مطعم بابا كوستا",
+  "desc": "Greek restaurant in Khartoum, Sudan",
+  "sitelinks": 2,
+  "kind": [
+   "Q11707",
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 15.605412924127933,
+   "lon": 32.530313201602134
+  }
+ },
+ {
+  "id": "Q136543131",
+  "en": "Khatmiyya Mosque",
+  "desc": "mosque in Sudan",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q1430459",
+  "desc": "archaeological site",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954",
+   "Q175582"
+  ],
+  "coord": {
+   "lat": 18.41,
+   "lon": 31.77138889
+  }
+ },
+ {
+  "id": "Q11929549",
+  "en": "Kadada",
+  "fr": "Kadada",
+  "desc": "archaeological site in Sudan",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q30080770",
+  "en": "King Farouq Mosque",
+  "ar": "مسجد الملك فاروق",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.6046,
+   "lon": 32.5205
+  }
+ },
+ {
+  "id": "Q30917460",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q60574388",
+  "ar": "بورتسودان اكواريوم",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q64576874",
+  "en": "Akasha",
+  "fr": "Akasha",
+  "desc": "archaeological site in Nubia (today Sudan)",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 20.999918412132875,
+   "lon": 30.249956728159535
+  }
+ },
+ {
+  "id": "Q76821761",
+  "ar": "متحف التاريخ الطبيعي السودان",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 15.608888888888888,
+   "lon": 32.5375
+  }
+ },
+ {
+  "id": "Q76821860",
+  "ar": "متحف علي دينار",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 13.625833333333333,
+   "lon": 25.34861111111111
+  }
+ },
+ {
+  "id": "Q85874700",
+  "en": "Matḥaf hdāb",
+  "ar": "متحف هداب",
+  "desc": "Matḥaf fī al-Sūdān uftutiḥa ʻām 1989",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q97323987",
+  "en": "Al-Noor Mosque",
+  "desc": "mosque in Khartoum state",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.6275,
+   "lon": 32.561111111111
+  }
+ },
+ {
+  "id": "Q107003577",
+  "en": "Temple of Sedeinga",
+  "fr": "Temple de Sedeinga",
+  "desc": "a temple built in the dedication of Queen Tiye",
+  "sitelinks": 1,
+  "kind": [
+   "Q4989906",
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q109284535",
+  "en": "Kadero",
+  "desc": "Archaeological site in Central Sudan",
+  "sitelinks": 1,
+  "wiki_en": "Kadero (archaeological site)",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.75,
+   "lon": 32.55
+  }
+ },
+ {
+  "id": "Q113499196",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q120720863",
+  "en": "Bank of Khartoum Headquarters",
+  "desc": "bank building in Khartoum, Sudan that housed the Bank of Khartoum headquarters",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q135887679",
+  "fr": "Mouweis",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 16.6781,
+   "lon": 33.3467
+  }
+ },
+ {
+  "id": "Q138596544",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596545",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596546",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596557",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596559",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596566",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596575",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596713",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596719",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596721",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596722",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596727",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596728",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596738",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596747",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596763",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138596769",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597724",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597725",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597727",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597736",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597751",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597758",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597759",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597760",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597761",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597762",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597769",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597770",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597775",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597776",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597783",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597784",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597785",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597790",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597792",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597793",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597795",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597797",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597798",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597834",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q138597841",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q141813028",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q141813911",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q82075973",
+  "en": "Temple at Sanam",
+  "fr": "temple",
+  "desc": "temple",
+  "sitelinks": 0,
+  "kind": [
+   "Q44539",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 18.483473,
+   "lon": 31.819084
+  }
+ },
+ {
+  "id": "Q99862968",
+  "fr": "Méroé",
+  "desc": "archaeological site in River Nile, Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 16.935138888889,
+   "lon": 33.75075
+  }
+ },
+ {
+  "id": "Q107001639",
+  "en": "Al-Rikini Mosque",
+  "desc": "mosque in Khartoum, Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815",
+   "Q105889895"
+  ],
+  "coord": {
+   "lat": 15.4851965,
+   "lon": 32.4880294
+  }
+ },
+ {
+  "id": "Q113145726",
+  "ar": "مجمع خور طقت الجامعي",
+  "desc": "building in North Kordofan, Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q113162286",
+  "en": "Tumulus K III",
+  "desc": "ancient burial mound K III, Kerma",
+  "sitelinks": 0,
+  "kind": [
+   "Q381885",
+   "Q34023",
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q119512281",
+  "en": "S.t joseph lutuya",
+  "desc": "secondary school in yei river state lasu road",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q119622239",
+  "en": "Sanja-asiri primary school",
+  "desc": "primary school in yei river state 3mile lasu road",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q123174937",
+  "en": "Khor Abu Anga",
+  "desc": "Palaeolithic archaeological site in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 15.63595,
+   "lon": 32.46603
+  }
+ },
+ {
+  "id": "Q124741917",
+  "en": "Jabal Nassar Al-Qazizi",
+  "ar": "جبل نصار القزيزي",
+  "sitelinks": 0,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 21.56494,
+   "lon": 25.15338
+  }
+ },
+ {
+  "id": "Q126034114",
+  "en": "Kassala Grand Mosque",
+  "desc": "mosque in Kassala, Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 15.45369,
+   "lon": 36.39464
+  }
+ },
+ {
+  "id": "Q126054129",
+  "en": "Eastern Deffufa",
+  "desc": "archaeological site in Suda",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 19.6101,
+   "lon": 30.4473
+  }
+ },
+ {
+  "id": "Q126054797",
+  "en": "Karima Museum",
+  "desc": "museum in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 18.5395,
+   "lon": 31.83098
+  }
+ },
+ {
+  "id": "Q130218251",
+  "en": "The Nyala Museum",
+  "fr": "Musée de Nyala",
+  "desc": "museum in Nyala, Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q130218279",
+  "en": "Merowe Museum",
+  "fr": "Musée de Merowe",
+  "desc": "museum in Merowe, Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q130218303",
+  "en": "Wadi Halfa Museum",
+  "fr": "Musée de Wadi Halfa",
+  "desc": "museum in Wadi Halfa, Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q131551981",
+  "en": "Darfur Women's Museum",
+  "desc": "museum in Nyala",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q134284097",
+  "en": "Dehmit",
+  "fr": "Dehmit",
+  "desc": "archaeological site in Nubia, Egypt",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q135095122",
+  "en": "Regional Centre on Capacity Development and Research in Water Harvesting",
+  "desc": "facility in Khartoum, Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q13226383"
+  ]
+ },
+ {
+  "id": "Q135313404",
+  "en": "Abu Tabari",
+  "desc": "archaeological area",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 17.58333,
+   "lon": 28.51667
+  }
+ },
+ {
+  "id": "Q135313631",
+  "en": "Eastern Sudan",
+  "desc": "archaeological area",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 18,
+   "lon": 36
+  }
+ },
+ {
+  "id": "Q135315701",
+  "en": "Laqiya Region",
+  "desc": "archaeological area",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 20.2,
+   "lon": 27.9
+  }
+ },
+ {
+  "id": "Q136351238",
+  "en": "UNAMID camp",
+  "desc": "former fortified camp by UNAMID",
+  "sitelinks": 0,
+  "kind": [
+   "Q13226383"
+  ],
+  "coord": {
+   "lat": 13.65383,
+   "lon": 25.32027
+  }
+ },
+ {
+  "id": "Q138646955",
+  "desc": "mosque in Suakin, Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 19.1119156,
+   "lon": 37.3380699
+  }
+ },
+ {
+  "id": "Q138646956",
+  "desc": "mosque in Suakin, Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 19.1121387,
+   "lon": 37.3373871
+  }
+ },
+ {
+  "id": "Q139771593",
+  "en": "National University Biomedical Research Institute",
+  "desc": "facility in Khartoum, Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q13226383"
+  ]
+ },
+ {
+  "id": "Q141430995",
+  "en": "Niliem Mosque",
+  "desc": "mosque in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141434863",
+  "en": "Buildings of Wadi Halfa",
+  "desc": "buildings in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176",
+   "Q3947"
+  ]
+ },
+ {
+  "id": "Q141436898",
+  "ar": "مسجد عبدالله بن أبي السرح",
+  "desc": "mosque in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141437027",
+  "ar": "الجامع الحنفي",
+  "desc": "mosque in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141438831",
+  "ar": "المسجد المجيدي",
+  "desc": "mosque in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141438962",
+  "ar": "الجامع الشافعي",
+  "desc": "mosque in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141568654",
+  "en": "Shafa’i mosque of Suakin",
+  "desc": "mosque in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141568728",
+  "en": "Hanafi mosque of Suakin",
+  "desc": "mosque in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141593914",
+  "en": "Palace-church-mosque of Dongola",
+  "desc": "building in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q16560",
+   "Q32815",
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q141593977",
+  "en": "Church-mosque of Artul",
+  "desc": "building in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815",
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q141594055",
+  "en": "Great mosque of Sennar",
+  "desc": "mosque in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141594199",
+  "en": "Kathmiyah Hassan mosque",
+  "desc": "mosque in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141600113",
+  "en": "Mosque of el-Koro",
+  "desc": "mosque in Sudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 18.409230555555556,
+   "lon": 31.771002777777777
+  }
+ }
+]
