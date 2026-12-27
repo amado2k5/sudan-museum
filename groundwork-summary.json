@@ -1,25 +1,25 @@
 {
- "written": "2026-12-27T09:39:52+00:00",
- "manifest_lines": 1689,
+ "written": "2026-12-27T11:50:13+00:00",
+ "manifest_lines": 2178,
  "manifest_counted_from": "manifests/harvest_manifest.classified.jsonl",
  "manifest_by_source": {
+  "sudan-and-nubia": 480,
   "copernicus-dem": 415,
   "wellcome": 261,
+  "wikisource": 188,
   "met": 165,
-  "wikisource": 137,
   "zenodo": 123,
   "wikidata": 103,
   "pmc": 102,
-  "sudan-and-nubia": 63,
+  "ground-work-index": 53,
   "hdx": 52,
-  "ground-work-index": 48,
   "esa-worldcover": 42,
+  "pam-journal.pl": 25,
   "cleveland": 20,
   "mia": 18,
-  "pam-journal.pl": 17,
   "african-storybook": 12,
+  "wydawnictwo.pan.pl": 11,
   "smithsonian": 11,
-  "wydawnictwo.pan.pl": 10,
   "unicode": 9,
   "rijksmuseum": 9,
   "natural-earth": 8,
@@ -28,21 +28,26 @@
   "geoboundaries": 6,
   "pa-x": 5,
   "udhr-xml": 5,
+  "www.mdpi.com": 4,
   "pleiades": 4,
-  "www.mdpi.com": 3,
   "journals.sub.uni-hamburg.de": 3,
   "journals.openedition.org": 3,
   "constitute": 3,
   "dx.plos.org": 2,
+  "www.frontiersin.org": 2,
   "world-bank": 2,
   "aic": 1,
   "jwsr.pitt.edu": 1,
   "apcz.umk.pl": 1,
-  "www.frontiersin.org": 1,
   "journals.uj.ac.za": 1,
   "ojs.cvut.cz": 1,
   "jhsonline.org": 1,
   "journals.uhk.cz": 1,
+  "journals.uclpress.co.uk": 1,
+  "isprs-archives.copernicus.org": 1,
+  "letterkunde.africa": 1,
+  "e-journal.unas.ac.id": 1,
+  "www.glossa-journal.org": 1,
   "periodo": 1,
   "al-thurayya": 1,
   "awmc": 1,
@@ -51,26 +56,26 @@
   "penn-museum": 1
  },
  "manifest_by_license_class": {
-  "cc0": 669,
+  "cc0": 674,
+  "read-only": 541,
   "copernicus": 415,
-  "cc-by": 294,
-  "pd": 145,
-  "read-only": 124,
+  "cc-by": 309,
+  "pd": 196,
   "odbl": 15,
-  "cc-by-sa": 10,
+  "cc-by-sa": 11,
   "unicode": 9,
   "ofl": 6,
   "us-gov": 2
  },
  "folders": {
   "articles": {
-   "files": 211,
-   "gb": 0.455,
+   "files": 646,
+   "gb": 1.823,
    "images": 0,
-   "pdf": 142,
+   "pdf": 575,
    "top_ext": {
-    ".pdf": 142,
-    ".json": 35,
+    ".pdf": 575,
+    ".json": 37,
     ".xml": 34
    },
    "sub": {
@@ -84,7 +89,22 @@
      "gb": 0.016,
      "images": 0
     },
+    "e-journal.unas.ac.id": {
+     "files": 1,
+     "gb": 0.0,
+     "images": 0
+    },
     "frontiersin.org": {
+     "files": 2,
+     "gb": 0.012,
+     "images": 0
+    },
+    "glossa-journal.org": {
+     "files": 1,
+     "gb": 0.002,
+     "images": 0
+    },
+    "isprs-archives.copernicus.org": {
      "files": 1,
      "gb": 0.001,
      "images": 0
@@ -104,6 +124,11 @@
      "gb": 0.0,
      "images": 0
     },
+    "journals.uclpress.co.uk": {
+     "files": 1,
+     "gb": 0.001,
+     "images": 0
+    },
     "journals.uhk.cz": {
      "files": 1,
      "gb": 0.0,
@@ -119,9 +144,14 @@
      "gb": 0.001,
      "images": 0
     },
+    "letterkunde.africa": {
+     "files": 1,
+     "gb": 0.0,
+     "images": 0
+    },
     "mdpi.com": {
-     "files": 3,
-     "gb": 0.006,
+     "files": 4,
+     "gb": 0.029,
      "images": 0
     },
     "ojs.cvut.cz": {
@@ -130,8 +160,8 @@
      "images": 0
     },
     "pam-journal.pl": {
-     "files": 17,
-     "gb": 0.052,
+     "files": 25,
+     "gb": 0.079,
      "images": 0
     },
     "pmc": {
@@ -140,12 +170,12 @@
      "images": 0
     },
     "sudan-and-nubia": {
-     "files": 63,
-     "gb": 0.191,
+     "files": 481,
+     "gb": 1.494,
      "images": 0
     },
     "wydawnictwo.pan.pl": {
-     "files": 10,
+     "files": 11,
      "gb": 0.028,
      "images": 0
     }
@@ -196,12 +226,12 @@
    }
   },
   "index": {
-   "files": 17,
-   "gb": 0.013,
+   "files": 26,
+   "gb": 0.015,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".json": 14,
+    ".json": 23,
     ".jsonl": 2,
     ".gz": 1
    },
@@ -212,6 +242,11 @@
      "images": 0
     },
     "must-not-miss": {
+     "files": 9,
+     "gb": 0.001,
+     "images": 0
+    },
+    "must-not-miss-before-20261227": {
      "files": 9,
      "gb": 0.001,
      "images": 0
@@ -246,7 +281,7 @@
   },
   "manifests": {
    "files": 25,
-   "gb": 0.002,
+   "gb": 0.003,
    "images": 0,
    "pdf": 0,
    "top_ext": {
@@ -429,12 +464,12 @@
    }
   },
   "scripts": {
-   "files": 106,
+   "files": 107,
    "gb": 0.001,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".py": 79,
+    ".py": 80,
     ".json": 12,
     ".sh": 9,
     ".txt": 3,
@@ -511,29 +546,29 @@
    }
   },
   "texts": {
-   "files": 138,
-   "gb": 0.006,
+   "files": 188,
+   "gb": 0.01,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".wiki": 69,
-    ".html": 69
+    ".wiki": 94,
+    ".html": 94
    },
    "sub": {
     "wikisource": {
-     "files": 138,
-     "gb": 0.006,
+     "files": 188,
+     "gb": 0.01,
      "images": 0
     }
    }
   },
   "wikidata": {
-   "files": 134,
+   "files": 135,
    "gb": 0.04,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".gz": 103,
+    ".gz": 104,
     ".json": 29,
     ".txt": 2
    },
@@ -544,7 +579,7 @@
      "images": 0
     },
     "entities-extra": {
-     "files": 3,
+     "files": 4,
      "gb": 0.013,
      "images": 0
     },
@@ -618,25 +653,25 @@
   }
  },
  "index/wikidata/compact-summary.json": {
-  "items": 51051,
+  "items": 51067,
   "labels_by_language": {
-   "en": 42524,
-   "ar": 23955,
-   "fr": 8460,
-   "es": 3442,
-   "de": 3259,
-   "arz": 1527,
-   "fa": 1455,
-   "he": 1422,
-   "tr": 1247,
-   "ur": 1148,
-   "id": 1081,
-   "hi": 1054,
+   "en": 42540,
+   "ar": 23971,
+   "fr": 8473,
+   "es": 3457,
+   "de": 3269,
+   "arz": 1533,
+   "fa": 1459,
+   "he": 1433,
+   "tr": 1256,
+   "ur": 1152,
+   "id": 1088,
+   "hi": 1056,
    "bn": 1006,
-   "el": 895,
-   "hy": 715,
-   "ka": 565,
-   "pnb": 368,
+   "el": 901,
+   "hy": 717,
+   "ka": 570,
+   "pnb": 369,
    "ckb": 341,
    "ku": 262,
    "hyw": 221,
@@ -674,8 +709,8 @@
   "people-top-1500.json": 1495,
   "places-top-1000.json": 1000,
   "buildings-and-sites-top-800.json": 162,
-  "events-top-800.json": 101,
+  "events-top-800.json": 173,
   "works-top-500.json": 32,
-  "rows_left_out_by_the_hard_block": 7
+  "rows_left_out_by_the_hard_block": 9
  }
 }
