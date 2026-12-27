@@ -212,7 +212,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
 .board { display: grid; gap: var(--p12); }
 [data-broken] .moves { visibility: hidden; }
 #map .status { min-height: 3.3em; }
-.board svg { display: block; width: 100%; aspect-ratio: 9 / 8; max-height: 40rem; outline: 2px solid var(--rule); border-radius: var(--figure); }
+.board svg { display: block; width: 100%; aspect-ratio: 9 / 11; max-height: 40rem; outline: 2px solid var(--rule); border-radius: var(--figure); }
 .board .net path { stroke: var(--rule); stroke-width: 1px; vector-effect: non-scaling-stroke; opacity: .6; }
 .board .net text { font-family: var(--interface); fill: var(--ink2); }
 .board .dots circle { fill: var(--link); }

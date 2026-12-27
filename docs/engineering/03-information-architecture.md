@@ -308,10 +308,10 @@ Only these four parts are filled by a script. Each carries `data-fills` with the
 - **Empty panel:** "The museum holds no record for this direction in this ring yet."
 - **The first and the last ring:** in place of **Inward** at the first ring, "This is the first ring." In place
   of **Outward** at the rim, "This is the outermost ring."
-- **Rings whose subject is under a frame** (the rings from Turkish and Egyptian rule outwards): the page is a list
-  of what the ring holds and keeps the museum's usual dress. It has no opening text of its own beyond one sentence
-  in the frame's words, and it is read by a second reader. The full account stands on the quiet page of the state or
-  the event.
+- **Rings whose subject is under a frame** (the rings from Turkish and Egyptian rule outwards): the page keeps the
+  museum's usual dress and has an opening text like every other ring, of 300 to 600 words. The text uses the neutral
+  words of the frames: who ruled, from where, and what changed on the land. It links to the framed pages for what is
+  contested, and gives no account of its own on that. Two readers read it before it is public.
 - **Title and description:** the ring's name; its `desc`.
 
 ### 2.4 A ring in one direction
@@ -718,18 +718,18 @@ words are whole without the colours. No place is measured from Khartoum or from 
 - **Pictures:** a map, a document, a memorial, a building or a published list of names may stand in block 3, one at
   most, with its source. Nothing else may.
 - **Words:** the title and the text use only the column "The museum's own words" of the frame for the subject. The
-  page writes "an armed group", "armed movements of Darfur" or "a paramilitary force" where the frames do, and names
-  nobody whom the frames leave unnamed. A page on an agreement names its signatories, as section 3 of the frames
-  says.
-- **Acts of both sides.** On the war since April 2023 the page tells the acts of both the army and the paramilitary
-  force, as the UN fact-finding mission found them, with the acts of each named. Air strikes of the army stand with
-  place, date and count, as the acts of the paramilitary force do.
+  page writes "an armed group" or "armed movements of Darfur" where the frames do, names the Rapid Support Forces as
+  section 4 of the frames does, and names nobody whom the frames leave unnamed. A page on an agreement names its
+  signatories, as section 3 of the frames says.
+- **Acts of both sides.** On the war since April 2023 the page tells the acts of both the army and the Rapid Support
+  Forces, as the UN fact-finding mission found them, with the acts of each named. Air strikes of the army stand with
+  place, date and count, as the acts of the Rapid Support Forces do.
 - **On a page that writes "an armed group",** a link to `/about/names/`, where the public sentence of the frames
   stands.
-- **When the page exists:** only after a second reader has read it, and `content/reviews/<page>.json` says who and
-  when. The reader is an AI model with no part in writing the page, and the page says so. The pages that section 4
-  of the frames covers also wait until the founder has seen those sentences. Until then the record has no page and
-  no row.
+- **When the page exists:** only after a second reader has read it, and its line in `content/reviews/pages.json` says
+  who and when. The reader is an AI model with no part in writing the page, and the page says so. The founder decided
+  the sentences of section 4 of the frames on 26 December 2026, and the pages that it covers use them. Until a page
+  has its second reader, the record has no page and no row.
 - **Title and description:** its title; its own `desc`, which is required. **Card:** always the text card.
 
 ### 2.25 A page with labelled accounts
@@ -746,8 +746,8 @@ words are whole without the colours. No place is measured from Khartoum or from 
      left out, because the frame puts the community's own account first.
   4. The sentence "The order of these accounts is fixed and says nothing about their weight."
   5. The accounts in the order of the frame, each with its label and its sources under it. For a people: the
-     community's own account, then the academic account beside it. For a collection: the holder's statement, the
-     official position of Sudan, the academic account.
+     community's own account, then the academic account beside it. For a collection: the holder's statement in the
+     agreed core; then the academic account, the official position of Sudan, the accounts of communities.
   6. The tension cards, where the frames have one.
   7. "The words that people use".
   8. The other blocks of the page of its class, from "At a glance" on.
@@ -830,7 +830,8 @@ words are whole without the colours. No place is measured from Khartoum or from 
 - **Address:** `/map/`. **Family:** `map`.
 - **Blocks:**
   1. The title "The map" and the sentence "Every direction, with the same line and the same ground." The first view
-     holds the whole country.
+     holds Sudan and the land of South Sudan, from 3° to 23.5° north and from 21.5° to 39° east (`map.frame` in
+     `museum.json`), because the museum tells the history of the south to 9 July 2011.
   2. The part `map`: the moving map with buttons for nearer, farther and the four sides, and two choices: the
      direction and the ring.
   3. The notes on contested land (below), always shown, also when the map does not load.
@@ -846,6 +847,11 @@ words are whole without the colours. No place is measured from Khartoum or from 
     1899 and of the administrative line of 1902. Both have the same weight and the same colour.
   - "Abyei, whose final status has not been agreed."
   - Bir Tawil and al-Fashaga have the line of each official position, named as such.
+- **The line of 2011.** No map shows the south as a part of today's Sudan. Until the border lines have their sources,
+  the page says under the map: "The map draws a net of degrees and no border, river or coast. Those lines wait for
+  their sources. It reaches over the land of South Sudan, which became independent on 9 July 2011: this museum tells
+  the history of that land to that day and no further." Once lines are drawn, the line between Sudan and South Sudan
+  is one of them, with that date.
 - **The small drawing on a record page** shows rivers, coast and one point, and no border. If its point lies in a
   contested land, the note stands under it.
 
@@ -887,13 +893,15 @@ words are whole without the colours. No place is measured from Khartoum or from 
 | `/about/privacy/` | Privacy | No cookies, no accounts, what is kept on the device, the host's script |
 | `/about/colophon/` | Colophon | The coil and the tabaq, the typefaces, the engine, the family |
 
-- **The public sentence** stands on `/about/names/`, word for word: "This museum does not name armed groups of the
-  modern period that an official list holds. It tells what was done, where, when and to whom." No other sentence
-  about it stands anywhere.
+- **The public sentence** stands on `/about/names/`, word for word: "This museum names an armed group of the modern
+  period only if it became a government, an army or a legal party, or signed a published agreement with a state, and
+  no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and
+  to whom." No other sentence about it stands anywhere.
 - **`/about/names/` also lists** the closed labels of `schema/perspectives.json`, each with one line on what it
   means.
 - **`/about/privacy/` names** the script `/.webmcp/bridge.js`, which the host adds to each page, the names sent by
-  `/meeting/`, and the word typed into the field, which stands in the address `/search/?q=` when the form is sent.
+  `/meeting/`, and the word typed into the field, which stands after `#q=` in the address of `/search/` and never
+  reaches a server.
 - **`/about/method/` begins:** "AI agents built this museum under the direction of the founder of islam.museum." It
   says that the texts are written by AI models from named sources, that the second reader of a page is an AI model
   too, and what the programs cannot check.
@@ -1100,9 +1108,9 @@ A number is never written as praise. The museum gives no count of pyramids as a 
 | Which living languages get a page at the start | 9, 10: the rows and the pages |
 | The slice has no harvested picture | 1, 3, 11, 12, 14, 16, 17: they must stand well without one |
 
-Two questions for the founder stand in section 4 of the frames. Until they are answered, page types 14, 15, 17 and
-24 leave out the names in question, and nothing on any page says that a name is left out, beyond the public
-sentence.
+The founder decided the two questions of section 4 of the frames on 26 December 2026: the Rapid Support Forces are
+named; the Islamist movement of 1989 and its chief thinker are not. Page types 14, 15, 17 and 24 follow this, and
+nothing on any page says that a name is left out, beyond the public sentence.
 
 The thin slice builds these pages: `/`, `/ring/`, one ring, its five directions, `/toward/`, `/place/old-dongola/`,
 `/state/makuria/`, one ruler, one monument, one event, `/search/`, `/map/`, `/meeting/`, the lists by name, the
@@ -1132,7 +1140,8 @@ its second reader first.
 12. For a people, the community's own account stands before everything else, as the frame says, and no block of
     agreed facts stands above it.
 13. The way out of a quiet page leads to the page of its direction. The frames do not name a way out.
-14. The rings under a frame keep their usual page as an index, and the full account stands on a quiet page.
+14. The rings under a frame keep their usual page, with an opening text of 300 to 600 words that two readers read. The
+    accounts of what is contested stand on the framed pages.
 15. The page of a contested land is a quiet page. The large map carries both lines at all times. The small drawing
     on a record has no border at all.
 16. The rim is a straight line of text, because a curve would break the joining of Arabic letters and the wrapping
@@ -1140,22 +1149,17 @@ its second reader first.
 17. "Near here" reaches 50 km and shows eight at most.
 18. The field stands once on the home page, in the page and not in the header.
 19. The kind of an event is not printed where its word carries a judgment.
-20. Pages about the war carry no explanation of why a party is unnamed. The public sentence speaks of groups that an
-    official list holds. Section 3 of the frames says that no list named by islam.museum's rule holds this party, so
-    the sentence would explain it wrongly there.
+20. Pages about the war name both sides, the army and the Rapid Support Forces, as the founder decided on 26 December
+    2026, so they carry no explanation of an unnamed party.
 21. The two themes are called "Straw" and "River night".
 
 **Known gaps of the engine that these pages need closed:**
 
-- Redirects from a class address to the museum's own address (`standsFor`).
-- `tensionView`, `schema/perspectives.json` and the check `reviewed`.
 - A year in two overlapping rings goes to the shorter one, so a record states its ring itself with `in_period`.
 - `cardOf` gives a `contested` record a picture card, so the template passes no card for such a record.
 
 **Further needs that this document found:**
 
-- `standsFor` works for a whole class; a language needs it for one kind of the class `topic`.
-- The kit reads labelled accounts (`:: view`) only in a story; a record under a frame needs them too.
 - No field of a record names its frame; this document uses `x.frame`.
 - The small drawing of a position and the map part are described in the architecture document, but not in
   `site/kit/`.
@@ -1163,4 +1167,3 @@ its second reader first.
 - The architecture document keeps border lines off by default; the frames ask for both lines on every map.
 - `homeOf` makes the address of a sister's page from the record's id. Egypt has an engine of its own, so each link
   to it must be tested once.
-- The lookup reads its word from `?q=`, so the word reaches the host in the address. The privacy page must say so.

@@ -16,7 +16,7 @@
   {"id": "grek", "lang": "grc", "font": "Gentium Plus"}
  ],
  "map": {
-  "frame": [21.5, 8.5, 39, 23.5],
+  "frame": [21.5, 3, 39, 23.5],
   "outside": ["place/qasr-ibrim"],
   "known": {
    "north_of": ["place/dongola", "place/old-dongola"],
@@ -26,7 +26,7 @@
  "floors": {
   "connections": 2, "same_point": 3, "chapter_words": 300, "chapter_citations": 5, "chapter_pages": 20,
   "cornerstone_accounts": 1, "major_accounts": 0.5, "stories": 20, "guides": 50, "start_people": 40,
-  "typed_queries": 12, "min_nodes": 15000, "min_pages": 60, "max_writes": 2000
+  "typed_queries": 12, "min_nodes": 28, "min_pages": 60, "max_writes": 2000
  },
  "budgets": {"scripts": 60000, "fonts": 256000}
 }

@@ -121,7 +121,7 @@ characters that the records use. No page fetches a font from another host.
 |---|---|
 | Egyptian hieroglyphs | Noto Sans Egyptian Hieroglyphs |
 | Meroitic, both forms | Noto Sans Meroitic |
-| Greek | Charis SIL |
+| Greek | Gentium Plus |
 | Coptic and Old Nubian | Noto Sans Coptic; Old Nubian letters to be proved by `check fonts` |
 | Arabic | Harmattan |
 | Nobiin, Beja, Fur, Zaghawa, Dinka, Nuer in Latin letters | Charis SIL in text, Andika in the interface |
@@ -189,8 +189,8 @@ Running text (step 0) grows with the width of the screen, and every other size g
   `/about/method/`.
 - The directions: north at `/toward/north/`; east at `/toward/east/`; the land between the Niles at
   `/toward/between-the-niles/`; south at `/toward/south/`; west at `/toward/west/`.
-- Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and
-  shows its note.
+- Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and shows
+  its note, which also says that South Sudan became independent on 9 July 2011.
 
 ## 4. Motion
 
@@ -222,7 +222,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - From 1600 px up the base size grows by the steps of section 2.2, because a large screen is read from further away.
 - Nothing depends on a pointer: every control can be reached and used with the keys of a keyboard or a remote,
   in the order of the page.
-- A phone on its side has little height. No bar stays fixed that takes more than 48 px of it.
+- A phone on its side has little height. No bar stays fixed.
 
 ## 6. Controls and states
 

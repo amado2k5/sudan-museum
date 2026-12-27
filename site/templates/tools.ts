@@ -40,7 +40,7 @@ const mapped = (store: Store): R[] => ['place', 'monument'].flatMap((c) => store
 
 const MOVES = ['in', 'out', 'west', 'east', 'north', 'south', 'whole'] as const;
 /** The empty frame of the map, in the shape of the land, so that the page keeps its room until the script draws. The numbers are those of map.js. */
-const frameOfMap = (f: readonly number[] | undefined): Raw => { const [w, s, e, n] = f ?? [21, 8, 39, 24]; const k = 40 * Math.cos((16 * Math.PI) / 180); return h`<svg viewBox="${[w! * k, -n! * 40, (e! - w!) * k, (n! - s!) * 40].map((v) => v.toFixed(2)).join(' ')}" aria-hidden="true"></svg>`; };
+const frameOfMap = (f: readonly number[] | undefined): Raw => { const [w, s, e, n] = f ?? [21.5, 3, 39, 23.5]; const k = 40 * Math.cos((16 * Math.PI) / 180); return h`<svg viewBox="${[w! * k, -n! * 40, (e! - w!) * k, (n! - s!) * 40].map((v) => v.toFixed(2)).join(' ')}" aria-hidden="true"></svg>`; };
 
 export function mapPage(ctx: Ctx): void {
   const { store, config: c } = ctx;
@@ -103,7 +103,7 @@ ${block('others', t('about.others'), h`<ul class="short wide">${PAGES.filter((x)
     h`<h2>Names</h2><p>A page has the English name of its subject as its title. The names in other scripts that a source gives stand along the lower edge of the heading. Under “${t('rec.atAGlance')}” each form of a name stands with its language and its source.</p>
 <h2>The sign after the Prophet's name</h2><p>Where a page names the Prophet Muhammad for the first time, this sign follows his name: ${raw(SIGN)} A program sets it, on every page in the same way.</p>
 <h2>Dates</h2><p>Years are written with BCE and CE. From 622 CE on, the year of the Hijra stands beside the year. The museum computes it by the tabular calendar and says so. A date that a source gives only roughly keeps its “about”.</p>
-<h2>Names that the museum does not give</h2><p>This museum does not name armed groups of the modern period that an official list holds. It tells what was done, where, when and to whom.</p>
+<h2>Names that the museum does not give</h2><p>This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom.</p>
 <h2>Labels</h2><p>An account of a matter that is told in more than one way stands under one of these labels.</p>
 <dl class="readings">${(perspectives() as unknown as { labels: string[] }).labels.map((l) => h`<div><dt>${l}</dt><dd>${t(`label.${l.toLowerCase().replace(/[^a-z]+/g, '-')}`)}</dd></div>`)}</dl>`);
 
