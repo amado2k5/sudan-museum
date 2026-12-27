@@ -112,14 +112,14 @@ These are the forms. The figures and their sources are filled in from cited UN d
 
 | Card | Readings |
 |---|---|
-| Was Darfur a genocide | Finding of the International Commission of Inquiry; the warrants of the International Criminal Court; Official position of the United States; Official position of Sudan, dated; Academic debate |
+| Was Darfur a genocide | Finding of the International Commission of Inquiry; the warrants of the International Criminal Court; Academic debate; Official position of Sudan, dated; Official position of the United States |
 | Who is Arab and who is African in Sudan | the genealogies as the peoples tell them; Academic consensus |
 | Was the Mahdi a reformer, a liberator or a claimant | Sunni sources; Academic debate; the account of the Ansar |
 | The kings of Kush in Egypt: a Kushite or an Egyptian story | the inscriptions of Kush; the Egyptian records; Academic debate |
 | What the baqt was: a treaty, a truce or a tribute | the Arabic writers; the Nubian evidence; Academic debate |
 | How the Funj became Muslim | the Funj Chronicle; Academic debate |
 | Whose is the gold of Amanishakheto | Holders' statements; Official position of Sudan |
-| Why the south left | Official positions of South Sudan and Sudan; Academic consensus |
+| Why the south left | Academic consensus; Official positions of South Sudan and Sudan |
 
 ## 6. What the check says, and what the writer does
 

@@ -742,8 +742,8 @@ words are whole without the colours. No place is measured from Khartoum or from 
 - **Blocks:**
   1. The ring line and the heading panel, as on the page of its class.
   2. The picture, under the rules of 2.0. A page about a people has no portrait as its lead picture.
-  3. For the kinds E, F and G: "What the sources agree on", with its sources under it. For the kind D this block is
-     left out, because the frame puts the community's own account first.
+  3. "What the sources agree on", with its sources under it. For the kind D it holds plain facts that nobody disputes,
+     and the community's own account is the first of the accounts after it.
   4. The sentence "The order of these accounts is fixed and says nothing about their weight."
   5. The accounts in the order of the frame, each with its label and its sources under it. For a people: the
      community's own account, then the academic account beside it. For a collection: the holder's statement in the
@@ -840,7 +840,19 @@ words are whole without the colours. No place is measured from Khartoum or from 
   5. The source, the date and the licence of the ground of the map and of every line on it.
   6. The ways on: "All directions", "All rings".
 - **Data:** the engine's map part and its tiles; `areaView` for block 4; `position` for the points.
-- **Without scripts:** block 2 is not shown. Blocks 3 and 4 are the page.
+- **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
+  `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
+  The still map and the lists stand first, and the page is complete with them. The script lays the moving map over the
+  still one only when the tiles, the index and the points are there. Nothing is asked of another host.
+- **Its files.** The index is `/map/index.json`: `{ "frame", "tiles": { "light", "dark" }, "first", "files": [{
+  "file", "box", "group" }], "groups", "notes", "credits" }`. A point is `[lat, lon, id, name, group, step 1 to 3,
+  rank 0 to 99, name in its own script or null, its language or null]`. The order of the map says how the points are
+  cut into files. No file is above 100 KB. The files hold only records with a sure position, and none that `no_points`
+  of `ingest/maps.json` names.
+- **Its address** is `#<zoom>/<lat>/<lon>`.
+- **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
+  date. The museum's sentence on borders and the full credit stand under the map and are always visible.
+- **Without scripts:** block 2 holds the still map, without buttons and without choices. Blocks 3 and 4 follow it.
 - **Filled by a script:** `map` (2.0.1).
 - **Contested land.** Every map that reaches the place carries both lines and the note:
   - "The Hala'ib Triangle, which Egypt administers and Sudan claims." The two lines are those of the agreement of
@@ -1137,8 +1149,8 @@ its second reader first.
 11. The quiet dress goes to the frames of the kinds A, B and C. The kinds D, E, F and G keep the museum's usual
     dress with labelled accounts, so that the page of a people does not look like the page of a painful event. The
     concept names four quiet subjects; this rule covers them and the other frames of the same kinds.
-12. For a people, the community's own account stands before everything else, as the frame says, and no block of
-    agreed facts stands above it.
+12. For a people, the community's own account is the first of the accounts, as the frame says. Above it stands a short
+    agreed core of plain facts that nobody disputes, as the engine asks of every page under a frame.
 13. The way out of a quiet page leads to the page of its direction. The frames do not name a way out.
 14. The rings under a frame keep their usual page, with an opening text of 300 to 600 words that two readers read. The
     accounts of what is contested stand on the framed pages.
