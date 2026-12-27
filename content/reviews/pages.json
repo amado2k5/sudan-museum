@@ -20,6 +20,42 @@
    }
   },
   {
+   "id": "event/the-national-museum-in-khartoum-since-april-2023",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "6bb928682d920f7fe3d81c2e966e0ca2e4f565ffd8beab8e4b57dddae0780b13",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "New source A/HRC/57/23, paragraphs 28 and 29, opened in Chrome. Ahmed and Emberling 2025, UNESCO 2024 and 2026 and Press Statement 31/25 were opened for the first round.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "place/abyei",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "a4026e3feec017383ee92009a71217f273614c21bd10991872fb1b3fe10bc27b",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Opened in Chrome: S/2008/485, S/2011/451, the constitution of South Sudan 2011. Award, dissent and Kadugli agreement read as machine-read text of the cited pages; Sudan's constitution opened in the first round.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
    "id": "tension/what-the-baqt-was",
    "reader": "Claude Sonnet 5.6, reader A",
    "date": "2026-12-27",

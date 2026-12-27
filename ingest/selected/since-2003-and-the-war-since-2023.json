@@ -61,6 +61,9 @@
     "y": 2023,
     "s": 0
    },
+   "flags": [
+    "contested"
+   ],
    "rel": [
     [
      "occurred_at",
@@ -100,6 +103,10 @@
      "id": "source/sudan-museum",
      "loc": "the directions and the rings of the museum",
      "note": "The direction and the ring of a record are choices of the museum."
+    },
+    {
+     "id": "source/un-fact-finding-sudan-2024",
+     "loc": "pages 5 and 6, paragraph 29"
     }
    ]
   }
