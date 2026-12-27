@@ -321,6 +321,54 @@
     ]
    ],
    "terms": "No open licence was seen on the page, so the museum reads and links it, and copies nothing"
+  },
+  {
+   "id": "source/un-sudan-2008",
+   "kind": "article",
+   "label": "Secretary-General of the United Nations, report on the Sudan, 23 July 2008 (S/2008/485)",
+   "desc": "A report to the Security Council, with the fighting in Abyei in May 2008. Read in Chrome on 26 December 2026 and linked",
+   "lic": "read-only",
+   "url": "https://docs.un.org/en/S/2008/485",
+   "publisher": "United Nations",
+   "facts": [
+    [
+     "year",
+     2008
+    ]
+   ],
+   "terms": "No open licence was seen on the page, so the museum reads and links it, and copies nothing"
+  },
+  {
+   "id": "source/un-abyei-2011",
+   "kind": "article",
+   "label": "Secretary-General of the United Nations, report on the situation in Abyei, 26 July 2011 (S/2011/451)",
+   "desc": "A report to the Security Council on the events of 2011 in Abyei. Read in Chrome on 26 December 2026 and linked",
+   "lic": "read-only",
+   "url": "https://docs.un.org/en/S/2011/451",
+   "publisher": "United Nations",
+   "facts": [
+    [
+     "year",
+     2011
+    ]
+   ],
+   "terms": "No open licence was seen on the page, so the museum reads and links it, and copies nothing"
+  },
+  {
+   "id": "source/un-fact-finding-sudan-2024",
+   "kind": "article",
+   "label": "UN fact-finding mission for the Sudan, report of 2024 (A/HRC/57/23)",
+   "desc": "A report to the Human Rights Council on the war, with the origin of its two armed forces. Read in Chrome on 26 December 2026 and linked",
+   "lic": "read-only",
+   "url": "https://docs.un.org/en/A/HRC/57/23",
+   "publisher": "United Nations",
+   "facts": [
+    [
+     "year",
+     2024
+    ]
+   ],
+   "terms": "No open licence was seen on the page, so the museum reads and links it, and copies nothing"
   }
  ]
 }

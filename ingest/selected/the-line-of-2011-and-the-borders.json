@@ -50,6 +50,14 @@
      "id": "source/sudan-museum",
      "loc": "the directions and the rings of the museum",
      "note": "The direction and the ring of a record are choices of the museum."
+    },
+    {
+     "id": "source/un-sudan-2008",
+     "loc": "page 1, paragraph 2"
+    },
+    {
+     "id": "source/un-abyei-2011",
+     "loc": "pages 1 to 3, paragraphs 2 to 9"
     }
    ]
   }
