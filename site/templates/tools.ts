@@ -4,6 +4,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join as path } from 'node:path';
 import { config, family } from '#engine/tools/lib/config.mjs';
 import { ROOT } from '#engine/tools/lib/paths.ts';
+import { apiPage } from '#engine/site/kit/api-page.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl } from '#engine/site/kit/views.ts';
 import { typefaceCredits } from '#engine/site/lib/assets.ts';
@@ -79,7 +80,7 @@ export function aboutPages(ctx: Ctx): void {
   const { store } = ctx;
   const { title } = config();
   const { parent } = family();
-  const PAGES = ['', 'method', 'names', 'sources', 'data', 'cite', 'accessibility', 'privacy', 'colophon', 'volunteer', 'donate'] as const;
+  const PAGES = ['', 'method', 'names', 'sources', 'data', 'api', 'cite', 'accessibility', 'privacy', 'colophon', 'volunteer', 'donate'] as const;
   const url = (k: string) => (k ? `/about/${k}/` : '/about/');
   const name = (k: string) => t(`about.${k || 'home'}`);
   const write = (k: string, first: string, top: Raw) => ctx.page(url(k), frame(store, { url: url(k), title: name(k), desc: first, page: 'about' }, h`${top}
@@ -129,6 +130,12 @@ ${block('names-meet', t('meeting.title'), h`<p>The museum can also show how two 
     h`<p>Each file holds one record on each line, as JSON, and is packed with gzip. ${file('index.json')} lists every file with its size.</p>
 <ul class="short">${dataFiles(store).map((f) => h`<li>${file(f.name)} <span class="meta">${f.licence}</span></li>`)}</ul>
 <p>${dataTermsLine(store)} The texts are under ${textLicence()}.</p>`);
+
+  // The engine writes the words of this page, and its headings keep their ids: the footer leads to #mcp.
+  // The engine links a page of the licences; here the licences stand on the page of the sources.
+  const own = (body: Raw): Raw => raw(body.s.replace(/<a href="\/about\/licences\/">[^<]*<\/a>/, h`<a href="/about/sources/">${name('sources')}</a>`.s));
+  const api = apiPage(store);
+  page('api', api.line, own(api.body));
 
   page('cite', 'Every page of the museum can be cited, and its address does not change.',
     h`<p>A record page ends with a line to copy, under the heading “${t('cite.title')}”. It has this form:</p>

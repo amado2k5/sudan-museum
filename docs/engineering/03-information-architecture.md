@@ -57,6 +57,7 @@ reads from the data. Words in quotation marks are the words that the visitor rea
 /about/names/                         names, dates and words
 /about/sources/                       Sources and licences
 /about/data/                          Open data
+/about/api/                           Open API, and MCP for AI
 /about/cite/                          how to cite
 /about/accessibility/                 accessibility
 /about/privacy/                       privacy
@@ -902,6 +903,7 @@ words are whole without the colours. No place is measured from Khartoum or from 
 | `/about/names/` | Names, dates and words | Order of names, calendars, labels, the public sentence |
 | `/about/sources/` | Sources and licences | Every source with its licence; the licence of the texts; pictures |
 | `/about/data/` | Open data | The files, their size and their terms |
+| `/about/api/` | Open API | the records as JSON, the MCP server for AI, the questions to the graph, the terms. The engine writes the words (`site/kit/api-page.ts`); each heading keeps the id of the engine, because the footer leads to `#mcp` |
 | `/about/cite/` | How to cite | One example, the parts of a citation, the state of the museum |
 | `/about/accessibility/` | Accessibility | What works, what does not yet, how to tell the museum |
 | `/about/privacy/` | Privacy | No cookies, no accounts, what is kept on the device, letters and gifts, the host's script |
@@ -987,11 +989,13 @@ First the emblem with the museum's name, a link to `/`. Then Volunteer, Shop and
 | 1 | About The Confluence | `/about/` |
 | 2 | Sources and licences | `/about/sources/` |
 | 3 | Open data | `/about/data/` |
-| 4 | Where two names meet | `/meeting/` |
-| 5 | islam.museum | the parent museum |
-| 6 | the names of the sisters that are live | their addresses |
-| 7 | the theme switch | none |
-| 8 | one line: the licence of the texts and the terms of the data | none |
+| 4 | Open API, put in by the engine | `/about/api/` |
+| 5 | MCP for AI, put in by the engine | `/about/api/#mcp` |
+| 6 | Where two names meet | `/meeting/` |
+| 7 | islam.museum | the parent museum |
+| 8 | the names of the sisters that are live | their addresses |
+| 9 | the theme switch | none |
+| 10 | one line: the licence of the texts and the terms of the data | none |
 
 The other pages about the museum are reached from "About The Confluence". The links to the family come from
 `family()`, which leaves out a sister that is not live.
