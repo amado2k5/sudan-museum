@@ -854,16 +854,16 @@ words are whole without the colours. No place is measured from Khartoum or from 
   date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Without scripts:** block 2 holds the still map, without buttons and without choices. Blocks 3 and 4 follow it.
 - **Filled by a script:** `map` (2.0.1).
-- **Contested land.** Every map that reaches the place carries both lines and the note:
-  - "The Hala'ib Triangle, which Egypt administers and Sudan claims." The two lines are those of the agreement of
-    1899 and of the administrative line of 1902. Both have the same weight and the same colour.
+- **Contested land.** No map draws a border line (decision E30 of the engine). Every map that reaches the place
+  carries the note under it:
+  - "The Hala'ib Triangle, which Egypt administers and Sudan claims." The page on the land tells both lines in words:
+    that of the agreement of 1899 and the administrative line of 1902.
   - "Abyei, whose final status has not been agreed."
-  - Bir Tawil and al-Fashaga have the line of each official position, named as such.
-- **The line of 2011.** No map shows the south as a part of today's Sudan. Until the border lines have their sources,
-  the page says under the map: "The map draws a net of degrees and no border, river or coast. Those lines wait for
-  their sources. It reaches over the land of South Sudan, which became independent on 9 July 2011: this museum tells
-  the history of that land to that day and no further." Once lines are drawn, the line between Sudan and South Sudan
-  is one of them, with that date.
+  - For Bir Tawil and al-Fashaga the page tells the line of each official position in words, named as such.
+- **The line of 2011.** No map shows the south as a part of today's Sudan. The page says under the map: "The map draws
+  a net of degrees and no border, river or coast. The rivers and the coast wait for their sources. It reaches over the
+  land of South Sudan, which became independent on 9 July 2011: this museum tells the history of that land to that day
+  and no further." Once the map has rivers and coast, the first two sentences become "The map draws no border."
 - **The small drawing on a record page** shows rivers, coast and one point, and no border. If its point lies in a
   contested land, the note stands under it.
 
@@ -1116,7 +1116,6 @@ A number is never written as praise. The museum gives no count of pyramids as a 
 | Where the line runs between two directions, place by place | 4, 5, 6, 11, 30: which direction a place has |
 | The exact rings before Kerma and after Meroe | 1, 2, 3, 4: the number, names and slugs of rings |
 | The chief place from which each direction opens | 5, 6 |
-| Which lines there are at the contested lands, each with its source; until then the map draws none and shows its note | 30 |
 | Which living languages get a page at the start | 9, 10: the rows and the pages |
 | The slice has no harvested picture | 1, 3, 11, 12, 14, 16, 17: they must stand well without one |
 
@@ -1154,8 +1153,7 @@ its second reader first.
 13. The way out of a quiet page leads to the page of its direction. The frames do not name a way out.
 14. The rings under a frame keep their usual page, with an opening text of 300 to 600 words that two readers read. The
     accounts of what is contested stand on the framed pages.
-15. The page of a contested land is a quiet page. The large map carries both lines at all times. The small drawing
-    on a record has no border at all.
+15. The page of a contested land is a quiet page. No map draws a border line; the page tells both lines in words.
 16. The rim is a straight line of text, because a curve would break the joining of Arabic letters and the wrapping
     on a phone.
 17. "Near here" reaches 50 km and shows eight at most.
@@ -1176,6 +1174,5 @@ its second reader first.
 - The small drawing of a position and the map part are described in the architecture document, but not in
   `site/kit/`.
 - The browser check knows the services `search`, `texts` and `graph`; the three states of `map` need a fourth.
-- The architecture document keeps border lines off by default; the frames ask for both lines on every map.
 - `homeOf` makes the address of a sister's page from the record's id. Egypt has an engine of its own, so each link
   to it must be tested once.

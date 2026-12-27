@@ -189,8 +189,8 @@ Running text (step 0) grows with the width of the screen, and every other size g
   `/about/method/`.
 - The directions: north at `/toward/north/`; east at `/toward/east/`; the land between the Niles at
   `/toward/between-the-niles/`; south at `/toward/south/`; west at `/toward/west/`.
-- Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and shows
-  its note, which also says that South Sudan became independent on 9 July 2011.
+- No map draws a border line (decision E30 of the engine). The note stands under the map and also says that South
+  Sudan became independent on 9 July 2011.
 
 ## 4. Motion
 
