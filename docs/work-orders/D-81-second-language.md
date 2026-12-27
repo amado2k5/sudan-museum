@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
-| Needs | D-63; question 2 of the README |
+| Needs | D-63; question 1 of the README |
 | May run beside | D-72; D-80 |
 | Model | Opus; the reader Opus, and a person who speaks the language if the founder names one |
 | Size | 10 pages and the strings of `site/strings/en.json` (285 on 26 December 2026, counted with `grep -c '": "' site/strings/en.json`) |
@@ -26,7 +26,7 @@ Ten pages can be read in a second language from end to end: words, direction, ty
 
 ## Steps
 
-1. Wait for the answer to question 2. Until then this order does not begin.
+1. Wait for the answer to question 1. Until then this order does not begin.
 2. Branch `wo/D-81-second-language` from `main`. Translate the strings. A sentence of the frames keeps its meaning word by word; the two notes on disputed land and the sentence on 2011 are given as proposals with a literal back-translation in the pull request.
 3. Translate the ten texts from the English, sentence by sentence, with the same citations. Names come from the records' names in that language; a name that a record lacks stays in Latin letters. No name is made up.
 4. Set direction, typeface and line height by the design; numbers and dates in the form of that language; the Hijri year stays. In a right-to-left language the coil still turns clockwise from the north, and **Outward** and **Inward** keep their sense.

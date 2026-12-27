@@ -21,7 +21,7 @@ A visitor can follow a road stop by stop: the well, the cataract, the port. Each
 ## Inputs
 
 - Record class: `route`. The slice has no example: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/route/test-00.jsonl`: `"stops":[{"id":"place/test-town-alpha","s":0},{"t":"Test Milestone","geo":[5,5.2],"s":0},…]`.
-- **Files that this order writes:** `ingest/routes.json`; `ingest/selected/routes.json`; `schema/kinds.json`; two steps in `ingest/order.json`; `ingest/own-manifest.jsonl`; `data/route/` by the import; `site/addresses.lock`.
+- **Files that this order writes:** `ingest/routes.json`; `ingest/selected/routes.json`; `schema/kinds.json`; two steps in `ingest/order.json`; `ingest/own-manifest.jsonl`; `data/route/` by the import; `site/promises.json`, one line; `site/addresses.lock`.
 - Not to be touched: places. A stop without a record stays a named point.
 
 ## Steps
@@ -45,7 +45,7 @@ A visitor can follow a road stop by stop: the well, the cataract, the port. Each
    A `desc` or a `tie` that the opened source says otherwise is written as the source says it.
 4. `route/sudan-pilgrim-road` is an id of the registry: it stays letter by letter. `route/central-sahara-roads` has its home in Algeria's museum: a short record with `own: "algeria"`. `check:launch` asks for it. If no source ties it to this land, that is a case for “Stop and ask”.
 5. A line on the map is drawn only where a source has the line. Else the stops are points. A stop alone does not bind a road to this land: without `tie`, an area or an edge to a place the road gets no page, and no check says so.
-6. Add the two steps of the stage `routes` behind the last step of an earlier stage and before `library`. Import, check, build, `addresses:lock`.
+6. Add the two steps of the stage `routes` behind the last step of an earlier stage and before `library`. Import, check, build, `addresses:lock`. With the first page of a road in `dist/route/`, add the line `"route": "/route/"` to `families` of `site/promises.json`.
 
 ## Rules of this order
 
@@ -58,7 +58,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
 - no opened source ties `route/central-sahara-roads` to this land: write the row for `engine` that asks whether the registry should name Sudan there;
-- a road crosses the Hala'ib Triangle or Abyei: give its stops with the note of the README, and ask before a line is drawn.
+- a road crosses the Hala'ib Triangle or Abyei: give its stops with the note of the README, and ask before a line of the road is drawn there.
 
 ## Done when
 
@@ -67,6 +67,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `cat data/route/*.jsonl` piped to `grep -c '"by":"ingest/selected-routes"'` | at least 6 and at most 9 records by hand |
 | `for p in route/sudan-pilgrim-road route/darb-el-arbain route/nile-cataracts route/korosko-road route/meroe-to-the-red-sea route/piye-down-the-nile route/burckhardt-1813-1814 route/sudan-railway route/central-sahara-roads; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints only the roads that wait for a book, each named in the pull request |
 | `python3 -I docs/work-orders/proof.py road ingest/selected/routes.json` | each road has three stops or more, each stop its `s`, and the distances show no jump back that the source does not tell |
+| `npm run build`, then `node .engine/tools/deploy/smoke.mjs --files-only` | passes: each page family and each file that `site/promises.json` names is in the build |
 | `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

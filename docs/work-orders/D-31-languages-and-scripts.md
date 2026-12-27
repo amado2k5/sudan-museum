@@ -24,7 +24,7 @@ A visitor who speaks Nobiin, Beja, Fur, Zaghawa, Dinka or Nuer finds the page of
 - Of the languages spoken now (Nobiin, Beja, Fur, Zaghawa, Dinka, Nuer, Arabic) one has a page only when a free text in it is in the harvest on that day; “Masalit language”, “Shilluk language” and “Dongolawi language” follow under the same condition, in an order of their own.
 - **Sources:** Griffith, Karanog, the Meroitic Inscriptions, 1911, for the letters and their sounds; Griffith 1913 for Old Nubian and Coptic; Reinisch, Wörterbuch der Beḍauye-Sprache, 1895, for Beja; Reinisch, Die Nuba-Sprache, 1879, for Nobiin; Westermann on Nuer and Shilluk, 1912; the free texts that `ground-work` finds. “The books that these orders name” of this folder's README says how a book is found and cited.
 - Record class: `topic`, kinds `language` and `script`. Example: `topic/old-nubian` in `data/topic/selected-first-00.jsonl`, `content/en/topic/old-nubian.md`. The slice has no example of the kind `script`.
-- **Files that this order writes:** `ingest/selected/languages.json` and its step `{ "name": "languages", "run": "selected", "stage": "library", "list": "languages" }`; the texts; typefaces in `site/fonts/`; `scripts` of `museum.json`; `ingest/own-manifest.jsonl`.
+- **Files that this order writes:** `ingest/selected/languages.json` and its step `{ "name": "languages", "run": "selected", "stage": "library", "list": "languages" }`; the texts; typefaces in `site/fonts/`; `site/promises.json`, one line; `scripts` of `museum.json`; `ingest/own-manifest.jsonl`.
 
 ## Steps
 
@@ -59,6 +59,7 @@ A visitor who speaks Nobiin, Beja, Fur, Zaghawa, Dinka or Nuer finds the page of
 7. **Typefaces come only from files that are there,** all in `site/fonts/src/`: `gentium-plus-greek-400-normal.woff2` and `gentium-plus-greek-700-normal.woff2` for Greek; `noto-sans-coptic-coptic-400-normal.woff2` for Coptic and Old Nubian; `harmattan-arabic-400-normal.woff2` and `harmattan-arabic-700-normal.woff2` for Arabic letters; `charis-sil-latin-ext-400-normal.woff2`, with its italic and its bold, for the letters of Nobiin, Beja, Fur, Zaghawa, Dinka and Nuer. **There is no file for Meroitic letters and none for Egyptian signs:** those two pages give each sign in words (“an owl”, “a seated man”) and its sound in Latin letters, and print no sign. “Typefaces that are missing” of this folder's README names the two faces for `ground-work`. After the texts `node .engine/bin/museum.ts fonts:subset` keeps only the signs that a page prints. Watch the budget `fonts` of `museum.json`, 256,000 bytes.
 8. Compare every string in a script with its source, letter by letter, in a second run after an hour or on another day; one row each in `docs/work-orders/proof/D-31-strings.md`: page, string, reading, source with page, first comparison, second comparison.
 9. Build; look at every page at 390 and 1440 pixels: no letter is cut, no box stands for a letter.
+10. **What the museum promises.** With the first page of this family in `dist/`, `site/promises.json` gets the line `"topic": "/topic/"` in `families`; if another order has written it, it stays as it is (“Files that several orders write”).
 
 ## Rules of this order
 
@@ -85,6 +86,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `for s in old-nubian greek meroitic egyptian-language coptic-language nobiin beja-language fur-language zaghawa-language dinka-language nuer-language arabic; do if ! test -f dist/language/$s/index.html; then echo $s; fi; done; for s in egyptian-hieroglyphs meroitic-script greek-script coptic-script arabic-script; do if ! test -f dist/topic/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md` |
 | `node .engine/bin/museum.ts check:built fonts` | passes |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-31-strings.md 50` | 0 open: each string has its source with a page and both comparisons |
+| `npm run build`, then `node .engine/tools/deploy/smoke.mjs --files-only` | passes: each page family and each file that `site/promises.json` names is in the build |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

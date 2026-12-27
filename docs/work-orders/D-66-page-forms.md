@@ -34,7 +34,7 @@ The painful pages have their quiet dress before the first of them is written, a 
    | Form | Section | What it does |
    |---|---|---|
    | The quiet dress | 2.24 | For a frame of the kind A, B or C, and for `mahdi-and-mahdist-state` and `laws-of-1983`: their rows say “F and A”, their record carries F, and section 2.24 gives the quiet dress to a kind A also beside another kind. The template holds these two frames in a list of its own. `data-tone="quiet"` on `<body>`; no band, plum, arc, rim, coil, motion, picture as decoration or three ways; links underlined; the notice “A quiet page.”; the way out “A calmer page: <direction>”. For D to G the usual dress stays, although `quietNotice` answers for every framed page |
-   | The own account first | 2.25 | For the kind D: no heading “What the sources agree on”, the community's own account first, two equal columns from 1024 pixels |
+   | The own account first | 2.25 | For the kind D: “What the sources agree on” with plain facts that nobody disputes, then the community's own account as the first of the accounts and the academic account beside it, in two equal columns from 1024 pixels |
    | Rings at one time | 2.3, block 2 | From `beside`: “At the same time, in another direction: <ring>.”, with a link |
    | The chief place | 2.5 and 2.6 | From `chief`: “Begin at <chief place>”, a link when the place has a page, else its name |
    | The notes on land | 2.30 | The two sentences on `/map/`, with and without scripts, on `/toward/east/` and `/toward/south/`, and on every record that lies there; for the south in the ring of the Republic, on `/toward/south/`, and on each people and place of today's South Sudan the sentence on 9 July 2011 |
