@@ -182,4 +182,8 @@ harvests of Sudan and Egypt. No website was opened for this order.
 browser. The rows stand as the order states them. D-05, D-06, D-08 and D-60 compare `lic` and `terms` with the manifest
 line of the first file that they import.
 
-**To reverse.** Change the row in its file under `schema/` and run the step `base` again.
+**Volunteer.** The page named as untold the rings without years. Now that all fourteen have years, it names the rings that
+hold no record, and gives no count (`site/templates/help.ts`).
+
+**To reverse.** Change the row in its file under `schema/` and run the step `base` again. For Volunteer, take the change of
+`site/templates/help.ts` back.
