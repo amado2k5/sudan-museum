@@ -16,6 +16,7 @@
 /by-name/event/kind/event/
 /by-name/event/kind/siege/
 /by-name/event/kind/treaty/
+/by-name/event/n/
 /by-name/event/s/
 /by-name/event/t/
 /by-name/group/
@@ -40,12 +41,14 @@
 /by-name/person/q/
 /by-name/person/z/
 /by-name/place/
+/by-name/place/a/
 /by-name/place/b/
 /by-name/place/d/
 /by-name/place/k/
 /by-name/place/kind/ancient-city/
 /by-name/place/kind/ancient-place/
 /by-name/place/kind/city/
+/by-name/place/kind/region/
 /by-name/place/kind/state-of-sudan/
 /by-name/place/kind/village/
 /by-name/place/n/
