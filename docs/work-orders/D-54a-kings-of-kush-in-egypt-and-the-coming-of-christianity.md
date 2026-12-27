@@ -1,0 +1,95 @@
+# D-54a · The kings of Kush who ruled Egypt; the coming of Christianity
+
+| | |
+|---|---|
+| Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
+| Needs | D-09 |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| Model | Opus; both readers Opus |
+| Size | 2 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
+| Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
+
+## Goal
+
+Two stories that others have often told for Nubia are told from its own stones first: the kings of Kush who also ruled Egypt, and the baptism of three kingdoms.
+
+## Read
+
+- “A framed page”, “The readings of a tension card”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
+- `docs/engineering/03-information-architecture.md`, sections 2.25; `docs/engineering/02-journeys.md`, section 4.
+
+## Inputs
+
+- **The frames of this order:**
+
+1. **The row “Kush and Egypt”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: E.
+   - The agreed core is taken from: the inscriptions of the kings of Kush; the Egyptian records.
+   - Perspectives, in this order: Academic consensus or debate.
+   - The museum's own words: "the kings of Kush who also ruled Egypt"; the Kushite names of the kings.
+   - Left to those who use them: "black pharaohs"; "Ethiopian dynasty" outside quotation; "Egyptianised" as a judgment.
+
+
+2. **The row “The coming of Christianity and of Islam; the treaty called the baqt; the first Funj king's conversion; the saints of the Nile”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: E and F.
+   - The agreed core is taken from: the texts of each tradition, each with its date and distance from the events.
+   - Perspectives, in this order: Before Islam: Academic consensus or debate; As each tradition tells it. The Islamic era: Sunni sources first; Academic consensus or debate; As each other tradition tells it.
+   - The museum's own words: "is told", "the chronicle says", "the treaty is known from writers of <century>".
+   - Left to those who use them: "myth", "really", "proved"; "Arabisation" as a settled process.
+
+- **Sources, by whose account they carry:** **Kush:** the stela of Piye, Breasted 1906, volume 4, with the number of each paragraph; the stelae in Budge, Annals of Nubian Kings, 1912; the Assyrian records in a free translation, by the number of the text; Herodotus, book 2, and Manetho as others quote him; open studies of the last thirty years, which `books-by-order.md` lists. **Christianity:** `source/john-of-ephesus-1860`, by book and chapter; Procopius; the inscription of Silko; the open reports on Old Dongola and Faras; `source/history-of-the-patriarchs-evetts`; the texts of Griffith 1913 for the voice of the Nubian Church itself. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/kings-of-kush-in-egypt-and-the-coming-of-christianity.json` with the step `{ "name": "kings-of-kush-in-egypt-and-the-coming-of-christianity", "run": "selected", "stage": "library", "list": "kings-of-kush-in-egypt-and-the-coming-of-christianity" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
+
+## Steps
+
+1. Branch `wo/D-54a-kings-of-kush-in-egypt-and-the-coming-of-christianity` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
+2. **Write these pages,** each as “A framed page” says.
+
+   | Record | Kind, `order` | Labels, in this order | Way out |
+   |---|---|---|---|
+   | `event/kings-of-kush-who-ruled-egypt`, “The kings of Kush who ruled Egypt”: the example page of kind E | E, `ancient` | `Academic consensus`; `Academic debate`: the row names no other account, and the engine asks for two labels | `area/north` |
+   | `event/the-coming-of-christianity-to-nubia`, “The coming of Christianity to Nubia” | E, `ancient` | `Academic consensus` or `Academic debate`; `As Coptic tradition tells it`; `As Nubian Christian tradition tells it`: it carries the frame `coming-of-the-faiths` of the slice | `area/north` |
+
+3. **Write this card** in `content/tensions/`, with `by`, `written`, `question`, `agreed`, `open` and `readings`, and name it in the key `x.tensions` of the record on which it stands: the theme prints a card only on a framed page.
+
+   | Card | Readings, by the row of section 5 of the frames | Stands on |
+   |---|---|---|
+   | `the-kings-of-kush-in-egypt.json`, “The kings of Kush in Egypt: a Kushite or an Egyptian story” | the inscriptions of Kush and the Egyptian records stand in `agreed`, each with its date and its writer; the readings are two views of scholars, each under `Academic debate` and with the scholar named | `event/kings-of-kush-who-ruled-egypt` |
+
+4. **What binds each record to this land.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Look at the record that D-04 made, and use its id where it differs from this table; where it is missing, write it by hand: the first has a `start` with “about” and the source of the year, and an edge to `state/kush`; the second has `start` 543 and an edge to `state/nobadia`. A `tie` is a sentence that a source says, and `x.s.tie` names the source.
+5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- No synonym is chosen for the words of a row.
+- The kings are written with the Kushite names; the names in Manetho are further names.
+- What `Academic consensus` says is held by several scholars whom the page names. The debate says on what they differ: the order of Shabaka and Shebitku, and how the kings saw themselves.
+- The missions are told as John of Ephesus tells them, and John belonged to one side of the quarrel between the churches: the page says so.
+- Skin colour is no subject of the museum's voice. What the Egyptian painters drew is told as what they drew.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- the only source for a view of the Nubian Church is an Egyptian writer: then the label is not that of the Nubian Church.
+- two readers give different answers to one of the five questions, twice in a row.
+
+## Done when
+
+| Command | Result |
+|---|---|
+| `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
+| `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
+| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 2 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/kings-of-kush-who-ruled-egypt.md content/en/event/the-coming-of-christianity-to-nubia.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-54a-five.md 10` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 5: Manetho is known only through later writers and is given as such. |
+| `for p in event/kings-of-kush-who-ruled-egypt event/the-coming-of-christianity-to-nubia; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands: run this after the lines |
+| “The proof of a content order” of this folder's README | all rows |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; the accounts that are missing and why; the answers of both readers; the last page read of each source that ends in a judgment or a count.

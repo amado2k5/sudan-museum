@@ -1,0 +1,88 @@
+# D-54b · The coming of Islam to Nubia; the first Funj king; the saints of the Nile
+
+| | |
+|---|---|
+| Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
+| Needs | D-09 |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| Model | Opus; both readers Opus |
+| Size | 3 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
+| Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
+
+## Goal
+
+A visitor reads how Islam came to the Nile valley as the chronicle, the holy families and the scholars each tell it, and sees how far each stands from the events.
+
+## Read
+
+- “A framed page”, “The readings of a tension card”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
+- `docs/engineering/03-information-architecture.md`, sections 2.25; `docs/engineering/02-journeys.md`, section 4.
+
+## Inputs
+
+- **The frame of this order:**
+
+1. **The row “The coming of Christianity and of Islam; the treaty called the baqt; the first Funj king's conversion; the saints of the Nile”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: E and F.
+   - The agreed core is taken from: the texts of each tradition, each with its date and distance from the events.
+   - Perspectives, in this order: Before Islam: Academic consensus or debate; As each tradition tells it. The Islamic era: Sunni sources first; Academic consensus or debate; As each other tradition tells it.
+   - The museum's own words: "is told", "the chronicle says", "the treaty is known from writers of <century>".
+   - Left to those who use them: "myth", "really", "proved"; "Arabisation" as a settled process.
+
+- **Sources, by whose account they carry:** **Core and tradition:** the Funj Chronicle in MacMichael 1922, said to be MacMichael's translation; the book of the saints of the Nile, the Ṭabaqāt of Wad Ḍayf Allāh, in an old free edition or in the parts that MacMichael translates; Bruce 1790 for what was told at Sennar in 1772; the inscription of 1317 in the hall of Dongola; Burckhardt 1819. **Sunni sources:** al-Maqrizi and Ibn Khaldun in free editions, by volume and page. **Scholars:** the open studies that `books-by-order.md` lists. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/the-coming-of-islam-the-funj-and-the-saints-of-the-nile.json` with the step `{ "name": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile", "run": "selected", "stage": "library", "list": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
+
+## Steps
+
+1. Branch `wo/D-54b-the-coming-of-islam-the-funj-and-the-saints-of-the-nile` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
+2. **Write these pages,** each as “A framed page” says.
+
+   | Record | Kind, `order` | Labels, in this order | Way out |
+   |---|---|---|---|
+   | `event/the-coming-of-islam-to-nubia`, “The coming of Islam to Nubia” | F | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; `As Sufi tradition tells it` | `area/north` |
+   | `event/the-conversion-of-the-first-funj-king`, “The conversion of the first Funj king” | F | `As Sunni tradition tells it`; `Academic debate`; `As Funj tradition tells it` | `area/between-the-niles` |
+   | `topic/the-saints-of-the-nile`, “The saints of the Nile” | F | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; `As Sufi tradition tells it`: all three pages carry the frame `coming-of-the-faiths`, whose shared labels stand in the order of the slice's page | `area/between-the-niles` |
+
+3. **Write this card** in `content/tensions/`, with `by`, `written`, `question`, `agreed`, `open` and `readings`, and name it in the key `x.tensions` of the record on which it stands: the theme prints a card only on a framed page.
+
+   | Card | Readings, by the row of section 5 of the frames | Stands on |
+   |---|---|---|
+   | `how-the-funj-became-muslim.json`, “How the Funj became Muslim” | the Funj Chronicle under `As Funj tradition tells it`; `Academic debate` | `event/the-conversion-of-the-first-funj-king` |
+
+4. **What binds each record to this land.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Look at the record that D-04 made, and use its id where it differs from this table; where it is missing, write it by hand: the first has `start` 652 and an edge to Old Dongola; the second has `start` 1504 and an edge to Sennar; the saints have the kind `religion` and edges to the places of the graves that a source names. A `tie` is a sentence that a source says, and `x.s.tie` names the source.
+5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- No synonym is chosen for the words of a row.
+- A wonder is told as the book tells it: “the book of the saints says”. The museum neither confirms nor doubts it.
+- “Arabisation” as a settled process stands in no sentence of the museum.
+- The baqt has its own page: one sentence and the link.
+- No Sufi order is ranked, and no picture shows a prophet or a Companion.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- the book of the saints can be read only in an edition of 1931 or later: read and cite, at most 40 words, and ask when a page would need more.
+- two readers give different answers to one of the five questions, twice in a row.
+
+## Done when
+
+| Command | Result |
+|---|---|
+| `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
+| `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
+| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 3 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-coming-of-islam-to-nubia.md content/en/event/the-conversion-of-the-first-funj-king.md content/en/topic/the-saints-of-the-nile.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-54b-five.md 15` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: the scholar who holds that the Funj king became Muslim for the sake of trade is told with the reasons that the scholar gives, main reason first, and with the answer to them. |
+| `for p in event/the-coming-of-islam-to-nubia event/the-conversion-of-the-first-funj-king topic/the-saints-of-the-nile; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands: run this after the lines |
+| “The proof of a content order” of this folder's README | all rows |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; the accounts that are missing and why; the answers of both readers; the last page read of each source that ends in a judgment or a count.

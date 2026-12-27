@@ -1,0 +1,63 @@
+# D-10 · Ring 1: The first people and the first potters
+
+| | |
+|---|---|
+| Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
+| Needs | D-09 |
+| May run beside | every other order of group B; it shares `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| Model | Opus |
+| Size | estimated: 5 to 15 accounts, from 8 names. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
+| Second reader | no |
+
+## Goal
+
+The page “The first people and the first potters” at `/ring/first-people/` tells this ring in the museum's voice, with its sources, and its best-known people, places, things and events have their accounts. It runs from 50,000 BCE to 3,800 BCE.
+
+## Read
+
+- “A ring”, “A text and its citations”, “How the accounts are shared out”, “Names in these orders” and “The proof of a content order” of this folder's README: they give the shape of everything that this order makes.
+- `docs/engineering/03-information-architecture.md`, sections 2.3 and 2.4.
+- This order's part of `docs/work-orders/accounts.md` and of `docs/work-orders/books-by-order.md`.
+
+## Inputs
+
+- The record `period/first-people` of `schema/periods.json`; every record of this ring in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
+- **Sources, in the order in which they are opened:** the articles that the notes of D-01 name; the open volumes of “Sudan & Nubia”; for Jebel Sahaba the study of its burials that `books-by-order.md` lists. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Example:** `content/en/period/christian-kingdoms.md`, the text of ring 9 in the slice, with its `.cites.json`; for an account `content/en/monument/throne-hall-of-dongola.md`.
+- **Files that this order writes:** `content/en/period/first-people.md` with its `.cites.json`; the accounts, each with its `.cites.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. Nothing under `data/` by hand: “A repair of a record”.
+
+## Steps
+
+1. Branch `wo/D-10-first-people` from `main`. List the records of the ring by class, direction and importance, from `docs/work-orders/accounts.md` and `data/`.
+2. **The text of the ring,** as “A ring”, step 2, says. Its topics, each told only as far as an opened source says it: camps by the river; the wetter Sahara and Wadi Howar when it ran; the first pots; the burials at Jebel Sahaba, and what scholars say of the wounds; cattle; the skull of Singa.
+3. **Names that must have a page:** “Jebel Sahaba”, “Khormusan” Q4499958, “Halfan culture”, “Qadan culture”, “Wadi Howar”, “Sai (island)”, “Singa, Sudan”, “Nabta Playa” Q1535226. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its title and the reason; one row may hold several.
+4. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
+5. Build. Look at `/ring/first-people/` and at the ring in each of the five directions, `/ring/first-people/north/` and the others: the right records, the sentence for an empty panel where there are none, **Round**, **Outward** and **Inward** lead on. Read the page aloud against its sources.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- No year comes from the working spans of the concept. No year of a king is given without “about” when its source has one.
+- The ring's row begins with the year 50,000 before our era, and the engine files no older year by itself. A record that is older, such as the oldest finds of Sai, gets the edge `in_period` to `period/first-people` in `rels` of `schema/record-fixes.json`, with its source.
+- The burials of Jebel Sahaba are told as people who died, with the count and who counted. No picture of remains, and no “first war of mankind” in the museum's voice: a scholar who says so is named.
+- The skull of Singa is a human remain: words, no picture.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- two dates of one site differ by more than a thousand years: both stand, with their methods.
+
+## Done when
+
+| Command | Result |
+|---|---|
+| `python3 -I docs/work-orders/proof.py words 600-900 content/en/period/first-people.md` | 600 to 900; the head, the headings and the citations are not counted |
+| `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/first-people.md` | 10 citations or more, 4 sources or more |
+| `python3 -I docs/work-orders/proof.py accounts D-10`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
+| `python3 -I docs/work-orders/proof.py names D-10`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `test -f dist/ring/first-people/index.html && echo there` | there |
+| “The proof of a content order” of this folder's README | all rows |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; names that are not in the import.
