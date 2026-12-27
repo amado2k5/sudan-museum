@@ -73,7 +73,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
 .coil .here { stroke: var(--link); }
 .coil .rivers { stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .coil .reach { stroke: transparent; stroke-width: 13; pointer-events: stroke; }
-.coil a:hover .told { stroke: var(--link); }
+.coil a:hover .told, .coil a:focus-visible .told { stroke: var(--link); }
 .coil .mark { position: absolute; inset: 0; pointer-events: none; }
 .coil .mark path { stroke: var(--link); stroke-linecap: round; }
 [data-page="turn"] .coil .here, [data-page="place"] .coil .here { stroke: var(--ink); }

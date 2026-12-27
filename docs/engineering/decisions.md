@@ -187,3 +187,6 @@ hold no record, and gives no count (`site/templates/help.ts`).
 
 **To reverse.** Change the row in its file under `schema/` and run the step `base` again. For Volunteer, take the change of
 `site/templates/help.ts` back.
+
+**A ring of the coil with the focus** takes the colour of a link, as under the pointer. With fourteen rings the links
+stand side by side, and the check of the focus ring asks each of them to show the focus (`site/styles/base.css`).
