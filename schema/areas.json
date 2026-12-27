@@ -1,0 +1,10 @@
+{
+ "about": "The five directions of The Confluence, clockwise from the north (docs/engineering/01-concept.md, section 5). The order is one of reading and says nothing about weight. The line between two directions is fixed from the gazetteer with the first import, and so is the chief place from which each one opens, with its source: until then `units` is empty, no chief place is named, and a record states its own direction. `short` is the name inside a sentence; `toward` is the title of its page.",
+ "areas": [
+  {"id": "area/north", "order": 1, "label": "The north", "short": "north", "toward": "Toward the north", "units": [], "note": "Along the Nile and its cataracts, through Nubia."},
+  {"id": "area/east", "order": 2, "label": "The east", "short": "east", "toward": "Toward the east", "units": [], "note": "The Butana, the Red Sea hills, Suakin and the coast."},
+  {"id": "area/between-the-niles", "order": 3, "label": "The land between the Niles", "short": "land between the Niles", "toward": "Toward the land between the Niles", "units": [], "note": "The Gezira and Sennar, between the White Nile and the Blue Nile."},
+  {"id": "area/south", "order": 4, "label": "The south", "short": "south", "toward": "Toward the south", "units": [], "note": "Along the White Nile."},
+  {"id": "area/west", "order": 5, "label": "The west", "short": "west", "toward": "Toward the west", "units": [], "note": "Kordofan, the Nuba Mountains and Darfur."}
+ ]
+}

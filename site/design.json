@@ -70,7 +70,13 @@
     "interface": "Andika",
     "arabic": [
       "Harmattan"
-    ]
+    ],
+    "The sign after the Prophet's name": {
+      "family": "Scheherazade New",
+      "weight": 400,
+      "range": "U+FDFA",
+      "use": "this sign alone, behind Harmattan; no preload"
+    }
   },
   "type": {
     "base": 19,

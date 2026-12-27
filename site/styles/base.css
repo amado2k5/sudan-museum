@@ -1,0 +1,287 @@
+/* The Confluence: one black band, the coil of a tabaq, and panels. docs/engineering/04-design-system.md. */
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--ground); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 1rem; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 var(--s0)/1.65 var(--reading); overflow-wrap: break-word; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3 { font-weight: 700; line-height: 1.2; text-wrap: balance; }
+h2 { font-size: var(--s2); }
+h3 { font-size: var(--s1); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:visited { color: var(--visited); }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+main:focus { outline: none; }
+[lang|="ar"] { font-family: "Harmattan", "Scheherazade New", "Charis SIL", serif; font-size: 1.22em; line-height: 1.4; }
+[lang|="el"], [lang|="grc"] { font-family: "Gentium Plus", "Charis SIL", serif; }
+[lang="cop"], [lang="onw"], [lang$="-Copt"] { font-family: "Noto Sans Coptic", "Charis SIL", serif; }
+mark { background: var(--ground2); color: var(--ink); font-weight: 700; }
+code { font-family: var(--interface); }
+.needs-script { display: none; }
+[data-js] .needs-script { display: block; }
+[data-js] .needs-script[hidden] { display: none; }
+
+/* The museum's own words are set in the interface face; every name keeps the reading face. */
+.meta, .over, .hint, .status, .all, .site-head nav, .site-head form, .find-link, .site-foot, .ring-line, .ways, .care, .when, .citation, label, button, select, input, .order, dt, .m-derived, .m-loc, .tally, .from-here h2, .letters { font-family: var(--interface); }
+.meta, .hint, .m-derived { color: var(--ink2); font-size: var(--s-1); line-height: 1.5; }
+.lede { font-size: var(--s1); line-height: 1.5; }
+
+.skip { position: absolute; left: 8px; top: -6rem; z-index: 3; background: var(--ground); color: var(--ink); padding: var(--p12) var(--p16); }
+.skip:focus { top: 8px; }
+
+/* The black band. */
+.site-head { background: var(--accent); color: var(--on-accent); }
+.bar { max-width: 73rem; margin-inline: auto; padding-inline: 1.25rem; }
+.site-head .bar { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--p24); padding-block: var(--p4); }
+.site-head a { display: inline-flex; align-items: center; min-height: 44px; color: var(--on-accent); text-decoration: none; }
+.site-head :focus-visible { outline-color: var(--focus-on-accent); }
+.site-head .home { font: 700 var(--s1)/1.2 var(--reading); margin-inline-end: auto; }
+.site-head nav { order: 3; width: 100%; }
+.site-head nav ul { display: flex; flex-wrap: wrap; column-gap: var(--p8); }
+.site-head nav a { font-size: var(--s-1); min-width: 44px; }
+.site-head a:hover, .site-head a[aria-current],
+[data-under="ring"] .site-head [href="/ring/"], [data-under="toward"] .site-head [href="/toward/"], [data-under="people"] .site-head [href="/people/"], [data-under="things"] .site-head [href="/things/"], [data-under="language"] .site-head [href="/language/"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .45em; }
+.site-head .home[aria-current] { text-decoration: none; }
+.site-head .find { display: none; }
+.find-link a { padding-inline: var(--p16); }
+
+/* The field. */
+.find label, .two label, .choices label { display: block; font-size: var(--s-1); }
+.pair { display: flex; gap: var(--p8); max-width: 30rem; }
+input, select { min-width: 0; min-height: 48px; padding: 0 var(--p16); font-size: var(--s0); color: var(--ink); background: var(--ground); border: 2px solid var(--rule); border-radius: var(--control); }
+input { width: 100%; }
+select { max-width: 100%; }
+button { flex: none; white-space: nowrap; min-height: 48px; min-width: 48px; padding: 0 var(--p24); font-size: var(--s0); color: var(--on-accent); background: var(--accent); border: 2px solid var(--rule); border-radius: var(--control); cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible { border-radius: var(--control); }
+.hint { display: block; margin-top: var(--p8); }
+
+/* The sheet: the coil, and the text beside it on a wide screen. */
+.sheet { max-width: 73rem; margin-inline: auto; padding: var(--p24) 1.25rem var(--p48); display: grid; gap: var(--p24); grid-template-columns: minmax(0, 1fr); }
+.text { min-width: 0; max-width: 44rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--p32); align-content: start; }
+.text p, .text li, .text dd { max-width: 64ch; }
+.stand { min-width: 0; display: grid; gap: var(--p12); align-content: start; align-items: center; }
+
+/* The coil. */
+.coil { position: relative; width: 200px; aspect-ratio: 1; justify-self: center; }
+.coil svg { display: block; width: 100%; height: 100%; fill: none; }
+.coil path { stroke: var(--rule); }
+.coil .told { stroke: var(--ink); }
+.coil .here { stroke: var(--link); }
+.coil .rivers { stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.coil .reach { stroke: transparent; stroke-width: 13; pointer-events: stroke; }
+.coil a:hover .told { stroke: var(--link); }
+.coil .mark { position: absolute; inset: 0; pointer-events: none; }
+.coil .mark path { stroke: var(--link); stroke-linecap: round; }
+[data-page="turn"] .coil .here, [data-page="place"] .coil .here { stroke: var(--ink); }
+.mark[data-turn="1"], .sign[data-turn="1"] { transform: rotate(72deg); }
+.mark[data-turn="2"], .sign[data-turn="2"] { transform: rotate(144deg); }
+.mark[data-turn="3"], .sign[data-turn="3"] { transform: rotate(216deg); }
+.mark[data-turn="4"], .sign[data-turn="4"] { transform: rotate(288deg); }
+.sign { width: 2rem; height: 2rem; fill: none; flex: none; }
+.sign circle { stroke: var(--ink2); stroke-width: 2; }
+.sign path { stroke: var(--link); stroke-width: 7; }
+.fifths { width: min(100%, 15rem); height: auto; fill: none; stroke: var(--ink2); stroke-width: 3; stroke-linejoin: round; }
+.ring-line { font-size: var(--s-1); line-height: 1.9; }
+.ring-line .held { display: block; }
+
+/* On a phone the coil is large where it is the page, and small beside the ring line of a record. */
+[data-page="names"] .stand, [data-page="letter"] .stand, [data-page="search"] .stand, [data-page="map"] .stand, [data-page="meeting"] .stand, [data-page="about"] .stand, [data-page="lost"] .stand, [data-page="people"] .stand, [data-page="things"] .stand, [data-page="languages"] .stand, [data-page="directions"] .stand, [data-page="source"] .stand, [data-page="holder"] .stand { display: none; }
+
+/* The heading panel, with the names in other scripts along its lower edge. */
+.plate { background: var(--ground2); border-radius: var(--panel); }
+.plate .in { padding: var(--p24); display: grid; gap: var(--p8); }
+.plate h1, .open h1 { font-size: var(--s3); }
+.over { font-size: var(--s-1); color: var(--ink2); }
+.when { font-size: var(--s0); }
+.care { font-size: var(--s0); }
+.text .rim { max-width: none; }
+.rim { display: flex; flex-wrap: wrap; gap: 0 var(--p24); padding: var(--p8) var(--p24); background: var(--accent); color: var(--on-accent); border-radius: 0 0 var(--panel) var(--panel); font-size: var(--s1); line-height: 1.6; }
+.rim a, .rim a:visited { color: var(--on-accent); }
+.rim :focus-visible { outline-color: var(--focus-on-accent); }
+.open { display: grid; gap: var(--p16); }
+.open h1 { font-size: var(--s5); }
+
+/* "From here": two lines that run side by side, each in one of the two colours. */
+.from-here h2 { font-size: var(--s-1); font-weight: 400; color: var(--ink2); }
+.from-here p { font-family: var(--interface); }
+.half { display: block; padding: var(--p8) 0; font-size: var(--s0); line-height: 1.5; }
+.half a { font-family: var(--reading); }
+.half.one { color: var(--dye-orange); border-bottom: 5px solid var(--dye-orange); }
+.half.two { color: var(--dye-green); border-bottom: 5px solid var(--dye-green); }
+.half a, .half a:visited { color: inherit; }
+
+.block { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--p16); }
+.block > h2 { padding-top: var(--p8); }
+.prose, .prose > section { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--p16); }
+.prose h2, .prose h3 { margin-top: var(--p16); }
+.prose ul { list-style: disc; padding-inline-start: 1.2em; }
+.prose ul.rows, .prose ul.short { list-style: none; padding-inline-start: 0; }
+.first:empty { display: none; }
+.first { display: grid; gap: var(--p12); }
+.m-cite { font-family: var(--interface); font-size: .72em; line-height: 1; vertical-align: super; margin-inline-start: .15em; }
+.m-cite a { padding: 0 .16em; text-decoration: none; }
+.m-cite a:focus-visible { position: relative; z-index: 1; background: var(--ground); }
+.m-written { color: var(--ink2); font-family: var(--interface); font-size: var(--s-1); }
+
+/* A row begins with a small arc: the mark of a ring. */
+.rows { display: grid; gap: var(--p16); }
+.rows > li { position: relative; padding-inline-start: 1.7rem; }
+.rows > li::before { content: ""; position: absolute; inset-inline-start: 0; top: .45rem; width: 1rem; height: 1rem; border: 4px solid; border-color: var(--rule) transparent transparent var(--rule); border-radius: 50%; }
+.name { font-size: var(--s0); line-height: 1.45; }
+.name a { font-weight: 700; }
+.also { font-weight: 400; }
+.desc { font-size: var(--s0); line-height: 1.5; }
+.rows .desc, .ring-list .desc { font-size: .92rem; }
+.short { display: grid; gap: var(--p4); }
+.short li { font-size: .95rem; }
+.short a, .all a, .turns a { display: inline-block; padding-block: 6px; }
+.short.wide { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: var(--p4) var(--p24); }
+.all { font-size: var(--s-1); }
+.turns { display: grid; gap: var(--p4); counter-reset: n; }
+.turns li { counter-increment: n; display: flex; gap: var(--p8); align-items: baseline; }
+.turns li::before { content: counter(n); font-family: var(--interface); color: var(--ink2); min-width: 1.4rem; }
+
+/* The rings, one below the other: the line at the left grows as the rings of the coil do. */
+.ring-list { display: grid; gap: 0; }
+.ring-list > li { padding: var(--p12) 0 var(--p12) var(--p16); border-inline-start: 2px solid var(--rule); display: grid; gap: var(--p4); }
+.ring-list > li:nth-child(n+3) { border-inline-start-width: 3px; }
+.ring-list > li:nth-child(n+6) { border-inline-start-width: 4px; }
+.ring-list > li:nth-child(n+9) { border-inline-start-width: 5px; }
+.ring-list > li:nth-child(n+12) { border-inline-start-width: 6px; }
+.ring-list > li:not(.told) { color: var(--ink2); }
+.ring-list > li.told { border-inline-start-color: var(--link); }
+.ring-list > .told > .name { font-size: var(--s1); }
+.ring-list.small > li { padding-block: var(--p8); }
+.ring-list .rows { margin-top: var(--p12); }
+
+/* Five panels of one size, clockwise from the north. */
+.five { display: grid; gap: var(--p12); grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+.five > li { background: var(--ground2); border-radius: var(--panel); padding: var(--p16); display: grid; gap: var(--p8); align-content: start; }
+.five h3, .five .name { font-size: var(--s1); }
+.five .desc { font-size: .92rem; }
+.land { display: grid; justify-items: center; }
+
+.facts { display: grid; gap: var(--p8); }
+.facts > div { display: grid; gap: 0 var(--p16); }
+.facts dt { color: var(--ink2); font-size: var(--s-1); }
+.facts dd { font-family: var(--reading); line-height: 1.5; }
+.names { display: grid; gap: var(--p8); }
+.where { width: 13.5rem; height: auto; background: var(--ground); border: 2px solid var(--rule); border-radius: var(--figure); }
+.where path { fill: none; stroke: var(--rule); stroke-width: .6; }
+.where text { font: 13px var(--interface); fill: var(--ink2); }
+.where circle { fill: var(--link); }
+
+/* The labelled accounts: panels of one type and one size. */
+.account, .card { background: var(--ground2); border-radius: var(--panel); padding: var(--p24); display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--p12); }
+.card h2 { padding-top: 0; }
+.card h3 { margin-top: var(--p8); }
+.under { font-size: var(--s-1); }
+.readings { display: grid; gap: var(--p16); }
+.readings dt { font-weight: 700; font-size: var(--s0); }
+
+.sources { display: grid; gap: var(--p8); counter-reset: s; }
+.sources li { counter-increment: s; position: relative; padding-inline-start: 2.2rem; font-size: .92rem; line-height: 1.5; }
+.sources li::before { content: counter(s); position: absolute; inset-inline-start: 0; font-family: var(--interface); color: var(--ink2); }
+.sources li:target { background: var(--ground2); }
+.citation { font-size: var(--s-1); line-height: 1.6; }
+
+/* The ways on. */
+.ways ul { display: grid; gap: var(--p12); }
+.ways a { display: inline-flex; align-items: center; gap: var(--p12); min-height: 48px; padding: var(--p8) var(--p24); border: 2px solid var(--rule); border-radius: 28px; color: var(--link); text-decoration: none; font-size: .95rem; line-height: 1.35; }
+.ways a:hover { text-decoration: underline; }
+.ways a:focus-visible { border-radius: 28px; }
+.ways p { font-size: .95rem; color: var(--ink2); }
+.move-sign { flex: none; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+
+.letters ul { display: flex; flex-wrap: wrap; gap: var(--p8) var(--p16); }
+.letters a { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; border: 2px solid var(--rule); border-radius: var(--control); text-decoration: none; }
+.letters a[aria-current] { border-color: var(--link); border-width: 4px; font-weight: 700; }
+.letters a:focus-visible { border-radius: var(--control); }
+
+/* The parts that a script fills keep their room, so that nothing moves when the answer comes. */
+[data-asked] #find { min-height: 16rem; }
+[data-asked]:not([data-answered]) #az, [data-asked]:not([data-answered]) .ways { visibility: hidden; }
+[data-asked][data-broken] #find, [data-asked][data-empty] #find { min-height: 0; }
+.answers { display: grid; gap: var(--p16); margin-top: var(--p16); }
+[data-js] .answers.needs-script:not([hidden]) { display: grid; }
+.status:empty { display: none; }
+.steps { display: grid; gap: var(--p12); padding-block: var(--p12); border-top: 2px solid var(--rule); }
+.steps li { padding-inline-start: var(--p16); border-inline-start: 4px solid var(--link); }
+.choices { display: flex; flex-wrap: wrap; gap: var(--p12) var(--p24); margin-bottom: var(--p16); }
+.choices p { min-width: 0; }
+.board { display: grid; gap: var(--p12); }
+[data-broken] .moves { visibility: hidden; }
+#map .status { min-height: 3.3em; }
+.board svg { display: block; width: 100%; aspect-ratio: 9 / 8; max-height: 40rem; outline: 2px solid var(--rule); border-radius: var(--figure); }
+.board .net path { stroke: var(--rule); stroke-width: 1px; vector-effect: non-scaling-stroke; opacity: .6; }
+.board .net text { font-family: var(--interface); fill: var(--ink2); }
+.board .dots circle { fill: var(--link); }
+.board a rect { fill: transparent; }
+.board .dots path { fill: none; stroke: var(--link); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+.board a text { font-family: var(--reading); font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--ground); stroke-width: 4px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.board a:hover text { text-decoration: underline; }
+.moves { display: flex; flex-wrap: wrap; gap: var(--p8); }
+.moves button { padding: 0; }
+[data-js] .two.needs-script { display: grid; gap: var(--p16); }
+
+.site-foot { background: var(--ground2); font-size: var(--s-1); }
+.site-foot .bar { padding-block: var(--p24); display: grid; gap: var(--p12); justify-items: start; }
+.site-foot ul { display: flex; flex-wrap: wrap; gap: 0 var(--p24); }
+.site-foot a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+.switch { font-size: var(--s-1); }
+
+/* A record on a phone: the small coil beside the ring line. */
+@media (max-width: 1023.98px) {
+  [data-page="place"] .stand, [data-page="monument"] .stand, [data-page="person"] .stand, [data-page="state"] .stand, [data-page="event"] .stand, [data-page="accounts"] .stand, [data-page="object"] .stand, [data-page="work"] .stand, [data-page="language"] .stand, [data-page="topic"] .stand, [data-page="group"] .stand, [data-page="route"] .stand, [data-page="list"] .stand { grid-template-columns: 5rem minmax(0, 1fr); gap: var(--p16); }
+  [data-page="place"] .coil, [data-page="monument"] .coil, [data-page="person"] .coil, [data-page="state"] .coil, [data-page="event"] .coil, [data-page="accounts"] .coil, [data-page="object"] .coil, [data-page="work"] .coil, [data-page="language"] .coil, [data-page="topic"] .coil, [data-page="group"] .coil, [data-page="route"] .coil, [data-page="list"] .coil { width: 5rem; }
+  /* The home page: the name, the sentence and the field first, then the coil, then the rings. */
+  [data-page="home"] .sheet, [data-page="home"] .text { display: flex; flex-direction: column; gap: var(--p32); }
+  [data-page="home"] .text { display: contents; }
+  [data-page="home"] .open { order: -1; }
+  [data-page="home"] .stand { align-self: center; }
+}
+@media (min-width: 640px) {
+  .half { display: inline-block; vertical-align: top; }
+  .from-here p:first-of-type { display: grid; grid-template-columns: auto minmax(0, 1fr); }
+  .half.one { padding-inline-end: var(--p24); }
+  .facts > div { grid-template-columns: 11rem minmax(0, 1fr); }
+  .plate h1 { font-size: var(--s4); }
+}
+/* A phone on its side: the coil at the left, the text beside it, and the band in one line. */
+@media (max-height: 480px) and (min-width: 640px) and (max-width: 1023.98px) {
+  .site-head .bar { flex-wrap: nowrap; }
+  .site-head .home { white-space: nowrap; margin-inline-end: 0; }
+  .site-head nav { order: 0; width: auto; margin-inline-end: auto; }
+  [data-page="home"] .text { display: grid; }
+  .sheet { padding-top: var(--p12); }
+  body[data-page] .sheet { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--p24); }
+  body[data-page] .stand { display: grid; grid-template-columns: minmax(0, 1fr); align-self: start; }
+  body[data-page] .coil { width: 240px; }
+}
+@media (min-width: 1024px) {
+  .site-head .bar { flex-wrap: nowrap; }
+  .site-head .home { margin-inline-end: 0; white-space: nowrap; }
+  .site-head nav { order: 0; width: auto; margin-inline-end: auto; }
+  .site-head nav ul { flex-wrap: nowrap; column-gap: var(--p16); }
+  .site-head .find { display: flex; align-items: center; gap: var(--p8); }
+  .site-head .find label { white-space: nowrap; }
+  .site-head .pair { width: 15rem; }
+  .site-head input, .site-head button { min-height: 44px; }
+  .site-head button { border-color: var(--on-accent); padding-inline: var(--p16); }
+  .find-link { display: none; }
+  .sheet { grid-template-columns: minmax(14rem, 22rem) minmax(0, 44rem); gap: var(--p48); padding-top: var(--p32); }
+  .sheet > .stand, body[data-page] .stand { display: grid; }
+  .coil { width: 100%; justify-self: start; }
+  .ring-line { max-width: 22rem; }
+  [data-page="home"] .stand, [data-page="rings"] .stand, [data-page="ring"] .stand, [data-page="turn"] .stand, [data-page="direction"] .stand { position: sticky; top: var(--p24); align-self: start; }
+}
+/* Between 1024 and 1200 px the band has no room for the field beside the five words: "Find" stands as a link. */
+@media (min-width: 1024px) and (max-width: 1239.98px) {
+  .site-head .find { display: none; }
+  .find-link { display: block; }
+}
+/* The field of the home page stands in the page. */
+[data-page="home"] .site-head .find, [data-page="home"] .site-head .find-link { visibility: hidden; }
+@media (min-width: 1920px) { :focus-visible { outline-width: 5px; } }
+@media (forced-colors: active) { .coil path, .sign path, .sign circle { stroke: CanvasText; } .coil .here, .mark path { stroke: Highlight; } }
+@media print { .site-head form, .site-foot button, .stand, .ways { display: none; } }

@@ -1,0 +1,9 @@
+{
+ "about": "The kinds that this museum adds to the engine's: the units of government of Sudan.",
+ "kinds": {
+  "place": {
+   "state-of-sudan": ["state of Sudan", "states of Sudan"],
+   "locality": ["locality", "localities"]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "about": "The spellings that count as one in the names of this land (docs/engineering/03-information-architecture.md, section 2.29): the forms of alif and hamza, ta marbuta and ha, alif maqsura and ya; the letters of the living languages and of the scholars beside plain ones; and the English spellings of one name, so that Dongola and Dunqula, or Makuria and Makouria, sound alike. The engine leaves out accents, vowel marks and the signs for ayn and hamza by itself. The list grows from the names in the data.",
+ "folds": [
+  ["ا", "أ", "إ", "آ", "ٱ"],
+  ["ء", ""],
+  ["ؤ", "و"],
+  ["ئ", "ي", "ى"],
+  ["ة", "ه"],
+  ["ꜥ", "a"],
+  ["ꜣ", "a"],
+  ["ŋ", "ng"],
+  ["ɛ", "e"],
+  ["ɔ", "o"],
+  ["ɣ", "gh"],
+  ["kh", "x"],
+  ["sh", "ch"],
+  ["gh"],
+  ["dh", "d"],
+  ["th", "t"],
+  ["g", "j", "q", "k", "c"],
+  ["z", "s"],
+  ["a", "e", "i", "o", "u", "y", "w", ""],
+  ["h$", ""]
+ ],
+ "article": {"word": "ال", "after": "وبك"},
+ "words": ["en", "ar"]
+}

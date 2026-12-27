@@ -1,0 +1,12 @@
+{
+ "about": "The units of government. The thin slice names one state, from Wikidata; the others, and the localities, follow with the first import of places.",
+ "unit_key": "unit",
+ "levels": [
+  {"kind": "country", "rank": 5},
+  {"kind": "state-of-sudan", "rank": 4, "words": ["State"]},
+  {"kind": "locality", "rank": 3, "words": ["Locality"]}
+ ],
+ "units": [
+  {"unit": "northern", "kind": "state-of-sudan", "name": "Northern State"}
+ ]
+}

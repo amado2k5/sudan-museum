@@ -1,0 +1,30 @@
+{
+ "about": "The rings of The Confluence. The coil has fourteen rings (docs/engineering/01-concept.md, section 4); their names stand in schema/rings.json. A ring is written here when two sources give its first and its last year. The thin slice has one, the ninth.",
+ "first_sure_year": 1821,
+ "first_dated_year": 543,
+ "chapters": [
+  {
+   "n": 9,
+   "id": "period/christian-kingdoms",
+   "label": "The Christian kingdoms: Nobadia, Makuria, Alwa",
+   "long": "Three kingdoms along the Nile, from the baptism of the king of Nobadia to the end of Soba, the seat of Alwa.",
+   "start": 543,
+   "end": 1500,
+   "src": {
+    "start": {
+     "wikidata": "Q568523",
+     "label": "Nobatia",
+     "note": "The article Nobatia of the English Wikipedia, in its revision 1374818235, says that the kingdom became Christian in 543."
+    },
+    "end": {
+     "wikidata": "Q449639",
+     "label": "Alodia",
+     "note": "The article Alodia of the English Wikipedia, in its revision 1389442622, says that Soba had fallen by around 1500; Wikidata has about 1504."
+    }
+   }
+  }
+ ],
+ "words": [
+  ["christian nubia|makuria|nobadia|nobatia|alodia|alwa", "period/christian-kingdoms"]
+ ]
+}

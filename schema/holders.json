@@ -1,0 +1,6 @@
+{
+ "about": "The holders of the thin slice.",
+ "holders": [
+  {"id": "holder/museum-of-islamic-art-cairo", "label": "Museum of Islamic Art, Cairo", "short": "Museum of Islamic Art", "city": "Cairo", "country": "Egypt", "geo": [30.044722, 31.252778], "wikidata": "Q3330629", "url": "https://www.wikidata.org/wiki/Q3330629", "source": "source/wikidata"}
+ ]
+}

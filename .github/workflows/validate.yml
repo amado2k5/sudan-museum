@@ -1,0 +1,10 @@
+name: Validate
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    uses: amado2k5/museum-engine/.github/workflows/validate.yml@ade875f128e8906d51a3b7516af2b394cb886712

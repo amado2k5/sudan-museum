@@ -1,0 +1,107 @@
+{
+ "about": "Written by \"museum check:launch\": how many records have a page, an account of their own and an open picture, by class, by importance and by chapter, with the length of the account of each chapter.",
+ "classes": {
+  "area": {
+   "records": 5,
+   "pages": 5,
+   "accounts": 0,
+   "pictures": 0
+  },
+  "event": {
+   "records": 3,
+   "pages": 3,
+   "accounts": 0,
+   "pictures": 0
+  },
+  "holder": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 0,
+   "pictures": 0
+  },
+  "monument": {
+   "records": 5,
+   "pages": 5,
+   "accounts": 2,
+   "pictures": 0
+  },
+  "object": {
+   "records": 3,
+   "pages": 3,
+   "accounts": 3,
+   "pictures": 0
+  },
+  "period": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 1,
+   "pictures": 0
+  },
+  "person": {
+   "records": 7,
+   "pages": 7,
+   "accounts": 0,
+   "pictures": 0
+  },
+  "place": {
+   "records": 5,
+   "pages": 5,
+   "accounts": 1,
+   "pictures": 0
+  },
+  "state": {
+   "records": 3,
+   "pages": 3,
+   "accounts": 1,
+   "pictures": 0
+  },
+  "story": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 1,
+   "pictures": 0
+  },
+  "topic": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 1,
+   "pictures": 0
+  },
+  "work": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 0,
+   "pictures": 0
+  }
+ },
+ "importance": {
+  "1": {
+   "records": 4,
+   "pages": 4,
+   "accounts": 4,
+   "pictures": 0
+  },
+  "2": {
+   "records": 23,
+   "pages": 23,
+   "accounts": 4,
+   "pictures": 0
+  },
+  "3": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 0,
+   "pictures": 0
+  }
+ },
+ "chapters": {
+  "period/christian-kingdoms": {
+   "records": 26,
+   "pages": 26,
+   "accounts": 8,
+   "pictures": 0,
+   "words": 337,
+   "citations": 22
+  }
+ }
+}

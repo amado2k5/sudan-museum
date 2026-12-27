@@ -1,0 +1,174 @@
+{
+ "about": "The faces of The Confluence, as the packages @fontsource/charis-sil, @fontsource/andika, @fontsource/harmattan, @fontsource/noto-sans-coptic and @fontsource/gentium-plus (each version 6.0.0, SIL Open Font License 1.1) give them: one file for each subset, weight and style. The files stand in site/fonts/src/ with the licence of each face and are not served. From the latin-ext files the signs were taken out that the latin file of the same face holds, so that each sign stands in one file; `museum fonts:subset` cuts them to the characters of the pages. Scheherazade New (@fontsource/scheherazade-new, version 6.0.0, the same licence) gives one sign alone, U+FDFA after the Prophet's name, which Harmattan does not hold.",
+ "faces": [
+  {
+   "family": "Charis SIL",
+   "file": "charis-sil-latin-400-italic.woff2",
+   "weight": "400",
+   "style": "italic",
+   "subsets": [
+    "latin"
+   ],
+   "licence": "OFL-charis-sil.txt"
+  },
+  {
+   "family": "Charis SIL",
+   "file": "charis-sil-latin-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "latin"
+   ],
+   "licence": "OFL-charis-sil.txt",
+   "fallback": [
+    "Georgia",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf"
+   ]
+  },
+  {
+   "family": "Charis SIL",
+   "file": "charis-sil-latin-700-normal.woff2",
+   "weight": "700",
+   "style": "normal",
+   "subsets": [
+    "latin"
+   ],
+   "licence": "OFL-charis-sil.txt"
+  },
+  {
+   "family": "Charis SIL",
+   "file": "charis-sil-latin-ext-400-italic.woff2",
+   "weight": "400",
+   "style": "italic",
+   "subsets": [
+    "latin-ext"
+   ],
+   "licence": "OFL-charis-sil.txt"
+  },
+  {
+   "family": "Charis SIL",
+   "file": "charis-sil-latin-ext-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "latin-ext"
+   ],
+   "licence": "OFL-charis-sil.txt"
+  },
+  {
+   "family": "Charis SIL",
+   "file": "charis-sil-latin-ext-700-normal.woff2",
+   "weight": "700",
+   "style": "normal",
+   "subsets": [
+    "latin-ext"
+   ],
+   "licence": "OFL-charis-sil.txt"
+  },
+  {
+   "family": "Andika",
+   "file": "andika-latin-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "latin"
+   ],
+   "licence": "OFL-andika.txt",
+   "fallback": [
+    "Verdana",
+    "/System/Library/Fonts/Supplemental/Verdana.ttf"
+   ]
+  },
+  {
+   "family": "Andika",
+   "file": "andika-latin-700-normal.woff2",
+   "weight": "700",
+   "style": "normal",
+   "subsets": [
+    "latin"
+   ],
+   "licence": "OFL-andika.txt"
+  },
+  {
+   "family": "Andika",
+   "file": "andika-latin-ext-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "latin-ext"
+   ],
+   "licence": "OFL-andika.txt"
+  },
+  {
+   "family": "Andika",
+   "file": "andika-latin-ext-700-normal.woff2",
+   "weight": "700",
+   "style": "normal",
+   "subsets": [
+    "latin-ext"
+   ],
+   "licence": "OFL-andika.txt"
+  },
+  {
+   "family": "Harmattan",
+   "file": "harmattan-arabic-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "arab"
+   ],
+   "licence": "OFL-harmattan.txt"
+  },
+  {
+   "family": "Harmattan",
+   "file": "harmattan-arabic-700-normal.woff2",
+   "weight": "700",
+   "style": "normal",
+   "subsets": [
+    "arab"
+   ],
+   "licence": "OFL-harmattan.txt"
+  },
+  {
+   "family": "Noto Sans Coptic",
+   "file": "noto-sans-coptic-coptic-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "copt"
+   ],
+   "licence": "OFL-noto-sans-coptic.txt"
+  },
+  {
+   "family": "Gentium Plus",
+   "file": "gentium-plus-greek-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "grek"
+   ],
+   "licence": "OFL-gentium-plus.txt"
+  },
+  {
+   "family": "Gentium Plus",
+   "file": "gentium-plus-greek-700-normal.woff2",
+   "weight": "700",
+   "style": "normal",
+   "subsets": [
+    "grek"
+   ],
+   "licence": "OFL-gentium-plus.txt"
+  },
+  {
+   "family": "Scheherazade New",
+   "file": "scheherazade-new-sign-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "arab"
+   ],
+   "covers": "ﷺ",
+   "licence": "OFL-scheherazade-new.txt"
+  }
+ ]
+}

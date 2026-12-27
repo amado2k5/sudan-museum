@@ -1,0 +1,32 @@
+{
+ "about": "The Confluence, the museum of Sudan in the family of islam.museum. This is the thin slice: Old Dongola and the kingdom of Makuria.",
+ "country": {"slug": "sudan", "name": "Sudan", "wikidata": "Q1049", "iso": "SD"},
+ "engine": {
+  "ref": "ade875f128e8906d51a3b7516af2b394cb886712",
+  "sha": "ade875f128e8906d51a3b7516af2b394cb886712"
+ },
+ "lang": "en",
+ "title": "The Confluence",
+ "short_title": "The Confluence",
+ "tagline": "The history of Sudan, ring by ring and in five directions.",
+ "themes": {"dark": "River night", "light": "Straw"},
+ "scripts": [
+  {"id": "arab", "lang": "ar", "font": "Harmattan"},
+  {"id": "copt", "lang": "onw", "font": "Noto Sans Coptic"},
+  {"id": "grek", "lang": "grc", "font": "Gentium Plus"}
+ ],
+ "map": {
+  "frame": [21.5, 8.5, 39, 23.5],
+  "outside": ["place/qasr-ibrim"],
+  "known": {
+   "north_of": ["place/dongola", "place/old-dongola"],
+   "east_of": ["place/old-dongola", "place/dongola"]
+  }
+ },
+ "floors": {
+  "connections": 2, "same_point": 3, "chapter_words": 300, "chapter_citations": 5, "chapter_pages": 20,
+  "cornerstone_accounts": 1, "major_accounts": 0.5, "stories": 20, "guides": 50, "start_people": 40,
+  "typed_queries": 12, "min_nodes": 15000, "min_pages": 60, "max_writes": 2000
+ },
+ "budgets": {"scripts": 60000, "fonts": 256000}
+}

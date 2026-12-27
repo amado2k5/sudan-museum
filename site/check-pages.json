@@ -1,0 +1,139 @@
+{
+ "about": "One address of every page family of The Confluence, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, sections 2 and 2.0.1).",
+ "families": {
+  "home": "/",
+  "rings": "/ring/",
+  "ring": "/ring/christian-kingdoms/",
+  "turn": "/ring/christian-kingdoms/north/",
+  "directions": "/toward/",
+  "direction": "/toward/north/",
+  "people": "/people/",
+  "things": "/things/",
+  "languages": "/language/",
+  "language": "/language/old-nubian/",
+  "place": "/place/old-dongola/",
+  "accounts": "/event/baqt-and-church-of-old-dongola/",
+  "monument": "/monument/throne-hall-of-dongola/",
+  "person": "/person/georgios-i/",
+  "state": "/state/makuria/",
+  "event": "/event/siege-of-dongola/",
+  "object": "/object/letter-to-the-king-of-dongola/",
+  "work": "/work/history-of-the-patriarchs-of-alexandria/",
+  "holder": "/holder/museum-of-islamic-art-cairo/",
+  "source": "/source/wikidata/",
+  "story": "/story/one-hall-two-uses/",
+  "list": "/source/wikidata/records/",
+  "names": "/by-name/",
+  "letter": "/by-name/place/o/",
+  "search": "/search/",
+  "map": "/map/",
+  "meeting": "/meeting/",
+  "about": "/about/",
+  "method": "/about/method/"
+ },
+ "also": [
+  "/ring/christian-kingdoms/east/",
+  "/toward/west/",
+  "/by-name/place/",
+  "/by-name/group/",
+  "/person/zacharias-iii/",
+  "/about/names/",
+  "/about/privacy/"
+ ],
+ "scripted": [
+  {
+   "fills": "find",
+   "page": "/search/#q=Dongola",
+   "service": "search",
+   "ready": "[data-answered]",
+   "region": "#find",
+   "empty": "/search/#q=zzzz+qqqq"
+  },
+  {
+   "fills": "find-texts",
+   "page": "/search/#q=throne+hall",
+   "service": "texts",
+   "ready": "[data-answered]",
+   "region": "#find-texts",
+   "empty": "/search/#q=zzzz+qqqq"
+  },
+  {
+   "fills": "map",
+   "page": "/map/#direction-north",
+   "service": "search",
+   "ready": "[data-map-ready]",
+   "region": "#map",
+   "empty": "/map/#direction-east"
+  },
+  {
+   "fills": "meeting",
+   "page": "/meeting/?from=place/old-dongola&to=person/georgios-i",
+   "service": "graph",
+   "ready": "[data-meeting-ready]",
+   "region": "#meeting",
+   "reply": {
+    "answer": {
+     "from": {
+      "id": "place/old-dongola",
+      "cls": "place",
+      "label": "Old Dongola"
+     },
+     "to": {
+      "id": "person/georgios-i",
+      "cls": "person",
+      "label": "Georgios I"
+     },
+     "found": true,
+     "length": 1,
+     "paths": [
+      {
+       "length": 1,
+       "nodes": [
+        {
+         "id": "place/old-dongola",
+         "cls": "place",
+         "label": "Old Dongola"
+        },
+        {
+         "id": "person/georgios-i",
+         "cls": "person",
+         "label": "Georgios I"
+        }
+       ],
+       "steps": [
+        {
+         "predicate": "born_in",
+         "a": "person/georgios-i",
+         "b": "place/old-dongola",
+         "forward": false
+        }
+       ]
+      }
+     ],
+     "limits": {
+      "steps": 6,
+      "paths": 5
+     }
+    },
+    "empty": {
+     "from": {
+      "id": "place/old-dongola",
+      "cls": "place",
+      "label": "Old Dongola"
+     },
+     "to": {
+      "id": "person/georgios-i",
+      "cls": "person",
+      "label": "Georgios I"
+     },
+     "found": false,
+     "paths": [],
+     "limits": {
+      "steps": 6,
+      "paths": 5
+     }
+    }
+   }
+  }
+ ]
+}

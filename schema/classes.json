@@ -1,0 +1,12 @@
+{
+ "about": "The museum's own words for the classes (docs/engineering/03-information-architecture.md, section 1). What a class means is the engine's.",
+ "classes": {
+  "period": {"label": "ring", "plural": "rings"},
+  "area": {"label": "direction", "plural": "directions"},
+  "place": {"label": "place", "plural": "places"},
+  "monument": {"label": "monument or site", "plural": "monuments and sites"},
+  "holder": {"label": "museum or library", "plural": "museums and libraries"},
+  "topic": {"label": "subject", "plural": "subjects"},
+  "story": {"label": "small coil", "plural": "small coils"}
+ }
+}
