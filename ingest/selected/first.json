@@ -1739,7 +1739,7 @@
      "s": 0
     }
    ],
-   "desc": "The agreement between the rulers of Egypt and the Christian kingdom of Makuria after the siege of 652, as each tradition and as scholars tell it.",
+   "desc": "The agreement between the governor of Egypt and the Nubians after the siege of Dongola in 652, as each tradition and as scholars tell it. With which Nubian king it was first made is disputed.",
    "start": {
     "y": 652,
     "s": 1
@@ -1762,20 +1762,6 @@
     [
      "occurred_at",
      "place/old-dongola",
-     {
-      "s": 1
-     }
-    ],
-    [
-     "had_participant",
-     "state/makuria",
-     {
-      "s": 0
-     }
-    ],
-    [
-     "had_participant",
-     "person/qalidurut",
      {
       "s": 1
      }
