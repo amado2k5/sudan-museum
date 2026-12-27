@@ -35,8 +35,12 @@ code { font-family: var(--interface); }
 .site-head .bar { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--p24); padding-block: var(--p4); }
 .site-head a { display: inline-flex; align-items: center; min-height: 44px; color: var(--on-accent); text-decoration: none; }
 .site-head :focus-visible { outline-color: var(--focus-on-accent); }
-.site-head .home { font: 700 var(--s1)/1.2 var(--reading); margin-inline-end: auto; }
-.site-head nav { order: 3; width: 100%; }
+.site-head .home { font: 700 var(--s1)/1.2 var(--reading); margin-inline-end: auto; gap: var(--p8); }
+.emblem { flex: none; display: block; }
+/* A small phone: the name and "Find" stay on one line. */
+@media (max-width: 379.98px) { .site-head .home { font-size: var(--s0); } .site-head .home .emblem { width: 28px; height: 28px; } }
+/* The five words, and at the end of the same line the three ways to help. */
+.navs { order: 3; width: 100%; display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: var(--p24); }
 .site-head nav ul { display: flex; flex-wrap: wrap; column-gap: var(--p8); }
 .site-head nav a { font-size: var(--s-1); min-width: 44px; }
 .site-head a:hover, .site-head a[aria-current],
@@ -98,6 +102,11 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
 .rim { display: flex; flex-wrap: wrap; gap: 0 var(--p24); padding: var(--p8) var(--p24); background: var(--accent); color: var(--on-accent); border-radius: 0 0 var(--panel) var(--panel); font-size: var(--s1); line-height: 1.6; }
 .rim a, .rim a:visited { color: var(--on-accent); }
 .rim :focus-visible { outline-color: var(--focus-on-accent); }
+/* The emblem of the three pages on the museum itself. */
+.with-emblem { display: grid; grid-template-columns: minmax(0, 1fr); }
+.with-emblem .emblem { width: 6rem; height: 6rem; margin: var(--p24) var(--p24) 0; }
+@media (min-width: 640px) { .with-emblem { grid-template-columns: minmax(0, 1fr) auto; align-items: center; } .with-emblem .emblem { order: 2; margin: var(--p24) var(--p24) var(--p24) 0; } }
+@media (min-width: 1280px) { .with-emblem .emblem { width: 9rem; height: 9rem; } }
 .open { display: grid; gap: var(--p16); }
 .open h1 { font-size: var(--s5); }
 
@@ -227,6 +236,7 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
 .site-foot { background: var(--ground2); font-size: var(--s-1); }
 .site-foot .bar { padding-block: var(--p24); display: grid; gap: var(--p12); justify-items: start; }
 .site-foot ul { display: flex; flex-wrap: wrap; gap: 0 var(--p24); }
+.site-foot .mark a { gap: var(--p12); font: 700 var(--s1)/1.2 var(--reading); }
 .site-foot a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 .switch { font-size: var(--s-1); }
 
@@ -249,19 +259,29 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
 }
 /* A phone on its side: the coil at the left, the text beside it, and the band in one line. */
 @media (max-height: 480px) and (min-width: 640px) and (max-width: 1023.98px) {
-  .site-head .bar { flex-wrap: nowrap; }
-  .site-head .home { white-space: nowrap; margin-inline-end: 0; }
-  .site-head nav { order: 0; width: auto; margin-inline-end: auto; }
+  .site-head .bar { flex-wrap: nowrap; column-gap: var(--p12); }
+  .site-head .home { white-space: nowrap; margin-inline-end: 0; font-size: var(--s0); }
+  .site-head .home .emblem { width: 28px; height: 28px; }
+  .navs { order: 0; width: auto; flex: 1; flex-wrap: nowrap; column-gap: var(--p12); }
+  .site-head nav ul { flex-wrap: nowrap; }
+  .find-link a { padding-inline: 0; min-width: 44px; justify-content: center; }
   [data-page="home"] .text { display: grid; }
   .sheet { padding-top: var(--p12); }
   body[data-page] .sheet { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--p24); }
   body[data-page] .stand { display: grid; grid-template-columns: minmax(0, 1fr); align-self: start; }
   body[data-page] .coil { width: 240px; }
 }
+/* The narrowest of them: the line keeps every word, with less room between them. */
+@media (max-height: 480px) and (min-width: 640px) and (max-width: 839.98px) {
+  .site-head .bar { padding-inline: 8px; }
+  .site-head .home { font-size: .9rem; }
+  .site-head nav a, .find-link a { font-size: .79rem; }
+  .site-head nav ul { column-gap: 6px; }
+}
 @media (min-width: 1024px) {
   .site-head .bar { flex-wrap: nowrap; }
   .site-head .home { margin-inline-end: 0; white-space: nowrap; }
-  .site-head nav { order: 0; width: auto; margin-inline-end: auto; }
+  .navs { order: 0; width: auto; flex: 1; flex-wrap: nowrap; }
   .site-head nav ul { flex-wrap: nowrap; column-gap: var(--p16); }
   .site-head .find { display: flex; align-items: center; gap: var(--p8); }
   .site-head .find label { white-space: nowrap; }
@@ -275,8 +295,8 @@ button:focus-visible, input:focus-visible, select:focus-visible { border-radius:
   .ring-line { max-width: 22rem; }
   [data-page="home"] .stand, [data-page="rings"] .stand, [data-page="ring"] .stand, [data-page="turn"] .stand, [data-page="direction"] .stand { position: sticky; top: var(--p24); align-self: start; }
 }
-/* Between 1024 and 1200 px the band has no room for the field beside the five words: "Find" stands as a link. */
-@media (min-width: 1024px) and (max-width: 1239.98px) {
+/* Between 1024 and 1360 px the band has no room for the field beside the words: "Find" stands as a link. */
+@media (min-width: 1024px) and (max-width: 1359.98px) {
   .site-head .find { display: none; }
   .find-link { display: block; }
 }

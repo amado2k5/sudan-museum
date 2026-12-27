@@ -49,9 +49,9 @@ export function ringLine(store: Store, chapter: string | undefined, area: string
 
 /** The names in other scripts, along the lower edge of the heading panel. */
 export const rim = (forms: readonly NameRow[]): Raw | '' => (forms.length ? h`<p class="rim">${forms.map((n) => h`<span>${name(n.text, n.lang)}${n.latin ? h` ${name(n.latin, n.latinLang)}` : ''}${cites(n.note)}</span> `)}</p>` : '');
-/** The heading panel: what it is, its name, the lines that belong to it, the rim. */
-export const plate = (o: { over?: string | Raw; title: string | Raw; lines?: readonly (Raw | string | '')[]; rim?: Raw | '' }): Raw =>
-  h`<div class="plate"><div class="in">${o.over ? h`<p class="over">${o.over}</p>` : ''}<h1>${o.title}</h1>${(o.lines ?? []).filter((l) => l !== '' && String(l) !== '')}</div>${o.rim ?? ''}</div>`;
+/** The heading panel: what it is, its name, the lines that belong to it, the rim. `emblem` shows the emblem large beside them. */
+export const plate = (o: { over?: string | Raw; title: string | Raw; lines?: readonly (Raw | string | '')[]; rim?: Raw | ''; emblem?: boolean }): Raw =>
+  h`<div class="plate${o.emblem ? ' with-emblem' : ''}">${o.emblem ? h`<img class="emblem" src="/emblem.svg" alt="${t('emblem.alt')}" width="160" height="160">` : ''}<div class="in">${o.over ? h`<p class="over">${o.over}</p>` : ''}<h1>${o.title}</h1>${(o.lines ?? []).filter((l) => l !== '' && String(l) !== '')}</div>${o.rim ?? ''}</div>`;
 
 /** One block with its heading. Nothing when it holds nothing. */
 export function block(id: string, title: string | Raw, body: Raw | '' | undefined, cls = ''): Raw | '' {
@@ -108,13 +108,24 @@ export function roundWay(store: Store, chapter: string | undefined, area: Area |
 const field = (id: string): Raw => h`<form class="find" action="/search/" role="search" data-find><label for="${id}">${t('find.field')}</label><span class="pair"><input id="${id}" type="search" autocomplete="off" spellcheck="false"><button type="submit">${t('find.button')}</button></span></form>`;
 export { field };
 
-const FOOT = [['/about/', 'foot.about'], ['/about/sources/', 'foot.sources'], ['/about/data/', 'foot.data']] as const;
+const FOOT = [['/about/', 'foot.about'], ['/about/sources/', 'foot.sources'], ['/about/data/', 'foot.data'], ['/meeting/', 'meeting.title']] as const;
+/** The address for letters, and the shop of the family. */
+export const MAIL = 'sudan@islam.museum';
+export const SHOP = 'https://shop.islam.museum/';
+/** The address for letters as a link. The two comments ask the host, Cloudflare, to leave the address readable without a script. */
+export const letters = (): Raw => h`${raw('<!--email_off-->')}<a href="mailto:${MAIL}">${MAIL}</a>${raw('<!--/email_off-->')}`;
+/** The three ways to help, in the band and in the footer of every page. */
+const HELP = [['/about/volunteer/', 'help.volunteer'], [SHOP, 'help.shop'], ['/about/donate/', 'help.donate']] as const;
+/** The emblem beside the name of the museum: decoration, so it has no words of its own. */
+const emblem = (size: number): Raw => h`<img class="emblem" src="/emblem.svg" alt="" width="${size}" height="${size}">`;
 
 /** A whole page: the coil with the ring line, and the blocks of the page beside it. */
 export function frame(store: Store, o: PageOpts, body: Raw): string {
   const { title, lang } = config();
   const { parent, sisters } = family();
   const at = (href: string) => (o.url === href ? raw(' aria-current="page"') : '');
+  // The band marks the page itself; the footer is the same on every page and marks none.
+  const help = (mark: boolean) => h`<ul>${HELP.map(([href, key]) => h`<li><a href="${href}"${href === SHOP ? raw(' rel="external"') : mark ? at(href) : ''}>${t(key)}</a></li>`)}</ul>`;
   return h`<!doctype html>
 <html lang="${lang}" dir="ltr">
 <head>
@@ -122,15 +133,18 @@ ${head(LOOK, { early: ['/assets/theme.js'], ...o })}
 </head>
 <body data-page="${o.page}"${o.under ? h` data-under="${o.under.split('/')[1]!}"` : ''}>
 <a class="skip" href="#main">${t('site.skip')}</a>
-<header class="site-head"><div class="bar"><a class="home" href="/"${at('/')}>${title}</a>
-<nav aria-label="${t('nav.label')}"><ul>${WORDS.map(([href, key]) => h`<li><a href="${href}"${at(href)}>${t(key)}</a></li>`)}</ul></nav>
+<header class="site-head"><div class="bar"><a class="home" href="/"${at('/')}>${emblem(36)}<span>${title}</span></a>
+<div class="navs"><nav aria-label="${t('nav.label')}"><ul>${WORDS.map(([href, key]) => h`<li><a href="${href}"${at(href)}>${t(key)}</a></li>`)}</ul></nav>
+<nav class="help" aria-label="${t('help.label')}">${help(true)}</nav></div>
 ${field('find-q')}
 <p class="find-link"><a href="/search/"${at('/search/')}>${t('find.button')}</a></p></div></header>
 <main id="main" tabindex="-1">
 <div class="sheet"><div class="stand">${coil(store, o.coil ?? {})}${o.line ?? ''}</div>
 <div class="text">${body}</div></div>
 </main>
-<footer class="site-foot"><div class="bar"><nav aria-label="${t('foot.museum')}"><ul>${FOOT.map(([href, key]) => h`<li><a href="${href}">${t(key)}</a></li>`)}<li><a href="${parent.url}" rel="external">${parent.name}</a></li>${sisters.map((s: { url: string; name: string }) => h`<li><a href="${s.url}" rel="external">${s.name}</a></li>`)}</ul></nav>
+<footer class="site-foot"><div class="bar"><p class="mark"><a href="/">${emblem(44)}<span>${title}</span></a></p>
+<nav aria-label="${t('help.foot')}">${help(false)}</nav>
+<nav aria-label="${t('foot.museum')}"><ul>${FOOT.map(([href, key]) => h`<li><a href="${href}">${t(key)}</a></li>`)}<li><a href="${parent.url}" rel="external">${parent.name}</a></li>${sisters.map((s: { url: string; name: string }) => h`<li><a href="${s.url}" rel="external">${s.name}</a></li>`)}</ul></nav>
 <button type="button" class="switch" data-switch="theme" data-dark="${t('switch.theme.dark')}" data-light="${t('switch.theme.light')}" hidden>${t('switch.theme')}</button>
 <p>${t('foot.line', textLicence(), dataTermsLine(store))}</p></div></footer>
 ${['/assets/site.js', ...(o.scripts ?? [])].map((s) => h`<script type="module" src="${s}"></script>`)}
