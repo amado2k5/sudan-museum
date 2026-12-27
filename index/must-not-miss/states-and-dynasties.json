@@ -1,0 +1,569 @@
+[
+ {
+  "id": "Q1739282",
+  "en": "Kerma kingdom",
+  "ar": "حضارة كرمة",
+  "fr": "royaume de Kerma",
+  "desc": "Ancient Sudanese kingdom",
+  "sitelinks": 22,
+  "wiki_en": "Kerma culture",
+  "kind": [
+   "Q839954",
+   "Q3024240"
+  ],
+  "from": -3500,
+  "to": -1500,
+  "capital": [
+   "Kerma"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5780",
+  "en": "Meroë",
+  "ar": "أهرامات مروي",
+  "fr": "Méroé",
+  "desc": "ancient city from Nubia along the eastern bank of the Nile River in Northern Sudan",
+  "sitelinks": 66,
+  "wiki_en": "Meroë",
+  "kind": [
+   "Q15661340",
+   "Q3024240"
+  ],
+  "from": -2500,
+  "to": -1500,
+  "rulers_found": 3
+ },
+ {
+  "id": "Q241790",
+  "en": "Kingdom of Kush",
+  "ar": "مملكة كوش",
+  "fr": "royaume de Koush",
+  "desc": "c. 1070 BCE – c. CE 350 / kingdom in Nubia (modern-day Sudan), northeast Africa",
+  "sitelinks": 63,
+  "wiki_en": "Kingdom of Kush",
+  "kind": [
+   "Q417175",
+   "Q3024240"
+  ],
+  "from": -2180,
+  "to": 350,
+  "capital": [
+   "Napata",
+   "Meroë"
+  ],
+  "rulers_found": 94
+ },
+ {
+  "id": "Q568523",
+  "en": "Nobatia",
+  "ar": "نوباتيا",
+  "fr": "Nobatie",
+  "desc": "former country in modern-day Sudan",
+  "sitelinks": 30,
+  "wiki_en": "Nobatia",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": 400,
+  "to": 650,
+  "capital": [
+   "Faras"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q829356",
+  "en": "Kingdom of Makuria",
+  "ar": "المقرة",
+  "fr": "Makurie",
+  "desc": "Nubian kingdom in present-day Northern Sudan and Southern Egypt",
+  "sitelinks": 42,
+  "wiki_en": "Makuria",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": 500,
+  "to": 1518,
+  "capital": [
+   "Old Dongola"
+  ],
+  "rulers_found": 15
+ },
+ {
+  "id": "Q449639",
+  "en": "Alodia",
+  "ar": "مملكة علوة",
+  "fr": "Alodie",
+  "desc": "medieval Nubian kingdom",
+  "sitelinks": 36,
+  "wiki_en": "Alodia",
+  "kind": [
+   "Q3024240",
+   "Q839954",
+   "Q6256",
+   "Q19953632"
+  ],
+  "from": 600,
+  "to": 1504,
+  "capital": [
+   "Soba"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q50825947",
+  "en": "Daju kingdom",
+  "ar": "مملكة داجو",
+  "fr": "Royaume de Daju",
+  "desc": "medieval monarchy that existed in Darfur (Sudan)",
+  "sitelinks": 7,
+  "wiki_en": "Daju kingdom",
+  "kind": [
+   "Q7269",
+   "Q3024240"
+  ],
+  "from": 1100,
+  "to": 1400,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3482103",
+  "en": "Shilluk Kingdom",
+  "ar": "مملكة الشلك",
+  "fr": "Shilluk",
+  "desc": "kingdom from c. 1490 to 1865, located along the banks of the White Nile river in modern South Sudan",
+  "sitelinks": 11,
+  "wiki_en": "Shilluk Kingdom",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": 1490,
+  "to": 1865,
+  "capital": [
+   "Kodok"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q55229963",
+  "en": "Kingdom of Fazughli",
+  "ar": "مملكة فازوغلي",
+  "fr": "royaume de Fazoughli",
+  "desc": "16th to 17th-century East African state",
+  "sitelinks": 12,
+  "wiki_en": "Kingdom of Fazughli",
+  "kind": [
+   "Q1250464",
+   "Q3024240"
+  ],
+  "from": 1500,
+  "to": 1685,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1475713",
+  "en": "Sennar Sultanate",
+  "ar": "سلطنة سنار",
+  "fr": "Sultanat de Sennar",
+  "desc": "Funj sultanate in Sudan (1505–1821)",
+  "sitelinks": 43,
+  "wiki_en": "Funj Sultanate",
+  "kind": [
+   "Q12759805"
+  ],
+  "from": 1505,
+  "to": 1821,
+  "rulers_found": 29
+ },
+ {
+  "id": "Q1474791",
+  "en": "Sultanate of Darfur",
+  "ar": "سلطنة دارفور",
+  "fr": "Sultanat du Darfour",
+  "desc": "sultanate in western Sudan",
+  "sitelinks": 28,
+  "wiki_en": "Sultanate of Darfur",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1603,
+  "to": 1874,
+  "capital": [
+   "Al-Fashir"
+  ],
+  "rulers_found": 12
+ },
+ {
+  "id": "Q21530380",
+  "en": "Dar Qimr",
+  "fr": "Dar Qimr",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1700,
+  "to": 1918,
+  "capital": [
+   "Q32064539"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1111926",
+  "en": "Taqali",
+  "ar": "مملكة تقلي",
+  "fr": "Tegali",
+  "desc": "former country",
+  "sitelinks": 10,
+  "wiki_en": "Taqali",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1750,
+  "to": 1969,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q142913",
+  "en": "Muhammad Ali dynasty",
+  "ar": "الأسرة العلوية",
+  "fr": "dynastie de Méhémet Ali",
+  "desc": "Egyptian ruling dynasty from the 19th to the mid-20th century",
+  "sitelinks": 37,
+  "wiki_en": "Muhammad Ali dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "from": 1805,
+  "rulers_found": 55
+ },
+ {
+  "id": "Q134531797",
+  "en": "Al Mahdi family",
+  "desc": "Prominent Sudanese political and business family descended from Muhammad Ahmad al-Mahdi and Abdul Rahman Al-Mahdi",
+  "sitelinks": 0,
+  "kind": [
+   "Q13417114",
+   "Q8436"
+  ],
+  "from": 1881,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3125368",
+  "en": "Mahdist Sudan",
+  "ar": "الدولة المهدية",
+  "fr": "Soudan mahdiste",
+  "desc": "1880s state in Africa",
+  "sitelinks": 19,
+  "wiki_en": "Mahdist State",
+  "kind": [
+   "Q17524420",
+   "Q21512251",
+   "Q3024240"
+  ],
+  "from": 1885,
+  "to": 1899,
+  "capital": [
+   "Omdurman"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q541455",
+  "en": "Anglo-Egyptian Sudan",
+  "ar": "السودان الإنجليزي المصري",
+  "fr": "Soudan anglo-égyptien",
+  "desc": "condominium of the United Kingdom and Egypt in Sudan (1899–1956)",
+  "sitelinks": 43,
+  "wiki_en": "Anglo-Egyptian Sudan",
+  "kind": [
+   "Q3024240",
+   "Q734818"
+  ],
+  "from": 1899,
+  "to": 1956,
+  "capital": [
+   "Khartoum"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q1049",
+  "en": "Sudan",
+  "ar": "السودان",
+  "fr": "Soudan",
+  "zgh": "ⵙⵓⴷⴰⵏ",
+  "desc": "country in Northeast Africa",
+  "sitelinks": 335,
+  "wiki_en": "Sudan",
+  "kind": [
+   "Q7270",
+   "Q3624078",
+   "Q6256",
+   "Q1088391"
+  ],
+  "from": 1956,
+  "capital": [
+   "Khartoum"
+  ],
+  "rulers_found": 825
+ },
+ {
+  "id": "Q3486796",
+  "en": "Republic of Sudan",
+  "ar": "جمهورية السودان",
+  "fr": "République du Soudan",
+  "desc": "former state (1956–1969)",
+  "sitelinks": 18,
+  "wiki_en": "Republic of the Sudan (1956–1969)",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1956,
+  "to": 1969,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5866728",
+  "en": "Democratic Republic of Sudan",
+  "ar": "جمهورية السودان الديمقراطية",
+  "fr": "République démocratique du Soudan",
+  "desc": "former state 1956",
+  "sitelinks": 14,
+  "wiki_en": "Democratic Republic of the Sudan",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1969,
+  "to": 1985,
+  "capital": [
+   "Khartoum"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5866720",
+  "en": "Republic of Sudan",
+  "ar": "جمهورية السودان",
+  "fr": "République du Soudan",
+  "desc": "government of Sudan from 1985 to 2019",
+  "sitelinks": 3,
+  "wiki_en": "Republic of the Sudan (1985–2019)",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1985,
+  "to": 2019,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q958",
+  "en": "South Sudan",
+  "ar": "جنوب السودان",
+  "fr": "Soudan du Sud",
+  "zgh": "ⴰⵏⵥⵓⵍ ⵏ ⵙⵓⴷⴰⵏ",
+  "desc": "country in East Africa",
+  "sitelinks": 284,
+  "wiki_en": "South Sudan",
+  "kind": [
+   "Q3624078",
+   "Q123480",
+   "Q6256"
+  ],
+  "from": 2011,
+  "capital": [
+   "Juba"
+  ],
+  "rulers_found": 1594
+ },
+ {
+  "id": "Q770426",
+  "en": "Banu Kanz",
+  "ar": "دولة الكنوز",
+  "fr": "Banu Kanz",
+  "desc": "An Arab emirate that existed between Egypt and Sudan between (943-1365)",
+  "sitelinks": 10,
+  "wiki_en": "Banu Kanz",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q799892",
+  "en": "Baggara",
+  "ar": "البقارة",
+  "fr": "Baggaras",
+  "desc": "ethnic group in Sahel region",
+  "sitelinks": 30,
+  "wiki_en": "Baggara Arabs",
+  "kind": [
+   "Q41710",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1679804",
+  "en": "Yam",
+  "fr": "Pays de Yam",
+  "desc": "country in Upper Nubia",
+  "sitelinks": 7,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3434027",
+  "en": "Rizeigat tribe",
+  "ar": "الرزيقات",
+  "fr": "Rizeigat",
+  "desc": "bedouin Baggara tribe in the Darfur region of Sudan",
+  "sitelinks": 5,
+  "wiki_en": "Rizeigat tribe",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4790716",
+  "en": "Aringa people",
+  "desc": "central Sudanic ethnic group",
+  "sitelinks": 3,
+  "wiki_en": "Aringa people",
+  "kind": [
+   "Q41710",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4830097",
+  "en": "Awlad Himayd",
+  "ar": "أولاد حميد",
+  "sitelinks": 4,
+  "wiki_en": "Awlad Himayd",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4887897",
+  "en": "Beni Halba tribe",
+  "ar": "قبيلة بني هلبا",
+  "desc": "group in Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Beni Halba tribe",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5528429",
+  "en": "Gawamaa tribe",
+  "desc": "tribe in North Kordofan, Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Gawamaa",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6754863",
+  "en": "Mararit people",
+  "ar": "شعب ماراريت",
+  "desc": "ethnic group from Chad and Sudan",
+  "sitelinks": 4,
+  "wiki_en": "Mararit people",
+  "kind": [
+   "Q41710",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11920945",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11951649",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "to": 1821,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q21849682",
+  "en": "Tunjur",
+  "ar": "التنجر",
+  "fr": "Royaume Toundjour",
+  "desc": "historical state of Darfur",
+  "sitelinks": 10,
+  "wiki_en": "Tunjur kingdom",
+  "kind": [
+   "Q417175",
+   "Q19953632"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56806139",
+  "ar": "الحسانية",
+  "sitelinks": 0,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q115803917",
+  "en": "Azande Kingdom",
+  "desc": "East African kingdom formed about 300 years ago",
+  "sitelinks": 2,
+  "wiki_en": "Azande Kingdom",
+  "kind": [
+   "Q417175"
+  ],
+  "capital": [
+   "Yambio"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q131589102",
+  "en": "Awlad Rashid",
+  "ar": "أولاد راشد",
+  "desc": "tribal clan in Sudan",
+  "sitelinks": 2,
+  "wiki_en": "Awlad Rashid",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q131589279",
+  "ar": "الحلنقة",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ }
+]

@@ -1,0 +1,50 @@
+# Zenodo records for Sudan, found and licence read 27 December 2026: "<record id> <folder> [read]"
+# "read" = a non-commercial or no-derivatives licence: saved to read and cite, never republished.
+19845990 dotawo-1 read
+19846235 dotawo-2 read
+19846669 dotawo-3-ancient-techniques read
+19847046 dotawo-4-place-names read
+19847627 dotawo-5-nubian-women read
+19848023 dotawo-6-miscellanea read
+19848740 dotawo-7-north-eastern-sudanic read
+19849899 dotawo-8-war-in-the-sudan read
+21233267 dotawo-9-homescapes read
+19847015 old-nubian-language read
+19825015 old-nubian-texts-attiri read
+19850330 arabic-documents-medieval-nubia read
+19709680 visual-cultures-southern-sudan read
+1765414 griffith-meroitic-studies-1
+2076873 griffith-meroitic-studies-2
+2332392 griffith-meroitic-studies-3
+2497984 griffith-meroitic-studies-4-akinizaz
+2024471 griffith-old-nubian-christian-texts-1909
+1794929 christian-gravestones-old-dongola-1903
+1592282 dongola-expedition-1896
+2123356 route-suakin-berber-1885
+2172970 expedition-suakin-soudan-1874
+2198104 zaghawa-gebel-midob-1912
+2453439 dinka-laws-customs-1910
+1507966 dinka-laws-parallel-1912
+1509908 jieng-dinka-songs-1917
+5584706 medieval-nubian-identity-markers
+5584840 female-diaconate-faras
+21275857 collaborative-archaeology-old-dongola
+15861543 arabic-letter-old-dongola
+10540723 isotopes-fall-of-meroe
+25198658 kerma-osteological-data
+23472989 lithics-bayuda-bp1258
+14995450 lithics-multaga-3
+14983118 lithics-multaga-2
+4251470 meroitic-morphology
+22814626 beja-dictionary-grammar
+3744537 beja-section
+19010947 beja-grammaticalization
+5576710 fur-modifiers
+5578820 nobiin-phonology
+5394477 nuer-lexicon
+996062 luanyjang-dinka
+12573661 shilluk
+4047811 sudanese-jibbah-uk
+18050587 suakin-architecture
+18930606 south-sudan-libraries-archives
+24616398 dahmit-nubian-resettlement

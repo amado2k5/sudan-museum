@@ -1,0 +1,107 @@
+[
+ [
+  "geoboundaries",
+  "SDN-ADM0",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SDN/ADM0/geoBoundaries-SDN-ADM0.geojson",
+  "places/admin-divisions/geoBoundaries-SDN-ADM0.geojson",
+  "CC BY 3.0 IGO (geoBoundaries metadata, boundaryLicense); source: OCHA ROSEA, Information Management Working Group, 2020"
+ ],
+ [
+  "geoboundaries",
+  "SDN-ADM1",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SDN/ADM1/geoBoundaries-SDN-ADM1.geojson",
+  "places/admin-divisions/geoBoundaries-SDN-ADM1.geojson",
+  "CC BY 3.0 IGO (geoBoundaries metadata, boundaryLicense); source: OCHA ROSEA, Information Management Working Group, 2020"
+ ],
+ [
+  "geoboundaries",
+  "SDN-ADM2",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SDN/ADM2/geoBoundaries-SDN-ADM2.geojson",
+  "places/admin-divisions/geoBoundaries-SDN-ADM2.geojson",
+  "CC BY 3.0 IGO (geoBoundaries metadata, boundaryLicense); source: OCHA ROSEA, Information Management Working Group, 2020"
+ ],
+ [
+  "world-bank",
+  "wdi-sdn",
+  "https://api.worldbank.org/v2/en/country/SDN?downloadformat=csv",
+  "modern/world-bank/wdi-sudan-all-indicators.zip",
+  "CC BY 4.0 (World Bank)"
+ ],
+ [
+  "geoboundaries",
+  "SSD-ADM0",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SSD/ADM0/geoBoundaries-SSD-ADM0.geojson",
+  "places/admin-divisions/geoBoundaries-SSD-ADM0.geojson",
+  "CC BY 3.0 IGO (geoBoundaries metadata, boundaryLicense); source: OCHA South Sudan and the National Bureau of Statistics, 2020"
+ ],
+ [
+  "geoboundaries",
+  "SSD-ADM1",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SSD/ADM1/geoBoundaries-SSD-ADM1.geojson",
+  "places/admin-divisions/geoBoundaries-SSD-ADM1.geojson",
+  "CC BY 3.0 IGO (geoBoundaries metadata, boundaryLicense); source: OCHA South Sudan and the National Bureau of Statistics, 2020"
+ ],
+ [
+  "geoboundaries",
+  "SSD-ADM2",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SSD/ADM2/geoBoundaries-SSD-ADM2.geojson",
+  "places/admin-divisions/geoBoundaries-SSD-ADM2.geojson",
+  "CC BY 3.0 IGO (geoBoundaries metadata, boundaryLicense); source: OCHA South Sudan and the National Bureau of Statistics, 2020"
+ ],
+ [
+  "world-bank",
+  "wdi-ssd",
+  "https://api.worldbank.org/v2/en/country/SSD?downloadformat=csv",
+  "modern/world-bank/wdi-south-sudan-all-indicators.zip",
+  "CC BY 4.0 (World Bank)"
+ ],
+ [
+  "unicode",
+  "U10980",
+  "https://www.unicode.org/charts/PDF/U10980.pdf",
+  "scripts-and-languages/unicode/U10980-meroitic-hieroglyphs.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U109A0",
+  "https://www.unicode.org/charts/PDF/U109A0.pdf",
+  "scripts-and-languages/unicode/U109A0-meroitic-cursive.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U2C80",
+  "https://www.unicode.org/charts/PDF/U2C80.pdf",
+  "scripts-and-languages/unicode/U2C80-coptic-with-old-nubian.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "google-fonts",
+  "NotoSansMeroitic-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosansmeroitic/NotoSansMeroitic-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansMeroitic-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansmeroitic",
+  "https://github.com/google/fonts/raw/main/ofl/notosansmeroitic/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansmeroitic.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansCoptic-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosanscoptic/NotoSansCoptic-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansCoptic-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosanscoptic",
+  "https://github.com/google/fonts/raw/main/ofl/notosanscoptic/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosanscoptic.txt",
+  "OFL 1.1"
+ ]
+]

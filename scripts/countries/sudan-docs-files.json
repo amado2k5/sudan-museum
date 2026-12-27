@@ -1,0 +1,107 @@
+[
+ [
+  "pa-x",
+  "sudan-corpus",
+  "https://www.peaceagreements.org/agreements/search-results/?search_type=basic&countries=130&export=corpus",
+  "modern/treaties/pa-x/sudan-corpus.csv",
+  "read and cite only: CC BY-NC-SA 4.0, PA-X Peace Agreements Database, University of Edinburgh (its own export)"
+ ],
+ [
+  "pa-x",
+  "sudan-data",
+  "https://www.peaceagreements.org/agreements/search-results/?search_type=basic&countries=130&export=data",
+  "modern/treaties/pa-x/sudan-data.csv",
+  "read and cite only: CC BY-NC-SA 4.0, PA-X Peace Agreements Database, University of Edinburgh (its own export)"
+ ],
+ [
+  "pa-x",
+  "sudan-pdf",
+  "https://www.peaceagreements.org/agreements/search-results/?search_type=basic&countries=130&export=pdf",
+  "modern/treaties/pa-x/sudan-agreements-list.pdf",
+  "read and cite only: CC BY-NC-SA 4.0, PA-X Peace Agreements Database, University of Edinburgh (its own export)"
+ ],
+ [
+  "pa-x",
+  "south-sudan-corpus",
+  "https://www.peaceagreements.org/agreements/search-results/?search_type=basic&countries=127&export=corpus",
+  "modern/treaties/pa-x/south-sudan-corpus.csv",
+  "read and cite only: CC BY-NC-SA 4.0, PA-X Peace Agreements Database, University of Edinburgh (its own export)"
+ ],
+ [
+  "pa-x",
+  "south-sudan-data",
+  "https://www.peaceagreements.org/agreements/search-results/?search_type=basic&countries=127&export=data",
+  "modern/treaties/pa-x/south-sudan-data.csv",
+  "read and cite only: CC BY-NC-SA 4.0, PA-X Peace Agreements Database, University of Edinburgh (its own export)"
+ ],
+ [
+  "constitute",
+  "Sudan_2019",
+  "https://www.constituteproject.org/constitution/Sudan_2019",
+  "modern/law/constitute/Sudan_2019.html",
+  "read and cite only: Constitute Project, terms of its site; the constitution itself is an official text"
+ ],
+ [
+  "constitute",
+  "Sudan_2005",
+  "https://www.constituteproject.org/constitution/Sudan_2005",
+  "modern/law/constitute/Sudan_2005.html",
+  "read and cite only: Constitute Project, terms of its site; the constitution itself is an official text"
+ ],
+ [
+  "constitute",
+  "South_Sudan_2011",
+  "https://www.constituteproject.org/constitution/South_Sudan_2011",
+  "modern/law/constitute/South_Sudan_2011.html",
+  "read and cite only: Constitute Project, terms of its site; the constitution itself is an official text"
+ ],
+ [
+  "unts",
+  "I-6519",
+  "https://treaties.un.org/doc/Publication/UNTS/Volume%20453/volume-453-I-6519-English.pdf",
+  "modern/treaties/1959-nile-waters-unts-453-6519-en.pdf",
+  "read and cite only: United Nations Treaty Series, vol. 453, no. 6519"
+ ],
+ [
+  "riaa",
+  "XXX-145-416",
+  "https://legal.un.org/riaa/cases/vol_XXX/145-416.pdf",
+  "modern/treaties/2009-abyei-award-riaa-xxx-145-416.pdf",
+  "read and cite only: United Nations, Reports of International Arbitral Awards, vol. XXX"
+ ],
+ [
+  "udhr-xml",
+  "fvr",
+  "https://raw.githubusercontent.com/eric-muller/udhr/main/data/udhr/udhr_fvr.xml",
+  "scripts-and-languages/udhr/fvr-fur.xml",
+  "read and cite only: UDHR in XML (efele.net/udhr); the translator's name is not given; no licence file in the repository"
+ ],
+ [
+  "udhr-xml",
+  "bfa",
+  "https://raw.githubusercontent.com/eric-muller/udhr/main/data/udhr/udhr_bfa.xml",
+  "scripts-and-languages/udhr/bfa-bari.xml",
+  "read and cite only: UDHR in XML (efele.net/udhr); the translator's name is not given; no licence file in the repository"
+ ],
+ [
+  "udhr-xml",
+  "lot",
+  "https://raw.githubusercontent.com/eric-muller/udhr/main/data/udhr/udhr_lot.xml",
+  "scripts-and-languages/udhr/lot-otuho.xml",
+  "read and cite only: UDHR in XML (efele.net/udhr); the translator's name is not given; no licence file in the repository"
+ ],
+ [
+  "udhr-xml",
+  "shk",
+  "https://raw.githubusercontent.com/eric-muller/udhr/main/data/udhr/udhr_shk.xml",
+  "scripts-and-languages/udhr/shk-shilluk.xml",
+  "read and cite only: UDHR in XML (efele.net/udhr); the translator's name is not given; no licence file in the repository"
+ ],
+ [
+  "udhr-xml",
+  "udu",
+  "https://raw.githubusercontent.com/eric-muller/udhr/main/data/udhr/udhr_udu.xml",
+  "scripts-and-languages/udhr/udu-uduk.xml",
+  "read and cite only: UDHR in XML (efele.net/udhr); the translator's name is not given; no licence file in the repository"
+ ]
+]

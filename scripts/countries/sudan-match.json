@@ -1,0 +1,114 @@
+{
+ "withhold_depictions": true,
+ "scrub_if_all_fields": true,
+ "scrub_if_context": "fields",
+ "elsewhere_strip": "^\\s*(?:(?:probably|possibly|perhaps|likely)\\s+)?(?:from|at|in|near|of|said to come from|said to have come from|allegedly from|purportedly from)\\s+|^\\s*(?:probably|possibly|perhaps|likely)\\s+|\\bmodern\\b|\\bancient\\b|\\bpresent-day\\b|\\btoday\\b|\\bpeoples?\\b|\\bartist\\b|\\bisland\\b|\\bregion\\b|\\bprovince\\b|\\bclan\\b|\\bdistrict\\b|\\bdivision\\b|\\bvalley\\b|\\btribes?\\b|\\bagency\\b|\\bancient\\b|\\bkingdom of\\b|\\bnow\\b|\\buncertain\\b|\\barea\\b|\\btehsil\\b",
+ "vague": "^\\s*(?:the |eastern |east |western |west |north(?:ern)? |south(?:ern)? |central |greater |upper |lower |ancient |inland )*(?:asia|south asia|southern asia|south asian?|central asia|indian subcontinent|subcontinent|himalayas?|unknown|uncertain|unspecified|not recorded|no place|(?:buddhist )?(?:temple|stupa|monastery)|probably|possibly|attributed to|made in|found|excavated|islamic world|islamic lands|islamic|muslim|buddhist|buddhism|hindu|sikh|world|international|silk road|frontier|border|valley|river|region|province|state|city|town|village|kingdom|modern|early|late|mature|or|and|asian|earth|eastern hemisphere|eurasia|near east|middle east|former british colony)\\s*$",
+ "note": "The Sudan test for the open-museum harvest, written 27 December 2026 from yemen-match.json. Scope: today's Sudan in every era, and the south up to 9 July 2011. Place: the countries, their cities, sites, regions and peoples. Kush (Kerma, Napatan, Meroitic) stands even when the find spot lies in Egypt (Karanog): the record then carries made_outside_sudan. Nubian, A-Group, C-Group, Pan-Grave and Zande are shared with neighbours, so they stand only when no other country is named. Scrubbed first: French, Western and Central Sudan (Mali to Chad), Sudan dyes, Dongola leather.",
+ "strong": [
+  [
+   "\\bs(?:o)?udan(?:ese|ais\\w*|esi\\w*)?\\b|\\bsud[aá]n\\b|السودان|سوداني",
+   "i"
+  ],
+  [
+   "\\b(?:khartoum|khartum|omdurman|umm durman|port sudan|wadi halfa|(?:old )?dongola|dunqula|sennar|sinnar|suakin|sawakin|kassala|kordofan\\w*|kurdufan|darfur|dar fur|el[- ]?fasher|el[- ]?obeid|al-ubayyid|atbara|shendi|gezira province|bahr[- ]el[- ]gh?azal|equatoria|malakal|kodok|fashoda|gondokoro|wad (?:ben naqa|madani)|jebel marra|nuba (?:hills|mountains))(?!\\w)|الخرطوم|أم درمان|دنقلا|سنار|سواكن|دارفور|كردفان",
+   "i"
+  ],
+  [
+   "\\b(?:meroe|mero[eë]|begra(?:wiya|wiyah|rawiya)|begarawiyah|gebel barkal|jebel barkal|napata|el[- ]?kurru|kerma|uronarti|semna|kumma|shalfak|mirgissa|buhen|faras|amara west|sesebi|soleb|sedeinga|sai island|tombos|kawa(?=[\\s,|(]+(?:sudan|nubia|temple))|firka|gamm?ai|argin|debeira|serra (?:east|west)|musaw+arat\\w*|naqa(?=[\\s,|(]+(?:sudan|nubia|meroe))|naga(?=[\\s,|(]+(?:sudan|meroe))|soba(?=[\\s,|(]+(?:sudan|nubia|alwa))|banganarti|kulubnarti|ghazali|sanam(?=[\\s,|(]+(?:sudan|nubia|abu dom))|gebel moya|jebel moya|abu geili)(?!\\w)",
+   "i"
+  ],
+  [
+   "\\b(?:meroitic|m[eé]ro[iï]ti\\w*|napatan|kushite (?:rulers?|kings?|queens?|princess\\w*|royal\\w*|pharaohs?)|cushite kingdom|kingdom of kush|makuria\\w*|alodia\\w*|nobatia\\w*|funj|mahdist|mahdiyya|turco-egyptian sudan|anglo-egyptian sudan)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:shilluk|dinka|nuer|bongo(?=[\\s,|(]+(?:peoples?|artist|culture|sudan))|bari(?=[\\s,|(]+(?:peoples?|culture|sudan))|hadendoa\\w*|bisharin?|beja(?=[\\s,|(]+(?:peoples?|culture|sudan|nomads?))|baggara|kababish|rashaida|shaigiya|ja'?aliyin|latuka|lotuko|moru(?=[\\s,|(]+(?:peoples?|culture|sudan))|mundari|toposa|didinga|anuak|nuba)\\b",
+   "i"
+  ]
+ ],
+ "place_only": [],
+ "place_exact": [],
+ "place_exact_case": [
+  "Nuri",
+  "Wau",
+  "Juba",
+  "Bor",
+  "Sai",
+  "Naqa",
+  "Kawa",
+  "Sanam",
+  "Soba",
+  "Halfa",
+  "Rejaf",
+  "Lado",
+  "Aba",
+  "Bara",
+  "Tokar",
+  "Trinkitat"
+ ],
+ "soft_place": [],
+ "culture": [
+  [
+   "\\b(?:upper |lower |sudanese |christian |ancient )?nubian?s?\\b|\\b[ac]-group\\b|\\bpan-?grave\\b|\\bx-group\\b|\\bballana culture\\b|\\bblemmyes?\\b|\\bzande\\b|\\bazande\\b|\\b(?:western|southern) nubia\\b|\\b[ck]ushit(?:e|es|ic)\\b",
+   "i"
+  ]
+ ],
+ "region_only": [],
+ "region_in_culture": false,
+ "title_culture": [
+  [
+   "\\bnubian?s?\\b|\\bc-group\\b|\\bpan-?grave\\b|\\bzande\\b|\\bazande\\b",
+   "i"
+  ]
+ ],
+ "foreign_strip": "\\bred sea\\b|\\bblue nile\\b|\\bwhite nile\\b",
+ "foreign_country": "\\b(?:egypt\\w*|ethiopia\\w*|eritrea\\w*|abyssinia\\w*|chad\\w*|libya\\w*|uganda\\w*|kenya\\w*|congo\\w*|zaire|central african\\w*|cameroon\\w*|nigeria\\w*|mali\\w*|niger|senegal\\w*|saudi\\w*|yemen\\w*|turk\\w*|syria\\w*|france|french|england|english|british|united states|american|german\\w*|ital\\w*)\\b",
+ "foreign_place": "\\b(?:aswan|elephantine|philae|qustul|ballana|karan[oò]g|qasr ibrim|aniba|abu simbel|toshka|gerf hussein|dakka|kalabsha|kubban|shablul|areika|amada|wadi es-?sebua|luxor|thebes|cairo|alexandria|aksum|axum|adulis|timbuktu|bamako|kano)\\b",
+ "needs_place": ".",
+ "period_only": "(?!x)x",
+ "period_keep": "(?!x)x",
+ "period_firm": "(?!x)x",
+ "period_reason": "period-elsewhere",
+ "style_reason": "shared-word-in-title-made-elsewhere",
+ "scrub": [
+  [
+   "\\b(?:french|western|central|occidental) s(?:o)?udan\\w*\\b|\\bs(?:o)?udan (?:fran[cç]ais|occidental|central|empire|states?)\\b|\\bfranz(?:ö|oe)sisch-sudan\\b|\\bwest-?sudan\\b",
+   "i"
+  ],
+  [
+   "\\bsudan (?:black|red|grass|yellow|dyes?|blue|iv|iii)\\b",
+   "i"
+  ],
+  [
+   "\\bdongola (?:leather|kid|boots?|goat|race)\\b",
+   "i"
+  ],
+  [
+   "\\bnubian (?:goats?|giraffe|ibex|vulture|cloth|sandstone)\\b",
+   "i"
+  ],
+  [
+   "\\bdongola, from the breeds\\b",
+   "i"
+  ]
+ ],
+ "scrub_if": [
+  [
+   "\\bs(?:o)?udan\\w*\\b",
+   "\\b(?:mali|bamana|bambara|dogon|senufo|timbuktu|djenn[eé]|burkina|s[eé]gou|bamako|mopti|soninke|malink[eé])\\b"
+  ],
+  [
+   "\\bkhartoum\\b",
+   "\\bnever\\b"
+  ],
+  [
+   "\\bkerma\\b",
+   "\\b(?:kerman|iran|radiation|dosimet\\w*)\\b"
+  ],
+  [
+   "\\bnuba\\b",
+   "\\b(?:nubar|uganda)\\b"
+  ]
+ ]
+}

@@ -1,0 +1,1208 @@
+[
+ {
+  "id": "Q117716414",
+  "en": "Sudanese civil war",
+  "ar": "محاولة الانقلاب واستلام السلطة 2023",
+  "fr": "conflit soudanais",
+  "desc": "ongoing military conflict in Sudan since 2023",
+  "sitelinks": 68,
+  "wiki_en": "Sudanese civil war (2023–present)",
+  "kind": [
+   "Q25906438",
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q190758",
+  "en": "War in Darfur",
+  "ar": "الحرب في دارفور",
+  "fr": "guerre civile au Darfour",
+  "desc": "major armed conflict in the Darfur region of Sudan that began in February 2003",
+  "sitelinks": 58,
+  "wiki_en": "War in Darfur",
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q31944",
+  "en": "Mahdist War",
+  "ar": "الثورة المهدية",
+  "fr": "guerre des mahdistes",
+  "desc": "British colonial war",
+  "sitelinks": 42,
+  "wiki_en": "Mahdist War",
+  "kind": [
+   "Q198"
+  ],
+  "coord": {
+   "lat": 15,
+   "lon": 32
+  }
+ },
+ {
+  "id": "Q842380",
+  "en": "Second Sudanese Civil War",
+  "ar": "الحرب الأهلية السودانية الثانية",
+  "fr": "seconde guerre civile soudanaise",
+  "desc": "1983–2005 war for South Sudanese independence",
+  "sitelinks": 39,
+  "wiki_en": "Second Sudanese Civil War",
+  "kind": [
+   "Q8465"
+  ]
+ },
+ {
+  "id": "Q15353665",
+  "en": "South Sudanese Civil War",
+  "ar": "الأزمة السياسية في جنوب السودان 2013",
+  "fr": "Conflit interne au Soudan du Sud de 2013-2014",
+  "desc": "South Sudanese civil war/conflict",
+  "sitelinks": 34,
+  "wiki_en": "South Sudanese Civil War",
+  "kind": [
+   "Q8465"
+  ],
+  "coord": {
+   "lat": 7,
+   "lon": 30
+  }
+ },
+ {
+  "id": "Q1137302",
+  "en": "Battle of Omdurman",
+  "ar": "معركة كرري",
+  "fr": "bataille d'Omdurman",
+  "desc": "battle between the Mahdists and Anglo-Sudanese in 1898",
+  "sitelinks": 30,
+  "wiki_en": "Battle of Omdurman",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 15.751945,
+   "lon": 32.520132
+  }
+ },
+ {
+  "id": "Q371967",
+  "en": "Operation Moses",
+  "ar": "عملية موسى",
+  "fr": "opération Moïse",
+  "desc": "military operation",
+  "sitelinks": 27,
+  "wiki_en": "Operation Moses",
+  "kind": [
+   "Q645883",
+   "Q256905",
+   "Q16211712"
+  ],
+  "coord": {
+   "lat": 20.005,
+   "lon": 37.190555555555555
+  }
+ },
+ {
+  "id": "Q60289711",
+  "en": "Sudanese Revolution",
+  "ar": "الثورة السودانية",
+  "fr": "Révolution soudanaise",
+  "desc": "2018–2019 protests and radical change of government in Sudan",
+  "sitelinks": 21,
+  "wiki_en": "Sudanese revolution",
+  "kind": [
+   "Q175331",
+   "Q1673271"
+  ]
+ },
+ {
+  "id": "Q1795374",
+  "en": "Sudanese conflict in South Kordofan and Blue Nile",
+  "ar": "حرب جنوب كردفان - النيل الأزرق",
+  "fr": "Conflit inter-soudanais de 2011-2012",
+  "desc": "2011–2020 insurgency in southern Sudan",
+  "sitelinks": 16,
+  "wiki_en": "Sudanese conflict in South Kordofan and Blue Nile",
+  "kind": [
+   "Q350604"
+  ],
+  "coord": {
+   "lat": 11.13,
+   "lon": 29.88
+  }
+ },
+ {
+  "id": "Q815159",
+  "en": "Siege of Khartoum",
+  "ar": "حصار الخرطوم",
+  "fr": "siège de Khartoum",
+  "desc": "1885 offensive by Mahdist Forces against British and Egyptian troops",
+  "sitelinks": 15,
+  "wiki_en": "Siege of Khartoum",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 15.61,
+   "lon": 32.53
+  }
+ },
+ {
+  "id": "Q303801",
+  "en": "Lord's Resistance Army insurgency",
+  "fr": "insurrection de l'Armée de Résistance du Seigneur",
+  "desc": "insurgency in Central Africa from 1987 to 2024",
+  "sitelinks": 15,
+  "wiki_en": "Lord's Resistance Army insurgency",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q1288821",
+  "en": "Battle of Abu Klea",
+  "ar": "معركة أبو طليح",
+  "fr": "bataille d'Abu Klea",
+  "desc": "1885 battle of the Mahdist War",
+  "sitelinks": 14,
+  "wiki_en": "Battle of Abu Klea",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 16.983333333333,
+   "lon": 33.3
+  }
+ },
+ {
+  "id": "Q7443083",
+  "en": "Second battle of Dongola",
+  "ar": "معركة دنقلا الثانية",
+  "fr": "deuxième bataille de Dongola",
+  "desc": "652 battle between the Rashidun Caliphate and Makuria",
+  "sitelinks": 13,
+  "wiki_en": "Second battle of Dongola",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 18.223056,
+   "lon": 30.743889
+  }
+ },
+ {
+  "id": "Q117747625",
+  "en": "Battle of Khartoum",
+  "ar": "معركة الخرطوم (2023)",
+  "fr": "bataille de Khartoum",
+  "desc": "battle of the 2023 Sudan conflict",
+  "sitelinks": 13,
+  "wiki_en": "Battle of Khartoum (2023–2025)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 15.526633333333335,
+   "lon": 32.540641666666666
+  }
+ },
+ {
+  "id": "Q478597",
+  "en": "Battle of El Obeid",
+  "ar": "معركة الأبيض",
+  "fr": "bataille d'El Obeid",
+  "desc": "1883 battle",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Shaykan",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 13.1833,
+   "lon": 30.2167
+  }
+ },
+ {
+  "id": "Q1785947",
+  "en": "Battle of Gallabat",
+  "ar": "معركة القلابات",
+  "fr": "bataille de Metemma",
+  "desc": "battle between Ethiopian force and Mahidist Sudanese soldiers in 1889",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Gallabat",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q5452509",
+  "en": "First battle of Dongola",
+  "ar": "معركة دنقلا الأولى",
+  "desc": "642 battle",
+  "sitelinks": 10,
+  "wiki_en": "First battle of Dongola",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q118219527",
+  "en": "Siege of El Fasher",
+  "ar": "معركة الفاشر",
+  "fr": "bataille d'El Fasher",
+  "desc": "siege during the 2023 Sudanese civil war",
+  "sitelinks": 9,
+  "wiki_en": "Siege of El Fasher",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q476402",
+  "en": "Battle of Umm Diwaykarat",
+  "ar": "معركة أم دبيكرات",
+  "fr": "bataille d'Umm Diwaykarat",
+  "desc": "1899 battle",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Umm Diwaykarat",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q118083896",
+  "en": "Battle of Geneina",
+  "ar": "معركة الجنينة",
+  "fr": "bataille d'Al-Genaïna",
+  "desc": "battle of the 2023 Sudan conflict",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Geneina",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 13.45,
+   "lon": 22.45
+  }
+ },
+ {
+  "id": "Q118162520",
+  "en": "Battle of Nyala",
+  "ar": "معركة نيالا",
+  "fr": "bataille de Nyala",
+  "desc": "battle during the 2023 Sudan conflict",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Nyala",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q3636373",
+  "en": "Battle of Kassala",
+  "ar": "معركة كسلا",
+  "fr": "bataille de Kassala",
+  "desc": "1894 military engagement",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Kassala",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q118136370",
+  "en": "Darfur campaign",
+  "ar": "حملة دارفور",
+  "fr": "campagne du Darfour",
+  "desc": "2023–2025 military offensive in Sudan",
+  "sitelinks": 7,
+  "wiki_en": "Darfur campaign (2023–present)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q118151569",
+  "en": "Battle of Merowe Airport",
+  "ar": "معركة مطار مروي",
+  "fr": "bataille de Merowe",
+  "desc": "battle during the 2023 Sudan conflict",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Merowe Airport",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q3921576",
+  "en": "First Battle of Agordat",
+  "ar": "معركة أغوردات الأولى",
+  "fr": "première bataille d'Agordat",
+  "desc": "1890 battle",
+  "sitelinks": 7,
+  "wiki_en": "First Battle of Agordat",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q604356",
+  "en": "Battle of Tamai",
+  "ar": "معركة تاماي",
+  "fr": "bataille de Tamai",
+  "desc": "1884 battle of the Mahdist War",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Tamai",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 18.95,
+   "lon": 37.183333333333
+  }
+ },
+ {
+  "id": "Q4871647",
+  "en": "Battle of Malakal",
+  "ar": "معركة ملكال",
+  "fr": "bataille de Malakal",
+  "desc": "2006 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Malakal",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 9.55,
+   "lon": 31.65
+  }
+ },
+ {
+  "id": "Q25753955",
+  "en": "Battle of Juba",
+  "fr": "Bataille de Djouba",
+  "desc": "2016 battle during the South Sudanese Civil War",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Juba (2016)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 4.85,
+   "lon": 31.6
+  }
+ },
+ {
+  "id": "Q117842500",
+  "en": "Operation Kaveri",
+  "ar": "عملية كافيري",
+  "desc": "2023 operation of the Indian Armed Forces",
+  "sitelinks": 6,
+  "wiki_en": "Operation Kaveri",
+  "kind": [
+   "Q645883",
+   "Q606332"
+  ]
+ },
+ {
+  "id": "Q120355509",
+  "en": "Battle of Kutum",
+  "ar": "معركة كتم",
+  "fr": "bataille de Koutoum",
+  "desc": "battle during the Darfur campaign of the 2023 Sudan conflict",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Kutum",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q665983",
+  "en": "Second Battle of Agordat",
+  "ar": "معركة أغوردات الثانية",
+  "fr": "deuxième bataille d'Agordat",
+  "desc": "1893 battle",
+  "sitelinks": 6,
+  "wiki_en": "Second Battle of Agordat",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2984893",
+  "en": "Battle of Serobeti",
+  "ar": "معركة سيروبيتي",
+  "fr": "combat de Serobeti",
+  "desc": "1892 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Serobeti",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2890200",
+  "en": "Battle of Tofrek",
+  "ar": "معركة توفريك",
+  "fr": "bataille de Tofrek",
+  "desc": "1885 battle",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Tofrek",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q3687151",
+  "en": "Capture of Kassala",
+  "fr": "front du Nord",
+  "desc": "allied campaign in East Africa during World War II (1940–1941)",
+  "sitelinks": 5,
+  "wiki_en": "Northern front, East Africa, 1940",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 16,
+   "lon": 36
+  }
+ },
+ {
+  "id": "Q4872453",
+  "en": "Battle of Suakin",
+  "ar": "معركة سواكن",
+  "fr": "bataille de Suakin",
+  "desc": "1888 battle of the Mahdist War",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Suakin",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q110192510",
+  "en": "Battle of Dongola",
+  "ar": "معركة دنقلا (1276)",
+  "desc": "1276 battle between Egyptian Mamluk Sultanate and Kingdom of Makuria in Nubia",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Dongola (1276)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q120355325",
+  "en": "Battle of Kadugli",
+  "ar": "معركة كادوقلي",
+  "desc": "ongoing siege in Kaduqli, South Kordofan State, Sudan",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Kadugli",
+  "kind": [
+   "Q178561",
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q123027439",
+  "en": "Abyei border conflict",
+  "ar": "صراع حدود أبيي",
+  "desc": "2022–present conflict in South Sudan",
+  "sitelinks": 5,
+  "wiki_en": "Abyei border conflict",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q123915813",
+  "en": "Battle of Wad Madani",
+  "ar": "معركة ود مدني",
+  "fr": "bataille de Wad Madani",
+  "desc": "battle of War in Sudan (2023)",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Wad Madani",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q124485448",
+  "en": "Siege of Babanusa",
+  "ar": "حصار بابنوسة",
+  "desc": "2024 military siege of Babanusa",
+  "sitelinks": 5,
+  "wiki_en": "Siege of Babanusa",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q129931412",
+  "en": "Arbaat Dam collapse",
+  "ar": "انهيار سد أربعات",
+  "fr": "effondrement du barrage d'Arbaat",
+  "desc": "dam failure and resulting flooding in Sudan",
+  "sitelinks": 5,
+  "wiki_en": "Arbaat Dam collapse",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q138011825",
+  "en": "Jonglei clashes (2025–present)",
+  "fr": "Affrontements de Jonglei",
+  "desc": "clashes in South Sudan",
+  "sitelinks": 5,
+  "wiki_en": "Jonglei clashes (2025–present)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q139939432",
+  "en": "2026 Blue Nile campaign",
+  "ar": "حملة النيل الأزرق 2026",
+  "desc": "ongoing military campaign in Sudan",
+  "sitelinks": 5,
+  "wiki_en": "2026 Blue Nile campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q1164679",
+  "en": "First and Second Battles of El Teb",
+  "ar": "معركة التيب",
+  "fr": "première bataille d'El Teb",
+  "desc": "1884 battle",
+  "sitelinks": 5,
+  "wiki_en": "First and second battles of El Teb",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 18.61111111,
+   "lon": 37.68527778
+  }
+ },
+ {
+  "id": "Q2888625",
+  "en": "Battle of Ginnis",
+  "ar": "معركة جينس",
+  "fr": "bataille de Ginnis",
+  "desc": "1885 battle of the Mahdist War",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Ginnis",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 20.82047,
+   "lon": 30.49446
+  }
+ },
+ {
+  "id": "Q5452518",
+  "en": "First Battle of Heglig",
+  "fr": "première bataille de Heglig",
+  "desc": "2012 battle",
+  "sitelinks": 4,
+  "wiki_en": "First Battle of Heglig",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q11023828",
+  "en": "Sudanese goat marriage incident",
+  "desc": "2006 viral news story",
+  "sitelinks": 4,
+  "wiki_en": "Sudanese goat marriage incident",
+  "kind": [
+   "Q1190554",
+   "Q5939681"
+  ]
+ },
+ {
+  "id": "Q18161416",
+  "en": "Battle of Aba",
+  "ar": "معركة آبا",
+  "fr": "bataille d'Aba",
+  "desc": "1881 First battle of the Mahdist War",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Aba",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q118076388",
+  "en": "Operation Sagittaire",
+  "ar": "عملية القوس",
+  "fr": "opération Sagittaire",
+  "desc": "2023 military operation",
+  "sitelinks": 4,
+  "wiki_en": "Operation Sagittaire",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q119821890",
+  "en": "Siege of El Obeid",
+  "ar": "حصار الأبيض",
+  "desc": "siege in the 2023 Sudan conflict",
+  "sitelinks": 4,
+  "wiki_en": "Siege of El Obeid",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q120355495",
+  "en": "Siege of Zalingei",
+  "ar": "حصار زالنجي",
+  "fr": "siège de Zalingei",
+  "desc": "siege during the Darfur campaign of the 2023 Sudan conflict",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Zalingei",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q121023675",
+  "en": "Battle of Foro Baranga",
+  "ar": "اشتباكات فورو بارانغا 2023",
+  "desc": "ongoing battle in the 2023 Sudan conflict",
+  "sitelinks": 4,
+  "wiki_en": "2023 Foro Baranga clashes",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q130251365",
+  "en": "Battle of Dilling",
+  "ar": "معركة الدلنج",
+  "desc": "ongoing battle in Sudan",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Dilling",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q131626187",
+  "en": "Battle of Madana",
+  "ar": "معركة مادانا",
+  "desc": "1887 battle between the Ethiopian Empire and Mahdist Sudan",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Madana",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q133284094",
+  "en": "Battle of Jebel Moya",
+  "ar": "معركة جبل موية",
+  "desc": "2024 battle",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Jebel Moya",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q136352241",
+  "en": "Kordofan campaign",
+  "ar": "حملة كردفان",
+  "desc": "2023–present military campaign",
+  "sitelinks": 4,
+  "wiki_en": "Kordofan campaign (2023–present)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q2888593",
+  "en": "Battle of Gedaref",
+  "ar": "معركة القضارف",
+  "fr": "bataille de Gedaref",
+  "desc": "1898 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Gedaref",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q18406419",
+  "en": "Nubian War",
+  "fr": "guerre nubienne",
+  "sitelinks": 3,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q27627673",
+  "en": "Battle of Abu Hamed",
+  "fr": "bataille d'Abu Hamed",
+  "desc": "1897 battle of the Mahdist War",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Abu Hamed",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q105046589",
+  "en": "2021 Darfur clashes",
+  "ar": "اشتباكات دارفور 2021",
+  "fr": "affrontements de 2021 au Darfour",
+  "desc": "fatal civil disturbance",
+  "sitelinks": 3,
+  "wiki_en": "2021 Darfur clashes",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q109284488",
+  "en": "Egyptian Invasion of Kerma",
+  "ar": "الغزو المصري لمملكة كرمة",
+  "desc": "Egyptian invasion of Kerma (Sudan) in 1504 BC",
+  "sitelinks": 3,
+  "wiki_en": "Egyptian Invasion of Kerma",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q117811229",
+  "en": "Blue Nile clashes (2022–2023)",
+  "desc": "clashes in the Blue Nile state in southeastern Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Blue Nile clashes (2022–2023)",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q117866115",
+  "en": "Operation Raus aus Khartum",
+  "ar": "عملية رأس الخرطوم",
+  "desc": "2023 evacuation operation",
+  "sitelinks": 3,
+  "wiki_en": "Operation Raus aus Khartum",
+  "kind": [
+   "Q645883",
+   "Q606332"
+  ]
+ },
+ {
+  "id": "Q119780528",
+  "en": "Battle of Omdurman (2023 onwards)",
+  "desc": "ongoing battle in Omdurman, Khartoum state, Sudan",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Omdurman (2023)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q121015221",
+  "en": "Battle of Kabkabiya",
+  "ar": "معركة كبكابية",
+  "fr": "Bataille de Kabkabiya",
+  "desc": "ongoing battle in the 2023 Sudan conflict",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Kabkabiya",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q133445789",
+  "en": "2025 Nasir clashes",
+  "fr": "Affrontements de 2025 à Nasir",
+  "desc": "clashes in Nasir, South Sudan",
+  "sitelinks": 3,
+  "wiki_en": "2025 Nasir clashes",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 8.606944444444444,
+   "lon": 33.04388888888889
+  }
+ },
+ {
+  "id": "Q136679122",
+  "en": "Battle of Gabal El Uweinat",
+  "ar": "معركة جبل العوينات",
+  "desc": "2025 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Gabal El Uweinat",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2888723",
+  "en": "Battle of Guté Dili",
+  "ar": "معركة جوتيديلي",
+  "fr": "bataille de Gute Dili",
+  "desc": "1888 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Guté Dili",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q28806159",
+  "en": "Battle of Rejaf",
+  "fr": "bataille de Redjaf",
+  "desc": "battle fought on 17 February 1897 between the Belgian-led forces of the Congo Free state and Mahdist rebels in South Sudan.",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Rejaf",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2935407",
+  "en": "Sudan campaign",
+  "fr": "campagne du Soudan",
+  "sitelinks": 2,
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q6504822",
+  "en": "Agok Skirmish",
+  "desc": "2012 battle",
+  "sitelinks": 2,
+  "wiki_en": "Agok skirmish",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q6504894",
+  "en": "Second Battle of Heglig",
+  "desc": "2012 battle",
+  "sitelinks": 2,
+  "wiki_en": "Second Battle of Heglig",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q97358505",
+  "en": "Battle of Bor",
+  "desc": "2013 one of the first battles of the South Sudanese Civil War",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Bor",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 6.2125,
+   "lon": 31.560833333333335
+  }
+ },
+ {
+  "id": "Q105298180",
+  "en": "Battle of Dabarki",
+  "ar": "معركة دبركي",
+  "desc": "1848 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Dabarki",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.51,
+   "lon": 30.87
+  }
+ },
+ {
+  "id": "Q115517775",
+  "en": "Battle of Suakin",
+  "desc": "1541 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Suakin (1541)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q123989971",
+  "en": "Fourth battle of Dongola",
+  "desc": "1287 battle between Egyptian Sultanate and Kingdom of Makuria in Nubia",
+  "sitelinks": 2,
+  "wiki_en": "Fourth battle of Dongola",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q131309766",
+  "en": "Battle of Dinder",
+  "desc": "2024 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Dinder",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q137168156",
+  "en": "Battle of Al Maliha",
+  "desc": "battle in Sudan",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Al Maliha",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q137478992",
+  "en": "Battle of En Nahud",
+  "ar": "معركة عين ناهود",
+  "desc": "2025 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of En Nahud",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q139073213",
+  "en": "2023 Malakal refugee camp clashes",
+  "ar": "اشتباكات مخيم ملكال للاجئين 2023",
+  "sitelinks": 2,
+  "wiki_en": "2023 Malakal refugee camp clashes",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q139146903",
+  "en": "Battle of Barah",
+  "ar": "معركة باراه",
+  "desc": "2026 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Bara",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q139892210",
+  "en": "Second Battle of Dilling",
+  "ar": "معركة الدلنج الثانية",
+  "desc": "2026 battle",
+  "sitelinks": 2,
+  "wiki_en": "Second Battle of Dilling",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141221619",
+  "en": "2026 Kauda clashes",
+  "desc": "ongoing battle in the 2023 Sudan conflict",
+  "sitelinks": 2,
+  "wiki_en": "2026 Kauda clashes",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q142642613",
+  "en": "Abu Jummayza's uprising",
+  "desc": "1888–1889 rebellion",
+  "sitelinks": 2,
+  "wiki_en": "Abu Jummayza's uprising",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q2888969",
+  "en": "Battle of Kufit",
+  "fr": "bataille de Kufit",
+  "desc": "1885 battle called Kufit between Ethiopian forces and Mahdist Sudanese forces",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Kufit",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q128199113",
+  "en": "Turan-Shah's Nubian campaign",
+  "ar": "حملة توران شاه على النوبة",
+  "desc": "1173 military campaign in Nubia",
+  "sitelinks": 2,
+  "wiki_en": "Turan-Shah's Nubian campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q22684531",
+  "en": "Khartoum Agreement 1974",
+  "ar": "اتفاقية الخرطوم 1974",
+  "sitelinks": 1,
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q50415444",
+  "sitelinks": 1,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q112427699",
+  "en": "Battle of Wad Kaltabu",
+  "desc": "1837 Ethiopian-Egyptian battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Wad Kaltabu",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q133321750",
+  "en": "Capture of Al-Fulah",
+  "desc": "2024 battle",
+  "sitelinks": 1,
+  "wiki_en": "Capture of Al-Fulah",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q136513715",
+  "en": "2023 Kosti clashes",
+  "sitelinks": 1,
+  "wiki_en": "2023 Kosti clashes",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q137134674",
+  "en": "Battle of Hafir",
+  "desc": "Last major engagement in The Anglo-Egyptian expedition of Sudan",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Hafir",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q139760413",
+  "en": "Battle of Tina",
+  "desc": "2003 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Tina (2003)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141208014",
+  "en": "Battle of Kurmuk",
+  "desc": "2026 battle in Sudan",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Kurmuk",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141660007",
+  "en": "Battle of El Geteina",
+  "desc": "2023–2025 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of El Geteina",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141758287",
+  "en": "Battle of Ed Daein",
+  "desc": "2023 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Ed Daein",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q142573921",
+  "en": "Second Battle of En Nahud",
+  "desc": "military operation in West Kordofan",
+  "sitelinks": 1,
+  "wiki_en": "Second Battle of En Nahud",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2889929",
+  "en": "Battle of Sar Weha",
+  "fr": "bataille de Sar Weha",
+  "desc": "1888 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q3119151",
+  "en": "Ethiopian-Mahdist War",
+  "fr": "guerre éthio-mahdiste",
+  "sitelinks": 1,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q130283806",
+  "en": "Battle of Hannik",
+  "desc": "1585 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Hannik",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140700667",
+  "en": "Battle of Juba",
+  "desc": "1992 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Juba (1992)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 4.85,
+   "lon": 31.6
+  }
+ }
+]

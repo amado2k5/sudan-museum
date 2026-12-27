@@ -1,0 +1,15 @@
+# HDX datasets for Sudan (27 Dec 2026): "<dataset name> <folder or path> [formats or -] [file-name regex]". hdx.py accepts open licences only.
+# Outlines are each one source's drawing, with its date. Lists of attacks, of areas of control and of refugee sites are left out on purpose.
+cod-ab-sdn places/hdx/cod-ab-sdn geojson,xlsx
+cod-ab-ssd places/hdx/cod-ab-ssd geojson,xlsx
+sudan-administrative-boundaries-2 places/hdx/sudan-administrative-boundaries-2 -
+sudan-administrive-boundaries-1 places/hdx/sudan-administrative-boundaries-1 -
+sudan-settlement-26-july-2020 places/hdx/sudan-settlement-2020 -
+sudan-river-nile-line places/hdx/sudan-river-nile-line -
+sudan-languages scripts-and-languages/hdx/sudan-languages -
+hotosm_sdn_cultural_places places/hdx/hotosm-cultural-places geojson,html
+hotosm_ssd_cultural_places places/hdx/hotosm-cultural-places-south-sudan geojson,html
+hotosm_sdn_waterways places/hdx/hotosm-waterways geojson,html
+hotosm_sdn_railways places/hdx/hotosm-railways geojson,html
+cod-ps-sdn modern/hdx/cod-ps-sdn -
+sdn-rainfall-subnational modern/hdx/rainfall -

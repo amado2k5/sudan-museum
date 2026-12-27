@@ -1,0 +1,10 @@
+{
+ "country": "southsudan",
+ "note": "Only for the place list: South Sudan, told by Sudan's museum up to 9 July 2011.",
+ "gazetteer": {
+  "wikidata_country": "Q958",
+  "osm": "~/.cache/gaz/ss-places.osm.pbf",
+  "osm_outline": "~/.cache/gaz/ss-border.geojson",
+  "osm_note": "place=* nodes of osm/extracts/sudan.osm.pbf inside relation 1656678 (South Sudan as OpenStreetMap drew it on 21 December 2026): one source, one date, no ruling."
+ }
+}

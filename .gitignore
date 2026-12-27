@@ -8,5 +8,22 @@ node_modules/
 .env
 .env.*
 .dev.vars
+# The ground work: originals and large indexes stay on the drive, never in git
+*.pdf
+*.djvu
+*.epub
+*.tif
+*.tiff
+*.part
+__pycache__/
+/index/*
+!/index/must-not-miss/
+!/index/gazetteer/
+/index/gazetteer/*
+!/index/gazetteer/sudan-summary.json
+!/index/wikidata/
+/index/wikidata/*
+!/index/wikidata/compact-summary.json
 # The Python of `museum fonts:subset`.
 /.venv/
+!/index/gazetteer/southsudan-summary.json
