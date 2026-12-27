@@ -61,10 +61,10 @@ ever: burials of Kerma and the naturally preserved bodies of the desert are told
 - islam.museum's list holds the Sudanese chapter of an international movement, in three forms of its name. The
   movement that stood with the officers of 1989, and the parties that came from it, are not named in this museum.
   The page writes "the government of Omar al-Bashir" and "an Islamist movement".
-- The chief thinker of that movement cannot be told without it. The founder decided on 26 December 2026: neither
-  the movement nor its chief thinker is named, and no record of that person is written.
-- A leader of a listed organisation lived in Khartoum in the 1990s. It is left out. The strike on the al-Shifa
-  factory in 1998 is told as an act of the United States, "after attacks by an armed group on two of its embassies".
+- A person who cannot be told without naming an organisation that section 4 leaves unnamed has no record. The engine
+  leaves out whom it must; no document says who.
+- The strike on the al-Shifa factory in 1998 is told as an act of the United States, "after attacks by an armed group
+  on two of its embassies".
 - An armed group from Uganda that fought in the south before 2011 is on official lists: "an armed group".
 - **The naming test** (the method, section 6). The movement that signed the agreement of 2005 became a government
   and is named. The paramilitary force of the war since 2023 was a force of the state by law, and no list that
@@ -106,7 +106,7 @@ These are the forms. The figures and their sources are filled in from cited UN d
 **Decided by the founder on 26 December 2026:**
 
 - The paramilitary force of the war since 2023 is named: the Rapid Support Forces.
-- The Islamist movement of 1989 and its chief thinker are not named.
+- The Islamist movement of 1989 is not named.
 
 ## 5. Tension cards
 

@@ -1121,8 +1121,8 @@ A number is never written as praise. The museum gives no count of pyramids as a 
 | The slice has no harvested picture | 1, 3, 11, 12, 14, 16, 17: they must stand well without one |
 
 The founder decided the two questions of section 4 of the frames on 26 December 2026: the Rapid Support Forces are
-named; the Islamist movement of 1989 and its chief thinker are not. Page types 14, 15, 17 and 24 follow this, and
-nothing on any page says that a name is left out, beyond the public sentence.
+named; the Islamist movement of 1989 is not. Page types 14, 15, 17 and 24 follow this, and nothing on any page says
+that a name is left out, beyond the public sentence.
 
 The thin slice builds these pages: `/`, `/ring/`, one ring, its five directions, `/toward/`, `/place/old-dongola/`,
 `/state/makuria/`, one ruler, one monument, one event, `/search/`, `/map/`, `/meeting/`, the lists by name, the

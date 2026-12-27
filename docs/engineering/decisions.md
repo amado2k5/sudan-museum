@@ -96,8 +96,9 @@ editorial method's (section 4).
 
 **Decided.** For the war since 2023 the museum names both sides: the army, and the Rapid Support Forces, "a
 paramilitary force that the state created in 2013 and joined to its forces by law in 2017". The Islamist movement of
-1989 and its chief thinker are not named, and that person has no record. The founder decided both on 26 December
-2026.
+1989 is not named. The founder decided both on 26 December 2026. A person who cannot be told without naming an
+organisation that section 4 of the frames leaves unnamed has no record. The engine leaves out whom it must; no
+document says who.
 
 **Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). The founder decided the
 open names on 26 December 2026; `05-editorial-frames.md` records each one.
