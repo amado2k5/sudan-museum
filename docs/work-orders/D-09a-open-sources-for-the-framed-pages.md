@@ -111,7 +111,7 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
    | `group/ansar` | D-30d | `Ansar's own account`, `Academic consensus` or `Academic debate` | the Ansar's own body and its printed prayers; open journals on the Mahdi's followers after 1898 |
    | `group/khatmiyya` | D-30d | `Khatmiyya's own account`, `Academic consensus` or `Academic debate` | the order's own pages and its book of the birth of the Prophet, out of copyright; the article of Yerinde 2008 |
 
-   **Begin with the leads:** `/Volumes/country-build/work/design/leads/sudan-chatgpt.md`, `/Volumes/country-build/work/design/leads/sudan-gemini.md`. ChatGPT and Gemini named them on 27 December 2026; nobody has opened them. A lead is no source: titles, authors and addresses can be wrong, and a row marked `closed` is a link at most. Each one passes the same test as every other text.
+   **Begin with the leads:** `/Volumes/country-build/work/design/leads/sudan-chatgpt.md`, `/Volumes/country-build/work/design/leads/sudan-gemini.md`. ChatGPT and Gemini named them on 27 December 2026; nobody has opened them. A lead is no source: titles, authors and addresses can be wrong. Each one passes the same test as every other text.
 
    **Then the rows that already count as in hand,** in every framed order of this folder, files of the harvest included: open each one, and write into `## Found` with page or paragraph what it says on the subject. A document that does not speak of its subject, that nobody can read, or that speaks for somebody else counts as missing from then on, and is looked for like the others. An official position never rests on a text that is silent on the matter. One study alone is no consensus.
 
