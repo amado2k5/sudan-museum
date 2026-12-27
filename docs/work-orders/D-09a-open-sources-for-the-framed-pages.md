@@ -111,6 +111,8 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
    | `group/ansar` | D-30d | `Ansar's own account`, `Academic consensus` or `Academic debate` | the Ansar's own body and its printed prayers; open journals on the Mahdi's followers after 1898 |
    | `group/khatmiyya` | D-30d | `Khatmiyya's own account`, `Academic consensus` or `Academic debate` | the order's own pages and its book of the birth of the Prophet, out of copyright; the article of Yerinde 2008 |
 
+   **Then the rows that already count as in hand,** in every framed order of this folder, files of the harvest included: open each one, and write into `## Found` with page or paragraph what it says on the subject. A document that does not speak of its subject, that nobody can read, or that speaks for somebody else counts as missing from then on, and is looked for like the others. An official position never rests on a text that is silent on the matter. One study alone is no consensus.
+
 4. **A text counts as found** when all four are true. Otherwise go on searching, and name it in the second table with what it lacks.
    - You opened it and stand at the place that speaks on the subject of the page. A text that says one sentence on it is too little: an account has 100 words or more.
    - Its holder is the holder of the label: a scholar for the academic account; the state itself or its own news agency, with a day, for an official position; the court for its finding; a member or a body of the community for an own account. A text of theirs that a scholar prints word for word counts, and the row names both; what a historian or a newspaper reports of them does not.
