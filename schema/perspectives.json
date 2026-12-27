@@ -1,5 +1,5 @@
 {
- "about": "The labels and the frames of The Confluence (docs/engineering/05-editorial-frames.md). `labels` is the closed list of section 1 of that document, as far as the slice needs it and as far as it names a holder in full; the label of a community's own account, of a state or of a body is added with the first page that uses it. `frames` holds one frame: the row on the coming of Christianity and of Islam and the treaty called the baqt, kinds E and F. The page is of kind F (section 7 of that document), so its order is that of the Islamic era: Sunni sources, the academic view, every other tradition.",
+ "about": "The labels and the frames of The Confluence (docs/engineering/05-editorial-frames.md). `labels` is the closed list of section 1 of that document, as far as the slice needs it and as far as it names a holder in full; the label of a community's own account, of a state or of a body is added with the first page that uses it. `frames` holds one frame: the row on the coming of Islam and the treaty called the baqt, kinds F and E. The page is of kind F (section 7 of that document), so its order is that of the Islamic era: Sunni sources, the academic view, every other tradition.",
  "labels": [
   "As Sunni tradition tells it",
   "As Sufi tradition tells it",
