@@ -62,7 +62,7 @@ wording stands in the head of each order.
 | D-54a | [The kings of Kush who ruled Egypt; the coming of Christianity](D-54a-kings-of-kush-in-egypt-and-the-coming-of-christianity.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 2 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
 | D-54b | [The coming of Islam to Nubia; the first Funj king; the saints of the Nile](D-54b-the-coming-of-islam-the-funj-and-the-saints-of-the-nile.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 3 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
 | D-55 | [The gold of Queen Amanishakheto; the finds of Kerma; the wall paintings of Faras; human remains](D-55-the-gold-of-amanishakheto-kerma-faras-and-remains.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
-| D-60 | [The maps](D-60-maps.md) | D-02, D-04, D-66, E-09, E-15, extract and terrain | every other order of groups A and B after D-04 and D-66; it changes no record | Sonnet | yes | frame `[21.5, 3, 39, 23.5]`, zooms 4 to 12; the number of tiles comes from the plan of the … |
+| D-60 | [The maps](D-60-maps.md) | D-02, D-04, D-66, E-09, E-15, extract and terrain | every other order of groups A and B after D-04 and D-66; it changes one key, `geop`, in … | Sonnet | yes | frame `[21.5, 3, 39, 23.5]`, zooms 4 to 12; the number of tiles comes from the plan of the … |
 | D-61 | [Search](D-61-search.md) | D-09, D-31 | every other order of group B; it changes `schema/search.json` and … | Sonnet | no | 50 guides, 12 typed queries and 40 known people (`floors` of `museum.json`), and a list of … |
 | D-62 | [The graph](D-62-graph.md) | D-09 | every other order of group B | Haiku | no | the number of records after D-09; limits 170,000 nodes and 340,000 relations (85% is … |
 | D-63 | [The landing pages and the coil](D-63-landing-pages-and-home.md) | D-10 to D-19d, D-20 to D-24, D-66 | D-50a to D-55, D-61, D-62, D-64 | Opus for the words; Sonnet for the templates | no | the first page and the landing pages of sections 2.1, 2.2, 2.5, 2.7 to 2.9 and 2.27, and 70 … |
@@ -73,7 +73,7 @@ wording stands in the head of each order.
 | D-71 | [Ready to open](D-71-ready-to-open.md) | D-70 | nothing | Sonnet; the reader Opus | yes | 8 journeys, 5 workflows, one list of launch checks |
 | D-72 | [After the founder's first deploy](D-72-after-the-first-deploy.md) | D-71, the first deploy | D-81 | Sonnet | no | one deploy; a second one of at most 50 changed files |
 | D-80 | [The final import](D-80-final-import.md) | D-09, D-65, the state FINAL; for its last step the orders that fill the floors | D-70 to D-72 wait for it when it starts first; else nothing | Sonnet; Opus for the looks and the reader | yes | the difference between the count of that day and the counts in the pull requests of D-02 to … |
-| D-81 | [A second language, proved on ten pages](D-81-second-language.md) | D-63; question 2 of the README | D-72; D-80 | Opus; the reader Opus, and a person who speaks the language if the founder names one | yes | 10 pages and the strings of `site/strings/en.json` (285 on 26 December 2026, counted with … |
+| D-81 | [A second language, proved on ten pages](D-81-second-language.md) | D-63; question 1 of the README | D-72; D-80 | Opus; the reader Opus, and a person who speaks the language if the founder names one | yes | 10 pages and the strings of `site/strings/en.json` (285 on 26 December 2026, counted with … |
 
 ## What can run at the same time
 
@@ -95,18 +95,17 @@ wording stands in the head of each order.
 
 ## Open for the founder
 
-Three questions, each with the advice of these orders beside it. The founder's decisions of 26 December 2026 are not asked again; the nine sentences of section 4 of the frames and the name of the Rapid Support Forces are among them.
+Two questions, each with the advice of these orders beside it. The founder's decisions of 26 December 2026 are not asked again; the nine sentences of section 4 of the frames and the name of the Rapid Support Forces are among them.
 Until an answer is there, the stricter reading holds, as each row says.
 
 | No. | Question | Answers to choose from | Waits | Until the answer |
 |---|---|---|---|---|
-| 1 | The frames say that every map carries both lines at the Hala'ib Triangle, and the line of each official position at Bir Tawil and al-Fashaga. The harvest has no such lines with clear terms. From which source are they drawn? | (a) From the UN's own geodata, after its terms are cleared in writing. (b) From the public-domain boundary data of the United States Department of State, compared with the texts of 1899 and 1902 and with the award on Abyei: the advice of these orders. (c) No line, for good: the notes alone. | D-60, for the lines only | No line is laid there, also not as an overlay. The two notes stand under every map. |
-| 2 | Which language comes first after English? | (a) Arabic: the advice of these orders. (b) Nobiin or Beja, for a few pages. (c) None before the museum has been open for some months. | D-81 | English alone; every name in its own tongues. |
-| 3 | May anybody write to an institution or a community: the holders of the gold and of the paintings of Faras, Sudan's own museum service, Nubian and Beja societies, the archive “Tales of Jewish Sudan”? Any contact is the founder's. | (a) The founder writes, from a list that D-55 and D-30a to D-30d hand over. (b) The founder writes to communities only. (c) Nobody writes. | nothing; the orders go on | Nobody writes to anybody. Open pages are read and cited. |
+| 1 | Which language comes first after English? | (a) Arabic: the advice of these orders. (b) Nobiin or Beja, for a few pages. (c) None before the museum has been open for some months. | D-81 | English alone; every name in its own tongues. |
+| 2 | May anybody write to an institution or a community: the holders of the gold and of the paintings of Faras, Sudan's own museum service, Nubian and Beja societies, the archive “Tales of Jewish Sudan”? Any contact is the founder's. | (a) The founder writes, from a list that D-55 and D-30a to D-30d hand over. (b) The founder writes to communities only. (c) Nobody writes. | nothing; the orders go on | Nobody writes to anybody. Open pages are read and cited. |
 
 **Settled by the lead on 26 and 27 December 2026, and written into the orders:** the four rings from Turkish and Egyptian rule to the Republic each have a text of 300 to 600 words, read by two
 readers (D-19a to D-19d); the page on Wadi Halfa and Nubia in 1964 is of the kind A, with the Nubian account after the scholars and the states, and the Nubians' own page is of the kind D (D-50b, D-30a);
-the map reaches 3° north, draws no border, and has the line of 9 July 2011 as an overlay that is off at first (D-60); the order of the accounts for the kinds D, E, F and G, as the rows of the frames have it; the stories are
+the map reaches 3° north, draws no border, and has the line of 9 July 2011 as an overlay that is off at first (D-60); the Hala'ib Triangle, Bir Tawil, Abyei and al-Fashaga get no line on any map, also not as an overlay: the notes stand under the map, and the page tells the lines in words (decision E30 of the engine); the order of the accounts for the kinds D, E, F and G, as the rows of the frames have it; the stories are
 chosen by count (D-40); a people with a published source of its own gets a label (D-53).
 
 **Decided in these orders, for the lead to look at:** the line between the directions is the line between states, with the Butana in the east (D-02); the chief place of a direction
@@ -275,7 +274,8 @@ The founder saves the papers by hand, from a list that the ground-work session k
 4. **The label `Finding of <body>`** stands on a page only when the body's own words were read, in the paper or by rule 3. Else it is left out of `labels` of the frame.
 5. **The closing part of the page names the gap,** after `:: end`: “The museum has not read <paper, number>. The site of the <United Nations or UNESCO> is closed to its programs. <What is therefore missing here.>”
 6. A figure of section 4 of the frames whose paper was not read stays out, with its clause. When the paper comes, the page's order is opened again, with two fresh readers (D-80).
-7. Before any page is opened, its host's `robots.txt` is read, in a command of its own, and its answer looked at. A host that disallows our reader or refuses it is cited by link only.
+7. `www.ohchr.org` has an open `robots.txt`, and still answered our program with 403 for one page on 26 December 2026. Ask such a host once; a refusal is not gone round.
+8. Before any page is opened, its host's `robots.txt` is read, in a command of its own, and its answer looked at. A host that disallows our reader or refuses it is cited by link only.
 
 ### A new source
 
@@ -345,7 +345,9 @@ The engine's README gets a part with this name; it binds. In this museum these f
 | `ingest/maps.json`, `schema/geo/` | D-02 (`units`, `pairs`, the outline), D-60 (every other key, the water; `derived/tiles/tiles.json`) | one after the other; D-60 changes nothing of D-02 |
 | `schema/kinds.json` | D-07 | adds two kinds of a route |
 | `ingest/reports/private-lists.json` | every order that changes `content/`, `data/`, `schema/`, `ingest/` or `site/` | never merged by hand: merge `main`, run `private:check --on <today>`, commit |
-| `ingest/frames.json` | D-30a to D-30d, D-50a to D-55, D-53 | add rows, change no other row |
+| `ingest/frames.json` | D-30a to D-30d, D-50a to D-55, D-53 | add rows, change no other row; no row for a page that waits |
+| `schema/own-voice.json` | D-04 first, then every order that needs an official name with a refused word | add rows, sorted by name, merged row by row (“Settled names that hold a refused word”) |
+| `site/promises.json` | D-06 (`media`), D-60 (`atlas`, `search`), D-64, and the first order with a page of a new family: `route` D-07; `group` D-30a; `topic` D-31, D-50a or whichever is merged first | one line for each family, never twice; `about` is corrected when it is no longer true. After a build `node .engine/tools/deploy/smoke.mjs --files-only` passes |
 | `schema/sources.json`, `data/source/`, `ingest/stamps.json`, `ingest/state.json` | D-01, and every order that cites something new (“A new source”) | add rows; after `main` is merged in, `museum ingest base` runs again and settles the last three |
 | `schema/holders.json` | D-01, D-55, D-80 | add rows, change no other row |
 | `ingest/selected/communities.json`, `data/group/` | D-30a, D-30b, D-30c, D-30d | one after the other, in this order |
@@ -486,12 +488,17 @@ accounts: D to G) of `docs/engineering/03-information-architecture.md`. The patt
    published statement of that state with its date, or the community's own account.
    **What counts as a community's own account:** a text whose author or publisher belongs to it, named and dated in the first sentence of the account; also when a scholar prints it, with that scholar
    named. A colonial officer, a traveller or a novelist from outside is never its voice. Each order says yes or no for its sources.
-4. **An account that has no source.** It is never filled from another's words. **One** account of a page may say openly that nothing was found: it stands under its label with this one sentence, “The museum has
-   found no published text of <holder> on this.”, and the readers answer `gap-stated`. The check `frames` asks for a source under each label, so the sentence cites the catalogue or the list in which the
-   museum looked. **With two such gaps, or without the own account on the page of a community itself (kind D), the page waits:** its record keeps `below-floor`, no row of `frames` and no text are
-   committed, one row in `docs/work-orders/QUESTIONS.md` names each source that is wanted, and the other pages of the order are merged without it. A page with fewer than two accounts waits too.
-   **A finding of the United Nations or UNESCO whose paper was not read is no such gap:** its label is left out, and the closing part of the page, after `:: end`, names the paper (“The papers of the
-   United Nations and UNESCO”).
+4. **An account that has no source** is never filled from another's words. Three kinds of account are **needed**: the academic view; the official position of the state whose act or claim the page tells; the own account of each
+   people that suffered it. A finding of a court, a commission or a body of the UN is needed when it is the only source of the core. Every other label of the row is **wished**. The table “Each account has its document” of the order
+   says it for each label.
+   - **A needed account without a source** is the one stated gap that a page may have. It stands under its label with one sentence, which begins exactly “The museum has found no published text of” (“The museum has found no
+     published text of the Azande on this war.”), and the readers answer `gap-stated`. The check `frames` asks for a source under each label, so the sentence cites the catalogue or the list in which the museum looked.
+   - **Two needed accounts without a source,** or the missing own account on the page of a community itself (kind D): the page waits (“A page that waits”).
+   - **A wished account without a source:** its label is not in the frame of this page, and the closing part, after `:: end`, says in one sentence whose account the museum has not read. It is no gap, and no page waits for it.
+   - **At least two accounts with a source, always.** With fewer the page waits.
+   - **Nobody writes a gap before the look.** The first step of each order looks for every missing needed account, and `docs/work-orders/proof/<id>-looked.md` says where.
+   - **An official position has a dated document** that speaks for that state: a statement of its ministry or its head, a law, a treaty that it signed, a speech before its parliament. What a newspaper says of it is none.
+   - **A finding of the United Nations or UNESCO whose paper was not read:** its label is left out, and the closing part names the paper (“The papers of the United Nations and UNESCO”).
 5. **The words that people use:** each word that the row leaves to others, with who uses it and a source.
 6. **A doubt that a cited source states** about the page's central fact is told in the core and attributed.
 7. **A source is read to its outcome.** A judgment is cited with its appeal, a claim with its answer, a count with its
@@ -505,8 +512,8 @@ accounts: D to G) of `docs/engineering/03-information-architecture.md`. The patt
     `content/reviews/pages.json`. A change of one word makes the line stale: read again.
 11. **The build makes the page only when the line stands** and holds for the present words. Before that `dist/` has no page, and that is right. After the line: `npm run build`, then `node .engine/bin/museum.ts addresses:lock`, and commit `site/addresses.lock`.
     **The frame on the record.** A record by hand carries `x.frame` itself. No importer writes it: a record that an importer made (a person, a state, a place) gets the row `"<id>": "<frame>"` in
-    `ingest/frames.json`, and the import puts `x.frame` on it. It stops at an id that no record has, and at a frame that `schema/perspectives.json` does not know. Until the two readers' lines stand
-    the record has the flag `below-floor`, so no page and no link; after them run the import once more. **The flag `contested` stays for good:** no order removes a flag of `schema/flags.lock.json`.
+    `ingest/frames.json`, and the import puts `x.frame` on it. It stops at an id that no record has, and at a frame that `schema/perspectives.json` does not know. Within the order, until the two readers' lines
+    stand, the record has the flag `below-floor`, so no page and no link; after them run the import once more. **What is merged is a page with both lines, or a page that waits;** the next passage says what that one may leave behind. **The flag `contested` stays for good:** no order removes a flag of `schema/flags.lock.json`.
 12. A page of the kinds A, B or C, and of the frames `mahdi-and-mahdist-state` and `laws-of-1983`, is quiet: the text card, no arc, no colour, no movement, no picture as decoration. A page of
     the kinds D to G has the same blocks in the museum's usual frame.
 
@@ -525,9 +532,96 @@ accounts: D to G) of `docs/engineering/03-information-architecture.md`. The patt
     - A card needs a source that shows the disagreement.
 15. **On slavery** (from the readers of the slice's page): people held as slaves are told as people, by name where a source names them. A page that says “no source
     names them” has looked in every source that it cites.
-16. **A page of the kind D** has no heading “What the sources agree on”: the community's own account stands first, and dated facts stand in the text before the first label.
+16. **A page of the kind D** begins with a short “What the sources agree on”: plain, dated facts that nobody disputes, with their sources. The community's own account is the first of the accounts after it, and the academic account stands beside it.
 17. The slice's page shows the form. It has a core of 176 words and accounts of 676, 629 and 357, because its readers asked for each scholar to the end. It is no measure of
     length: `proof.py views` is, and it refuses the slice's page. When a page cannot be right within 200 words for an account, let the row stand outside and say why in the pull request.
+
+### A page that waits
+
+A page waits when “A framed page”, step 4, says so, after the look of the order's first step. **It leaves nothing half done:**
+
+- its record keeps the flags `below-floor` and `contested`, so it has no page and no link;
+- **not committed** are: its row in `frames` of `schema/perspectives.json`, its text and its `.cites.json`, `x.frame` and `x.tensions` on the record, its row in `ingest/frames.json`, and its card. So the check `frames` stays green;
+- one row in `docs/work-orders/QUESTIONS.md` names the page by its id with the class (`event/the-protests-of-1964-and-1985`) and each source that is wanted. `proof.py` reads this row: the commands `words`, `cited`, `views`, `parts` and
+  `table` pass over a text that is not there when its id stands in `QUESTIONS.md`, and fail without the row;
+- the other pages of the order are merged without it. When the source comes, the order is opened again for this page alone (D-80).
+
+### Settled names that hold a refused word
+
+The engine's `schema/own-voice.json` refuses some words in the museum's own voice: liberation, revolution, conquest, occupation, uprising, coup, massacre, invasion, regime and others.
+
+- **An official name** of a state, a party, an army, a treaty, a holiday or an institution that holds such a word goes into the museum's own `schema/own-voice.json`: `{"names": [{"name": "<letter for letter>", "why": "<whose official
+  name it is>"}]}`. A name has two words or more and a capital letter. D-04 writes the file first, with the names of its table. Any later order adds a row, sorted by name.
+- **The label of an event that merely needs the word** gets plain words in `labels` of `schema/record-fixes.json`: who did what, where, when (“The army removes Omar al-Bashir, April 2019”). D-04 has the table.
+- **A name that a side gives to an event** is no settled name. It stands inside that side's labelled account.
+- When a settled name on a page holds a word, this word is not repeated in `left_to_others` of that page's frame. In this museum the case is “liberation”: the frame `mahdi-and-mahdist-state` alone has it in its list, and
+  no page of that frame names the movement or the army of the south.
+- `node .engine/tools/check/own-voice.ts` writes `reports/own-voice-labels.md`, the labels that still wait. `check:launch` fails until it says “None.”
+
+### What the accounts are asked from the ground work
+
+The tables “Each account has its document” of D-30a to D-30d and D-50a to D-55 point to this list by its number. These documents are known by author and title alone, from general knowledge: the title page holds, and a document that says
+nothing on the subject counts as none. One message for one order, with its points (“Ask the ground work”).
+
+| Point | Document |
+|---|---|
+| 1 | Francis Mading Deng, “Africans of Two Worlds: The Dinka in Afro-Arab Sudan”, Yale University Press, 1978: Dinka chiefs, by name, on their past |
+| 2 | Suleiman Musa Rahhal (editor), “The Right to Be Nuba”, Red Sea Press, 2001: Nuba writers |
+| 3 | Janet J. Ewald, “Soldiers, Traders, and Slaves”, University of Wisconsin Press, 1990 |
+| 4 | Richard Hill, “Egypt in the Sudan, 1820–1881”, Oxford University Press, 1959 |
+| 5 | P. M. Holt, “The Mahdist State in the Sudan, 1881–1898”, second edition, Clarendon Press, 1970 |
+| 6 | Muḥammad Ibrāhīm Abū Salīm (editor), “al-Āthār al-kāmila lil-Imām al-Mahdī”, seven volumes, Khartoum University Press, 1990 to 1994: the Mahdi's own letters and proclamations |
+| 7 | al-Ṣādiq al-Mahdī, “Yasʾalūnaka ʿan al-Mahdiyya”, Beirut, 1975 |
+| 8 | ʿAbd al-Raḥmān al-Mahdī, “Jihād fī sabīl al-istiqlāl”, edited by al-Ṣādiq al-Mahdī, Khartoum |
+| 9 | Hassan Dafalla, “The Nubian Exodus”, C. Hurst, 1975 |
+| 10 | Douglas H. Johnson, “The Root Causes of Sudan's Civil Wars”, James Currey, 2003 |
+| 11 | Wal Duany, “Neither Palaces nor Prisons: The Constitution of Order among the Nuer”, doctoral thesis, Indiana University, 1992: a Nuer writer |
+| 12 | Walter Kunijwok Gwado Ayoker, “Government and Community in a Modern State: A Case Study of the Shilluk and their Neighbours”, doctoral thesis, Oxford, 1982: a Shilluk writer |
+| 13 | David Keen, “The Benefits of Famine”, Princeton University Press, 1994 |
+| 14 | Luka Biong Deng, “Famine in the Sudan: Causes, Preparedness and Response”, IDS Discussion Paper 369, Institute of Development Studies, 1999: a Dinka writer, on the famine of 1998 |
+| 15 | Jok Madut Jok, “War and Slavery in Sudan”, University of Pennsylvania Press, 2001: a Dinka writer |
+| 16 | W. J. Berridge, “Civil Uprisings in Modern Sudan”, Bloomsbury, 2015 |
+| 17 | The Transitional Constitution of the Republic of the Sudan, October 1985: its preamble |
+| 18 | The judgment of the Supreme Court of Sudan of 18 November 1986 in the suit of Asma Mahmud Muhammad Taha and another against the government of Sudan, in the court's own words |
+| 19 | The judgment of the high Sharia court in Khartoum of November 1968 on Mahmud Muhammad Taha |
+| 20 | Faisal Abdel Rahman Ali Taha, “Some Legal Aspects of the Anglo-Egyptian Condominium over the Sudan: 1899–1954”, British Yearbook of International Law 76, 2005 |
+| 21 | The letters of Sudan to the Security Council on the Hala'ib Triangle: S/2016/252 of March 2016 and S/2017/791 of September 2017 |
+| 22 | A paper of Sudan's own on al-Fashaga: a statement of its ministry of foreign affairs of December 2020 to March 2021, with its day |
+| 23 | The final award of the Permanent Court of Arbitration of 22 July 2009, The Government of Sudan and the Sudan People's Liberation Movement/Army (Abyei Arbitration), with the dissent |
+| 24 | Harry Verhoeven, “Water, Civilisation and Power in Sudan”, Cambridge University Press, 2015 |
+| 25 | Daoud Hari, “The Translator: A Tribesman's Memoir of Darfur”, Random House, 2008: a Zaghawa writer |
+| 26 | The press release of the Representatives of the Massaleit Community in Exile of 5 December 2003, from the community's own page |
+| 27 | Sharif Harir, “'Arab Belt' versus 'African Belt'”, in Harir and Tvedt (editors), “Short-Cut to Decay: The Case of the Sudan”, Nordiska Afrikainstitutet, Uppsala, 1994: a Zaghawa writer |
+| 28 | William Y. Adams, “Nubia: Corridor to Africa”, Allen Lane, 1977 |
+| 29 | William C. Young, “The Rashaayda Bedouin”, Harcourt Brace, 1996 |
+| 30 | Ahmed Al-Shahi, “Themes from Northern Sudan”, Ithaca Press, 1986 |
+| 31 | The dīwān of Ḥājj al-Māḥī, poet of the Shaigiya land in the nineteenth century, in a printed edition of Khartoum |
+| 32 | R. S. O'Fahey, “The Darfur Sultanate: A History”, Hurst, 2008 |
+| 33 | Lidwien Kapteijns, “Mahdist Faith and Sudanic Tradition”, KPI, 1985 |
+| 34 | Talal Asad, “The Kababish Arabs”, C. Hurst, 1970 |
+| 35 | Francis Mading Deng, “The Dinka and Their Songs”, Clarendon Press, 1973 |
+| 36 | Godfrey Lienhardt, “Divinity and Experience: The Religion of the Dinka”, Clarendon Press, 1961 |
+| 37 | E. E. Evans-Pritchard, “The Divine Kingship of the Shilluk of the Nilotic Sudan”, Cambridge University Press, 1948 |
+| 38 | E. E. Evans-Pritchard, “The Zande Trickster”, Clarendon Press, 1967: tales told by Azande, with the tellers |
+| 39 | E. E. Evans-Pritchard, “The Azande: History and Political Institutions”, Clarendon Press, 1971 |
+| 40 | ʿUmar al-Naqar, “The Pilgrimage Tradition in West Africa”, Khartoum University Press, 1972 |
+| 41 | Werner, Anderson and Wheeler, “Day of Devastation, Day of Contentment: The History of the Sudanese Church across 2000 Years”, Paulines, 2000 |
+| 42 | Antonis Chaldeos, “The Greek Community in Sudan (19th–21st cen.)”, Athens, 2017 |
+| 43 | Eli S. Malka, “Jacob's Children in the Land of the Mahdi: Jews of the Sudan”, Syracuse University Press, 1997: a member of the community |
+| 44 | Gabriel R. Warburg, “Notes on the Jewish Community in Sudan”, Bulletin of the Israeli Academic Center in Cairo |
+| 45 | Gabriel R. Warburg, “Islam, Sectarianism and Politics in Sudan since the Mahdiyya”, Hurst, 2003 |
+| 46 | Muḥammad ʿUthmān al-Mīrghanī, the book of the Prophet's birth that the Khatmiyya read (“al-Asrār al-rabbāniyya”), in a free edition |
+| 47 | Yusuf Fadl Hasan, “The Arabs and the Sudan”, Edinburgh University Press, 1967 |
+| 48 | Jay Spaulding, “The Heroic Age in Sinnār”, Michigan State University, 1985 |
+| 49 | Neil McHugh, “Holymen of the Blue Nile”, Northwestern University Press, 1994 |
+| 50 | László Török, “The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization”, Brill, 1997 |
+| 51 | Frédéric Payraudeau, “Retour sur la succession Shabaqo-Shabataqo”, Nehet 1, 2014 |
+| 52 | Yvonne J. Markowitz and Peter Lacovara, “The Ferlini Treasure in Archeological Perspective”, Journal of the American Research Center in Egypt 33, 1996 |
+| 53 | Timothy Kendall, “Kerma and the Kingdom of Kush, 2500–1500 B.C.”, Smithsonian Institution, 1997 |
+| 54 | Alexandra Fletcher, Daniel Antoine and J. D. Hill (editors), “Regarding the Dead: Human Remains in the British Museum”, British Museum, 2014 |
+
+**What is missing today, over all framed orders but D-53 (26 December 2026):** of 199 accounts on 54 pages, 39 have no document that was opened or is known: 19 needed and 20 wished. A paper of a state that is known by its number
+but that nobody has opened counts as missing. 10 pages would wait today: `event/the-protests-of-1964-and-1985` (D-50c), `event/the-war-in-sudan-since-15-april-2023` (D-52), `group/rashaida` (D-30a), `group/fur` (D-30b), `group/masalit` (D-30b), `group/kababish` (D-30b), `group/baggara` (D-30b), `group/fellata` (D-30c), `group/copts-in-sudan` (D-30d), `group/greeks-in-sudan` (D-30d). This is a warning and no decision: the first step of each order looks again.
 
 ### The readings of a tension card
 

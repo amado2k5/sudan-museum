@@ -11,7 +11,7 @@
 
 ## Goal
 
-Each community of this order has its page under the name that it uses for itself, with its own account first and the academic view beside it at the same size. A member of the community finds a page that was written with their sources and not about them from outside.
+Each community of this order has its page under the name that it uses for itself, with its own account as the first of the accounts and the academic view beside it at the same size. A member of the community finds a page that was written with their sources and not about them from outside.
 
 ## Read
 
@@ -40,14 +40,33 @@ Each community of this order has its page under the name that it uses for itself
    | Browne and MacMichael | no: a traveller and an officer |
    | the articles of `books-by-order.md` | no, unless the author says that they belong to the people |
 
-- **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
+- **Each account has its document.** “Needed” and “wished” are those of “A framed page”, step 4; the points are those of “What the accounts are asked from the ground work” in this folder's README. “Opened” means that the writer of this order read it on 26 December 2026, after the `robots.txt` of its host. “To open” and “asked for” are known by author and title alone: the title page holds, and a document that says nothing on the subject counts as none.
+
+   | Record | Account | It is | Document | Where |
+   |---|---|---|---|---|
+   | `group/fur` | Fur's own account | needed | – | none known: the page waits |
+   | `group/fur` | Academic consensus or Academic debate | needed | R. S. O'Fahey, “The Darfur Sultanate: A History”, Hurst, 2008 | asked for, point 32 |
+   | `group/masalit` | Masalit's own account | needed | – | none known: the page waits |
+   | `group/masalit` | Academic consensus or Academic debate | needed | Lidwien Kapteijns, “Mahdist Faith and Sudanic Tradition”, KPI, 1985 | asked for, point 33 |
+   | `group/zaghawa` | Zaghawa's own account | needed | Sharif Harir, “'Arab Belt' versus 'African Belt'”, in Harir and Tvedt (editors), “Short-Cut to Decay: The Case of the Sudan”, Nordiska Afrikainstitutet, Uppsala, 1994 | asked for, point 27 |
+   | `group/zaghawa` | Academic consensus or Academic debate | needed | Chevrillon-Guibert, study of Zaghawa traders, 2017 | to open: `https://doi.org/10.4000/tem.3303` |
+   | `group/nuba` | Nuba's own account | needed | Suleiman Musa Rahhal (editor), “The Right to Be Nuba”, Red Sea Press, 2001 | asked for, point 2 |
+   | `group/nuba` | Academic consensus or Academic debate | needed | Abdalla, study of the heritage of the Nuba, 2025 | to open: `https://doi.org/10.4000/14zm3` |
+   | `group/kababish` | Kababish's own account | needed | – | none known: the page waits |
+   | `group/kababish` | Academic consensus or Academic debate | needed | Talal Asad, “The Kababish Arabs”, C. Hurst, 1970 | asked for, point 34 |
+   | `group/baggara` | Baggara's own account | needed | – | none known: the page waits |
+   | `group/baggara` | Academic consensus or Academic debate | needed | Manfredi and Roset, “Towards a Dialect History of the Baggara Belt”, 2021 | to open: `https://doi.org/10.3390/languages6030146` |
+
+- **What is missing today.** Of 12 accounts, 4 have no document that was opened or is known: 4 needed, 0 wished. Needed: Fur's own account (`group/fur`); Masalit's own account (`group/masalit`); Kababish's own account (`group/kababish`); Baggara's own account (`group/baggara`). **Would wait today:** `group/fur`, `group/masalit`, `group/kababish`, `group/baggara`. This is a warning and no decision: step 1 looks for each missing account again.
+- **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account as the first of the accounts.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
-- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that D-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`, with the step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json` (D-30a writes it, the other three find it); `ingest/own-manifest.jsonl`; `ingest/frames.json` for a record that D-04 made; `schema/sources.json` and what follows from it (“A new source”); `site/addresses.lock`.
+- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that D-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`, with the step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json` (D-30a writes it, the other three find it); `ingest/own-manifest.jsonl`; `ingest/frames.json` for a record that D-04 made; `site/promises.json`, one line; `schema/sources.json` and what follows from it (“A new source”); `site/addresses.lock`.
 
 ## Steps
 
-1. Branch `wo/D-30b-fur-masalit-zaghawa-nuba-kababish-baggara` from `main`. Look in `data/group/` for each community. If D-04 made the record, its id stands. If not, write it by hand as the table has it. `label` is changed to the name that the community uses for itself when a source of its own shows another one; the `id` stays. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a region also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says a `desc` or a `tie` otherwise, write what the source says.
-2. **The pages:**
+1. Branch `wo/D-30b-fur-masalit-zaghawa-nuba-kababish-baggara` from `main`. **Look first, before a word is written,** for each needed account that the table “Each account has its document” does not show as opened: the community's own associations, churches, foundations, newspapers and archives; the site of the ministry and the official journal; open books and theses; in English, in Arabic and in the community's language; each after the `robots.txt` of its host. Open each document that is named, and note whose account it can carry and the last page that was read. Write where you looked into `docs/work-orders/proof/D-30b-looked.md`: account, where, day, and last what was found. Only then does a page wait.
+2. **The records.** Look in `data/group/` for each community. If D-04 made the record, its id stands. If not, write it by hand as the table has it. `label` is changed to the name that the community uses for itself when a source of its own shows another one; the `id` stays. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a region also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says a `desc` or a `tie` otherwise, write what the source says.
+3. **The pages:**
 
    | `id` | `kind` | `label` | `desc` | `tie`, to be read in a source | Its own label | Article |
    |---|---|---|---|---|---|---|
@@ -58,7 +77,7 @@ Each community of this order has its page under the name that it uses for itself
    | `group/kababish` | `people` | Kababish | An Arabic-speaking people who keep camels in the north of Kordofan. | “The Kababish keep camels in the north of Kordofan.” | `Kababish's own account` | “Kababish tribe” |
    | `group/baggara` | `people` | Baggara | Arabic-speaking peoples who keep cattle in the south of Kordofan and Darfur. | “The Baggara keep cattle in the south of Kordofan and Darfur.” | `Baggara's own account` | “Baggara Arabs” |
 
-3. **The frame of each page:** `frame` is `people-and-faiths` for all; `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`: the own label of the table first, then `Academic consensus` when several scholars whom the page names agree, else `Academic debate`; `left_to_others`: `tribe`, `pagan`, and each name that others gave the community, as the opened source spells it (such a name stands only in the paragraph on the names, with who used it); `way_out`:
+4. **The frame of each page:** `frame` is `people-and-faiths` for all; `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`: the own label of the table first, then `Academic consensus` when several scholars whom the page names agree, else `Academic debate`; `left_to_others`: `tribe`, `pagan`, and each name that others gave the community, as the opened source spells it (such a name stands only in the paragraph on the names, with who used it); `way_out`:
 
    | Record | `left_to_others` has also | `way_out` |
    |---|---|---|
@@ -70,9 +89,10 @@ Each community of this order has its page under the name that it uses for itself
    | `group/baggara` | the name of the mounted militias, as the row on Darfur leaves it to others | `area/west` |
 
    A record by hand carries `x.frame` `people-and-faiths` itself. A record that an importer made gets a row `"<id>": "people-and-faiths"` in `ingest/frames.json` (“A framed page”, step 11).
-4. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made), without a heading that says what the sources agree on; “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic account beside it; the names that others gave, with who used them; the way out.
-5. **When no source of the community's own is in the harvest or on an open page,** the page waits (“A framed page”, step 4): its record keeps `below-floor`, no text and no frame are committed, one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted, and the other pages of the order are merged without it. Look first in this order: the harvest; a society, council, club or church of the community that has a public page; a printed book by a member with a free text. Send what is missing to `ground-work`. `/people/` then prints “Its page is not written yet.” behind the name (D-66).
-6. Two fresh readers for each page, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
+5. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made), without a heading that says what the sources agree on; “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic account beside it; the names that others gave, with who used them; the way out.
+6. **When the look of step 1 finds no text of the community's own,** the page waits (“A page that waits” of this folder's README): its own account is needed and cannot be the gap. Nothing of it is committed but its record with `below-floor`, and one row in `docs/work-orders/QUESTIONS.md` with the id `group/<slug>` and the source that is wanted. The other pages of the order are merged without it. Send what is missing to `ground-work`, by its point. `/people/` then prints “Its page is not written yet.” behind the name (D-66).
+7. **What the museum promises.** With the first page of this family in `dist/`, `site/promises.json` gets the line `"group": "/group/"` in `families`; if another order has written it, it stays as it is (“Files that several orders write”).
+8. Two fresh readers for each page, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -97,13 +117,15 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `ls content/en/group/fur.md content/en/group/masalit.md content/en/group/zaghawa.md content/en/group/nuba.md content/en/group/kababish.md content/en/group/baggara.md` piped to `wc -l` | 6, or fewer with one row each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200` with the texts of this order | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation; a warning “longer than 1.5” stops nobody: the page says why an account is short |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-30b-five.md 30` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: a scholar on where the Zaghawa language belongs is told to the end, with the main reason first. |
+| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200 content/en/group/fur.md content/en/group/masalit.md content/en/group/zaghawa.md content/en/group/nuba.md content/en/group/kababish.md content/en/group/baggara.md` | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation; a warning “longer than 1.5” stops nobody: the page says why an account is short |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-30b-looked.md 6` | 0 open: account, where, day, what was found |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-30b-five.md 5 content/en/group/fur.md content/en/group/masalit.md content/en/group/zaghawa.md content/en/group/nuba.md content/en/group/kababish.md content/en/group/baggara.md` | 0 open: 5 rows for each page that goes in, one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: a scholar on where the Zaghawa language belongs is told to the end, with the main reason first. |
 | `for p in group/fur group/masalit group/zaghawa group/nuba group/kababish group/baggara; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. Run this after the readers' lines. Where D-04 made the record, use its id |
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
+| `npm run build`, then `node .engine/tools/deploy/smoke.mjs --files-only` | passes: each page family and each file that `site/promises.json` names is in the build |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: a table by community: record made by whom, own source, academic source, answers of the readers, or why it waits.
+“Hand back, in every order” of this folder's README. Also: where each missing needed account was looked for, and with what result; a table by community: record made by whom, own source, academic source, answers of the readers, or why it waits.

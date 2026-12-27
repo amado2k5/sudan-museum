@@ -30,7 +30,7 @@ A visitor reads how Islam came to the Nile valley as the chronicle, the holy fam
    - The museum's own words: "is told", "the chronicle says", "the treaty is known from writers of <century>".
    - Left to those who use them: "myth", "really", "proved"; "Arabisation" as a settled process.
 
-- **Sources, by whose account they carry:** **Core and tradition:** the Funj Chronicle in MacMichael 1922, said to be MacMichael's translation; the book of the saints of the Nile, the Ṭabaqāt of Wad Ḍayf Allāh, in an old free edition or in the parts that MacMichael translates; Bruce 1790 for what was told at Sennar in 1772; the inscription of 1317 in the hall of Dongola; Burckhardt 1819. **Sunni sources:** al-Maqrizi and Ibn Khaldun in free editions, by volume and page. **Scholars:** the open studies that `books-by-order.md` lists. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Sources, by whose account they carry:** **Core and tradition:** the Funj Chronicle in MacMichael 1922, said to be MacMichael's translation; the book of the saints of the Nile, the Ṭabaqāt of Wad Ḍayf Allāh, in an old free edition or in the parts that MacMichael translates; Bruce 1790 for what was told at Sennar in 1772; the inscription of 1317 in the hall of Dongola; Burckhardt 1819. **Sunni sources:** al-Maqrizi and Ibn Khaldun in free editions, by volume and page. **Scholars:** the studies of the table “Each account has its document”, and what `books-by-order.md` adds. “The books that these orders name” of this folder's README says how a book is found and cited.
 - **Whose own voice is it?** By “A framed page”, step 3:
 
    | Source | The community's own account |
@@ -38,13 +38,28 @@ A visitor reads how Islam came to the Nile valley as the chronicle, the holy fam
    | the Funj Chronicle and the book of the saints, by writers of the Nile valley | yes, for the Funj and the Sufi tradition; whoever printed or translated them is named |
    | MacMichael's and other officers' own words; Burckhardt | no |
 
+- **Each account has its document.** “Needed” and “wished” are those of “A framed page”, step 4; the points are those of “What the accounts are asked from the ground work” in this folder's README. “Opened” means that the writer of this order read it on 26 December 2026, after the `robots.txt` of its host. “To open” and “asked for” are known by author and title alone: the title page holds, and a document that says nothing on the subject counts as none.
+
+   | Record | Account | It is | Document | Where |
+   |---|---|---|---|---|
+   | `event/the-coming-of-islam-to-nubia` | As Sunni tradition tells it | needed | al-Maqrīzī on Nubia, in the appendix of Burckhardt 1819 | in the slice: `source/burckhardt-nubia-1819` |
+   | `event/the-coming-of-islam-to-nubia` | Academic consensus or Academic debate | needed | Yusuf Fadl Hasan, “The Arabs and the Sudan”, Edinburgh University Press, 1967 | asked for, point 47 |
+   | `event/the-coming-of-islam-to-nubia` | As Sufi tradition tells it | wished | The Ṭabaqāt of Wad Ḍayf Allāh, in the parts that MacMichael translates, “A History of the Arabs in the Sudan”, 1922, volume 2 | to open: a free scan, by D-08 |
+   | `event/the-conversion-of-the-first-funj-king` | As Sunni tradition tells it | wished | – | none known: the label stays out |
+   | `event/the-conversion-of-the-first-funj-king` | Academic debate | needed | Jay Spaulding, “The Heroic Age in Sinnār”, Michigan State University, 1985 | asked for, point 48 |
+   | `event/the-conversion-of-the-first-funj-king` | As Funj tradition tells it | needed | The Funj Chronicle, in MacMichael 1922, volume 2 | to open: a free scan, by D-08 |
+   | `topic/the-saints-of-the-nile` | As Sunni tradition tells it | wished | – | none known: the label stays out |
+   | `topic/the-saints-of-the-nile` | Academic consensus or Academic debate | needed | Neil McHugh, “Holymen of the Blue Nile”, Northwestern University Press, 1994 | asked for, point 49 |
+   | `topic/the-saints-of-the-nile` | As Sufi tradition tells it | needed | The Ṭabaqāt of Wad Ḍayf Allāh, in the parts that MacMichael translates, “A History of the Arabs in the Sudan”, 1922, volume 2 | to open: a free scan, by D-08 |
+
+- **What is missing today.** Of 9 accounts, 2 have no document that was opened or is known: 0 needed, 2 wished. No page would wait today. This is a warning and no decision: step 1 looks for each missing account again.
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `schema/sources.json` and what follows from it (“A new source”). A page without a record gets it by “Records by hand”, in `ingest/selected/the-coming-of-islam-the-funj-and-the-saints-of-the-nile.json` with the step `{ "name": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile", "run": "selected", "stage": "library", "list": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile" }` at the end of `ingest/order.json`; `ingest/frames.json` for a record that an importer made; a record by hand carries `x.frame` itself.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `schema/sources.json` and what follows from it (“A new source”). A page without a record gets it by “Records by hand”, in `ingest/selected/the-coming-of-islam-the-funj-and-the-saints-of-the-nile.json` with the step `{ "name": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile", "run": "selected", "stage": "library", "list": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile" }` at the end of `ingest/order.json`; `ingest/frames.json` for a record that an importer made; a record by hand carries `x.frame` itself. If the pages have a new family: `site/promises.json`, one line.
 
 ## Steps
 
-1. Branch `wo/D-54b-the-coming-of-islam-the-funj-and-the-saints-of-the-nile` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
-2. **Write these pages,** each as “A framed page” says.
+1. Branch `wo/D-54b-the-coming-of-islam-the-funj-and-the-saints-of-the-nile` from `main`. **Look first, before a word is written,** for each needed account that the table “Each account has its document” does not show as opened: the community's own associations, churches, foundations, newspapers and archives; the site of the ministry and the official journal; open books and theses; in English, in Arabic and in the community's language; each after the `robots.txt` of its host. Open each document that is named, and note whose account it can carry and the last page that was read. Write where you looked into `docs/work-orders/proof/D-54b-looked.md`: account, where, day, and last what was found. Only then does a page wait.
+2. **Write these pages,** each as “A framed page” says. The labels of the table are those that the row allows, in its order. Into the frame of a page go only the labels whose account has a document in the end, and the one stated gap.
 
    | Record | Kind, `order` | Labels, in this order | Way out |
    |---|---|---|---|
@@ -69,10 +84,11 @@ A visitor reads how Islam came to the Nile valley as the chronicle, the holy fam
    `left_to_others`, one list for each frame:
    - `coming-of-the-faiths`: `myth`, `really`, `proved`, `arabisation`. It is the list of the slice and stays as it is.
 
-   **The frame on the record.** A record by hand carries `x.frame` itself. If another record of the table came with an import, it gets its row in the same way. “A framed page”, step 11, says what the gate does with it.
+   **The frame on the record,** only for a page that goes in. A record by hand then carries `x.frame` itself. If another record of the table came with an import, it gets its row in the same way. “A framed page”, step 11, says what the gate does with it.
 
-5. For every account of a row that has no source of its holder, do what “A framed page”, step 4, says: one gap may stand under its label with its one sentence, and a page with two gaps waits. Ask `ground-work` once for the sources that are missing. The other pages of the order are merged without a page that waits.
-6. Two fresh readers for each page and each card, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+5. **When the look of step 1 leaves an account without a document,** “A framed page”, step 4, decides: a needed account is the one stated gap of its page, whose sentence begins exactly “The museum has found no published text of”; a second needed account without a document lets the page wait (“A page that waits”); a wished one leaves its label out, and the closing part names it. A page keeps two accounts with a source, always. Send what is missing to `ground-work` once, by its points. The other pages of the order are merged without a page that waits.
+6. **What the museum promises.** With the first page of this family in `dist/`, `site/promises.json` gets the line `"topic": "/topic/"` in `families`; if another order has written it, it stays as it is (“Files that several orders write”).
+7. Two fresh readers for each page and each card, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -98,10 +114,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check safety` | no hit |
 | `python3 -I -c "import json;d={r['id'] for r in json.load(open('content/reviews/pages.json'))['reviewed']};want='event/the-coming-of-islam-to-nubia event/the-conversion-of-the-first-funj-king topic/the-saints-of-the-nile tension/how-the-funj-became-muslim'.split();print(sum(x in d for x in want))"` | 4: 3 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-coming-of-islam-to-nubia.md content/en/event/the-conversion-of-the-first-funj-king.md content/en/topic/the-saints-of-the-nile.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; a warning “longer than 1.5” stops nobody: the page says why an account is short |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-54b-five.md 15` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: the scholar who holds that the Funj king became Muslim for the sake of trade is told with the reasons that the scholar gives, main reason first, and with the answer to them. |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-54b-looked.md` | 0 open: one row for each needed account that the table does not show as opened: account, where, day, what was found |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-54b-five.md 5 content/en/event/the-coming-of-islam-to-nubia.md content/en/event/the-conversion-of-the-first-funj-king.md content/en/topic/the-saints-of-the-nile.md` | 0 open: 5 rows for each page that goes in, one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: the scholar who holds that the Funj king became Muslim for the sake of trade is told with the reasons that the scholar gives, main reason first, and with the answer to them. |
 | `for p in event/the-coming-of-islam-to-nubia event/the-conversion-of-the-first-funj-king topic/the-saints-of-the-nile; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands: run this after the lines |
+| `npm run build`, then `node .engine/tools/deploy/smoke.mjs --files-only` | passes: each page family and each file that `site/promises.json` names is in the build |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; the accounts that are missing and why; the answers of both readers; the last page read of each source that ends in a judgment or a count.
+“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; the accounts that are missing, needed and wished apart, and where each was looked for; the answers of both readers; the last page read of each source that ends in a judgment or a count.

@@ -35,9 +35,10 @@ Pages have pictures with their maker, licence and a description for people who c
 5. **The wall paintings of Faras and Old Dongola** are shown only when two readers find no prophet in them. A figure of Christ, of Mary with the child, of a prophet or of an unnamed haloed man is refused. A bishop, a king or a queen with the name written beside the figure may pass. Where a reader is in doubt, the picture is withheld and the record keeps its text.
 6. Each map that draws a border gets a row in `labels` of `ingest/commons.json` with its maker and year and the words “Its borders are those of its maker and its year.” A map without a maker or a year is refused at its look.
 7. Write the alt text of each picture that is the first of a record of importance 1 or 2 into `ingest/alt.json` (never into `data/`): what is seen, 20 to 160 signs, without a judgment.
-8. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`. In `schema/picture-links.json` take away each entry under `none` whose record has a picture now.
-9. Write `docs/work-orders/pictures-to-delete.md`: the files that must not be in the bucket, by file name and reason, for the founder. If there is none, the file says so with the day. It names no person.
-10. Second reader: 300 pictures that passed (all of them when there are fewer). Repair, and run step 8 again. No flag of `schema/flags.lock.json` is removed.
+8. **What the museum promises.** In `site/promises.json` `"media": false` becomes `"media": ["picture"]`, and `about` loses the words “and no media yet”, in the same pull request that brings the first pictures. With `false` nobody would ask whether a picture is there.
+9. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`. In `schema/picture-links.json` take away each entry under `none` whose record has a picture now.
+10. Write `docs/work-orders/pictures-to-delete.md`: the files that must not be in the bucket, by file name and reason, for the founder. If there is none, the file says so with the day. It names no person.
+11. Second reader: 300 pictures that passed (all of them when there are fewer). Repair, and run step 9 again. No flag of `schema/flags.lock.json` is removed.
 
 ## Rules of this order
 
@@ -61,6 +62,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py pictures` | 0 waiting pictures without a row in `docs/work-orders/QUESTIONS.md`; 0 rows of `ingest/alt.json` without their three parts; 0 first pictures of importance 1 and 2 without a row |
 | `grep -c '20[0-9][0-9]-[01][0-9]-[0-3][0-9]' docs/work-orders/pictures-to-delete.md` | 1 or more: the day |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-06-reader.md` | 300 rows or all pictures that passed; 0 open |
+| `npm run build`, then `node .engine/tools/deploy/smoke.mjs --files-only` | passes: each page family and each file that `site/promises.json` names is in the build |
 | `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back
