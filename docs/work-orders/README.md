@@ -1,6 +1,6 @@
 # The work orders of The Confluence, the museum of Sudan
 
-This folder holds 59 work orders that turn the thin slice into the whole museum: 9 for its foundation (A), 45 for its content (B)
+This folder holds 59 work orders that turn the thin slice into the whole museum: 10 for its foundation (A), 44 for its content (B)
 and 5 for the opening and after it (C). Whoever takes an order needs that order, this file, and the documents that the order names, and nothing else.
 
 The rules of `docs/work-orders/README.md` of the engine apply to every order. `docs/engineering/05-editorial-frames.md` stands above every order:
