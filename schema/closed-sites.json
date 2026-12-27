@@ -1,9 +1,9 @@
 {
  "about": "Sites whose robots.txt says no to the reading of this museum's makers, or that answer it with a test for people, as met on the day named. None of them is a source of a record; where a page names one, it is by link only.",
  "sites": [
-  ["whc.unesco.org", "The robots.txt names ClaudeBot and disallows it", "2026-12-26"],
-  ["britishmuseum.org", "The robots.txt names ClaudeBot and disallows it", "2026-12-26"],
-  ["persee.fr", "The robots.txt disallows every agent but named search engines", "2026-12-26"],
+  ["whc.unesco.org", "The robots.txt names ClaudeBot and disallows it", "2026-12-26", "programs"],
+  ["britishmuseum.org", "The robots.txt names ClaudeBot and disallows it", "2026-12-26", "programs"],
+  ["persee.fr", "The robots.txt disallows every agent but named search engines", "2026-12-26", "programs"],
   ["pcma.uw.edu.pl", "The site answers the request for its robots.txt with a test for people", "2026-12-26"]
  ]
 }

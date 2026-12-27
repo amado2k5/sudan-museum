@@ -2,8 +2,8 @@
  "about": "The Confluence, the museum of Sudan in the family of islam.museum. This is the thin slice: Old Dongola and the kingdom of Makuria.",
  "country": {"slug": "sudan", "name": "Sudan", "wikidata": "Q1049", "iso": "SD"},
  "engine": {
-  "ref": "09daaff457a150fa91694c0d5855783bda44be67",
-  "sha": "09daaff457a150fa91694c0d5855783bda44be67"
+  "ref": "v0.1.2",
+  "sha": "16258cf900b889082298d993ce90e4d50573b1bc"
  },
  "lang": "en",
  "title": "The Confluence",

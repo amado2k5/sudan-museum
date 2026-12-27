@@ -15,7 +15,7 @@ const SCALE = 40;
 const links = new Map();
 const pen = document.createElement('canvas').getContext('2d');
 /** The width of a name in the reading face, in bold, at a size in pixels. */
-const widthOf = (name, size) => { pen.font = `700 ${size}px "Charis SIL", serif`; return pen.measureText(name).width; };
+const widthOf = (name, size) => { pen.font = `700 ${size}px "Confluence Text", serif`; return pen.measureText(name).width; };
 let data;
 let view;
 let whole;
@@ -85,7 +85,7 @@ function readAddress() {
 }
 
 data = await getJson('/search/map.json');
-await document.fonts.load('700 16px "Charis SIL"').catch(() => undefined);
+await document.fonts.load('700 16px "Confluence Text"').catch(() => undefined);
 if (!data?.frame) {
   status.textContent = S.failed;
   // The empty frame keeps its room, so that the list below does not jump away under the eye of a reader.
