@@ -34,8 +34,8 @@ The ministry says that the archaeological collections were smuggled across two n
 
 :: end
 
-The accounts do not agree on everything. The ministry writes that all the precious objects were looted; UNESCO still counts surviving ones {cite:sudan-mfa-statement-31-2025 the third paragraph} {cite:unesco-sudan-museum-store-2026 the paragraph on the assessment of 28 March 2025}. “Militia” is the ministry's word for the Rapid Support Forces.
+The accounts do not agree on everything. The ministry writes that all the precious objects were looted; UNESCO still counts surviving ones {cite:sudan-mfa-statement-31-2025 the third paragraph} {cite:unesco-sudan-museum-store-2026 the paragraph on the assessment of 28 March 2025}.
 
 The museum has read no answer of the Rapid Support Forces to these accusations. It has not read the list of missing objects, nor a report that says which side's fire damaged which part of the building, so this page does not say it. It was last read against its sources on 26 December 2026 {cite:sudan-museum the sources of this page}.
 
-This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom {cite:sudan-museum the rule on names}.
+This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and only if it stands on no official list of banned groups. For every other group it tells what was done, where, when and to whom {cite:sudan-museum the rule on names}.

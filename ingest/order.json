@@ -3,6 +3,7 @@
  "steps": [
   {"name": "base", "run": "base", "stage": "base"},
   {"name": "first-records", "run": "selected", "stage": "objects", "list": "first"},
-  {"name": "since-2003-and-the-war-since-2023", "run": "selected", "stage": "library", "list": "since-2003-and-the-war-since-2023"}
+  {"name": "since-2003-and-the-war-since-2023", "run": "selected", "stage": "library", "list": "since-2003-and-the-war-since-2023"},
+  {"name": "the-line-of-2011-and-the-borders", "run": "selected", "stage": "library", "list": "the-line-of-2011-and-the-borders"}
  ]
 }

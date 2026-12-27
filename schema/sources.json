@@ -241,6 +241,86 @@
     ]
    ],
    "terms": "All rights reserved, so the museum reads and links it, and copies nothing"
+  },
+  {
+   "id": "source/abyei-award-2009",
+   "kind": "article",
+   "label": "Permanent Court of Arbitration, Final Award on Abyei, 22 July 2009",
+   "desc": "The final award in case 2008-07, The Government of Sudan / The Sudan People's Liberation Movement/Army (Abyei Arbitration). Read in Chrome on 26 December 2026 and linked",
+   "lic": "read-only",
+   "url": "https://pcacases.com/web/sendAttach/18820",
+   "publisher": "Permanent Court of Arbitration",
+   "facts": [
+    [
+     "year",
+     2009
+    ]
+   ],
+   "terms": "No open licence was seen on the page, so the museum reads and links it, and copies nothing"
+  },
+  {
+   "id": "source/abyei-dissent-2009",
+   "kind": "article",
+   "label": "Awn Shawkat Al-Khasawneh, Dissenting Opinion on Abyei (2009)",
+   "desc": "The dissent to the final award in case 2008-07. Read in Chrome on 26 December 2026 and linked",
+   "lic": "read-only",
+   "url": "https://pcacases.com/web/sendAttach/18821",
+   "publisher": "Permanent Court of Arbitration",
+   "facts": [
+    [
+     "year",
+     2009
+    ]
+   ],
+   "terms": "No open licence was seen on the page, so the museum reads and links it, and copies nothing"
+  },
+  {
+   "id": "source/constitution-south-sudan-2011",
+   "kind": "article",
+   "label": "Transitional Constitution of the Republic of South Sudan, 2011",
+   "desc": "The text in English as the Constitute project prints it. Read in Chrome on 26 December 2026 and linked",
+   "lic": "read-only",
+   "url": "https://www.constituteproject.org/constitution/South_Sudan_2011",
+   "publisher": "Republic of South Sudan; printed by the Constitute project",
+   "facts": [
+    [
+     "year",
+     2011
+    ]
+   ],
+   "terms": "No open licence was seen on the page, so the museum reads and links it, and copies nothing"
+  },
+  {
+   "id": "source/constitution-sudan-2005",
+   "kind": "article",
+   "label": "Interim National Constitution of the Republic of the Sudan, 2005",
+   "desc": "The text in English as the Constitute project prints it. Read in Chrome on 26 December 2026 and linked",
+   "lic": "read-only",
+   "url": "https://www.constituteproject.org/constitution/Sudan_2005",
+   "publisher": "Republic of the Sudan; printed by the Constitute project",
+   "facts": [
+    [
+     "year",
+     2005
+    ]
+   ],
+   "terms": "No open licence was seen on the page, so the museum reads and links it, and copies nothing"
+  },
+  {
+   "id": "source/kadugli-agreement-2011",
+   "kind": "article",
+   "label": "Misseriya and Dinka Ngok Conference, Kadugli, agreement of 13 January 2011",
+   "desc": "An agreement signed by leaders of both peoples, in English, in the peace agreements database PA-X. Read in Chrome on 26 December 2026 and linked",
+   "lic": "read-only",
+   "url": "https://www.peaceagreements.org/view/1671/",
+   "publisher": "PA-X, University of Edinburgh",
+   "facts": [
+    [
+     "year",
+     2011
+    ]
+   ],
+   "terms": "No open licence was seen on the page, so the museum reads and links it, and copies nothing"
   }
  ]
 }

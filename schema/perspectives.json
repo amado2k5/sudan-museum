@@ -9,7 +9,11 @@
   "Academic consensus",
   "Academic debate",
   "Finding of UNESCO",
-  "Official position of Sudan"
+  "Official position of Sudan",
+  "Finding of the Permanent Court of Arbitration",
+  "Official position of South Sudan",
+  "Ngok Dinka's own account",
+  "Misseriya's own account"
  ],
  "frames": {
   "event/baqt-and-church-of-old-dongola": {
@@ -46,6 +50,22 @@
     "genocide"
    ],
    "way_out": "area/between-the-niles"
+  },
+  "place/abyei": {
+   "frame": "separation-and-abyei",
+   "kind": "B",
+   "labels": [
+    "Finding of the Permanent Court of Arbitration",
+    "Official position of South Sudan",
+    "Official position of Sudan",
+    "Ngok Dinka's own account",
+    "Misseriya's own account"
+   ],
+   "left_to_others": [
+    "secession",
+    "lost south"
+   ],
+   "way_out": "area/south"
   }
  }
 }
