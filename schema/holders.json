@@ -1,6 +1,20 @@
 {
- "about": "The holders of the thin slice.",
+ "about": "The holders of the museum: that of the thin slice, and those that order D-01 listed. `url` is the official website (P856) that the item of the holder in Wikidata gives.",
  "holders": [
-  {"id": "holder/museum-of-islamic-art-cairo", "label": "Museum of Islamic Art, Cairo", "short": "Museum of Islamic Art", "city": "Cairo", "country": "Egypt", "geo": [30.044722, 31.252778], "wikidata": "Q3330629", "url": "https://www.wikidata.org/wiki/Q3330629", "source": "source/wikidata"}
+  {"id": "holder/museum-of-islamic-art-cairo", "label": "Museum of Islamic Art, Cairo", "short": "Museum of Islamic Art", "city": "Cairo", "country": "Egypt", "geo": [30.044722, 31.252778], "wikidata": "Q3330629", "url": "https://www.wikidata.org/wiki/Q3330629", "source": "source/wikidata"},
+  {"id": "holder/metropolitan-museum-of-art", "label": "The Metropolitan Museum of Art", "short": "Metropolitan Museum of Art", "city": "New York", "country": "United States", "wikidata": "Q160236", "url": "https://www.metmuseum.org/", "source": "source/met"},
+  {"id": "holder/walters-art-museum", "label": "The Walters Art Museum", "short": "Walters Art Museum", "city": "Baltimore", "country": "United States", "wikidata": "Q210081", "url": "https://thewalters.org/", "source": "source/walters"},
+  {"id": "holder/cleveland-museum-of-art", "label": "The Cleveland Museum of Art", "short": "Cleveland Museum of Art", "city": "Cleveland", "country": "United States", "wikidata": "Q657415", "url": "https://www.clevelandart.org/", "source": "source/cleveland"},
+  {"id": "holder/art-institute-of-chicago", "label": "Art Institute of Chicago", "short": "Art Institute of Chicago", "city": "Chicago", "country": "United States", "wikidata": "Q239303", "url": "https://www.artic.edu", "source": "source/aic"},
+  {"id": "holder/minneapolis-institute-of-art", "label": "Minneapolis Institute of Art", "short": "Minneapolis Institute of Art", "city": "Minneapolis", "country": "United States", "wikidata": "Q1700481", "url": "http://www.artsmia.org/", "source": "source/mia"},
+  {"id": "holder/cooper-hewitt", "label": "Cooper Hewitt, Smithsonian Design Museum", "short": "Cooper Hewitt, Smithsonian Design Museum", "city": "New York", "country": "United States", "wikidata": "Q1129820", "url": "https://www.cooperhewitt.org/", "source": "source/smithsonian"},
+  {"id": "holder/smithsonian-american-art-museum", "label": "Smithsonian American Art Museum", "short": "Smithsonian American Art Museum", "city": "Washington", "country": "United States", "wikidata": "Q1192305", "url": "http://americanart.si.edu/", "source": "source/smithsonian"},
+  {"id": "holder/national-museum-of-asian-art", "label": "National Museum of Asian Art", "short": "National Museum of Asian Art", "city": "Washington", "country": "United States", "wikidata": "Q105749808", "url": "https://asia.si.edu/", "source": "source/smithsonian"},
+  {"id": "holder/wellcome-collection", "label": "Wellcome Collection", "short": "Wellcome Collection", "city": "London", "country": "United Kingdom", "wikidata": "Q7981191", "url": "http://www.wellcomecollection.org", "source": "source/wellcome"},
+  {"id": "holder/penn-museum", "label": "Penn Museum", "short": "Penn Museum", "city": "Philadelphia", "country": "United States", "wikidata": "Q1285902", "url": "https://www.penn.museum/", "source": "source/penn-museum"},
+  {"id": "holder/sudan-national-museum", "label": "Sudan National Museum", "short": "Sudan National Museum", "city": "Khartoum", "country": "Sudan", "wikidata": "Q643453", "url": "https://sudannationalmuseum.com", "source": "source/wikidata"},
+  {"id": "holder/egyptian-museum-of-berlin", "label": "Egyptian Museum of Berlin", "short": "Egyptian Museum of Berlin", "city": "Berlin", "country": "Germany", "wikidata": "Q254156", "url": "http://www.smb.museum/museen-und-einrichtungen/aegyptisches-museum-und-papyrussammlung/home.html", "source": "source/wikidata"},
+  {"id": "holder/state-museum-of-egyptian-art-munich", "label": "State Museum of Egyptian Art", "short": "State Museum of Egyptian Art", "city": "Munich", "country": "Germany", "wikidata": "Q464872", "url": "http://www.aegyptisches-museum-muenchen.de/", "source": "source/wikidata"},
+  {"id": "holder/nubian-museum-aswan", "label": "Nubian Museum", "short": "Nubian Museum", "city": "Aswan", "country": "Egypt", "wikidata": "Q2354677", "url": "http://www.nubianmuseum.com/", "source": "source/wikidata"}
  ]
 }
