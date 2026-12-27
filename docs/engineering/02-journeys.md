@@ -136,7 +136,7 @@ so, and every record carries its own connections in its page.
 **Who.** A person near Old Dongola, or one who plans to go. **Arrives** at `/`, on a phone with a slow connection.
 
 1. `/`: types "Old Dongola" into "Look for a name" and presses "Find".
-2. `/search/?q=`: taps the first result.
+2. `/search/#q=<words>`: taps the first result.
 3. `/place/old-dongola/`: reads the direction and the nearest neighbour, the opening sentence, and "Monuments here".
 4. `/monument/<slug>/`: reads what stands there and from which ring, and reads "Near here" with distances.
 5. `/place/old-dongola/`: goes back and reads "From here, kept elsewhere": the things found there and where each one
@@ -155,7 +155,7 @@ says that the sources do not agree.
 `/`, on a phone, in another country.
 
 1. `/`: types the village's name as the family says it, and presses "Find".
-2. `/search/?q=`: sees no exact name, and reads "Names that sound like it". Each row gives the locality and the
+2. `/search/#q=<words>`: sees no exact name, and reads "Names that sound like it". Each row gives the locality and the
    state, so that places with one name can be told apart.
 3. `/place/<a village>/`: finds the village with its own page: its direction and its nearest neighbour, its names in
    each script, and the unit that holds it.
@@ -197,7 +197,7 @@ the south: their history is told to 9 July 2011, and the page says so in one sen
 from a search engine, or at `/`.
 
 1. `/`: types the name into "Look for a name" and presses "Find".
-2. `/search/?q=`: chooses the place by its locality and state.
+2. `/search/#q=<words>`: chooses the place by its locality and state.
 3. `/place/<a village>/`: reads "Direction: <direction>. Nearest place: <place>, <n> km, <bearing>."
 4. `/place/<a village>/#ring-by-ring`: reads what the records tie to this place in each ring. Rings without a record
    are named in one sentence and not drawn as empty boxes.
