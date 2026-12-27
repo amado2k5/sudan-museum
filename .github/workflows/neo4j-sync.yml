@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   neo4j-sync:
-    uses: amado2k5/museum-engine/.github/workflows/neo4j-sync.yml@09daaff457a150fa91694c0d5855783bda44be67
+    uses: amado2k5/museum-engine/.github/workflows/neo4j-sync.yml@v0.1.2
     with:
       dry_run: ${{ inputs.dry_run }}
       allow_large_delete: ${{ inputs.allow_large_delete }}

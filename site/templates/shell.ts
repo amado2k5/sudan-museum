@@ -12,7 +12,7 @@ import type { Area, R, Store } from '#engine/site/lib/store.ts';
 import { t } from '#engine/site/lib/strings.ts';
 import { areaOf, coil, rings, ringUrl, shortOf, slugOf, towardUrl, turnUrl, type CoilOpts } from './coil.ts';
 
-export const LOOK = { firstFonts: ['Charis SIL', 'Andika'], themeColour: { dark: '#070A11', light: '#14110F' } } as const;
+export const LOOK = { firstFonts: ['Confluence Text', 'Confluence Interface'], themeColour: { dark: '#070A11', light: '#14110F' } } as const;
 
 /** The five words of the header, in their order. */
 const WORDS = [['/ring/', 'nav.rings'], ['/toward/', 'nav.directions'], ['/people/', 'nav.people'], ['/things/', 'nav.things'], ['/language/', 'nav.languages']] as const;

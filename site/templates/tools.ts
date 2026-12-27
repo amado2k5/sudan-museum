@@ -6,6 +6,7 @@ import { config, family } from '#engine/tools/lib/config.mjs';
 import { ROOT } from '#engine/tools/lib/paths.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl } from '#engine/site/kit/views.ts';
+import { typefaceCredits } from '#engine/site/lib/assets.ts';
 import { hasPage } from '#engine/site/lib/floor.ts';
 import { frameOf, perspectives } from '#engine/site/lib/frames.ts';
 import { SIGN } from '#engine/site/lib/honorific.ts';
@@ -136,7 +137,9 @@ ${block('others', t('about.others'), h`<ul class="short wide">${PAGES.filter((x)
 
   page('colophon', 'How the museum looks, and what it is made with.',
     h`<h2>The coil</h2><p>The rings are drawn after the tabaq, the round cover of dyed straw that lies over the food in a Sudanese house. It is coiled from its centre outwards. The rings show the order of time and carry no scale.</p>
-<h2>The typefaces</h2><p>Names and texts are set in Charis SIL, the museum's own words in Andika, Greek in Gentium Plus, Arabic in Harmattan, and Coptic and Old Nubian in Noto Sans Coptic. All five are open, under the SIL Open Font License.</p>
+<h2>The typefaces</h2><p>Names and texts are set in Charis SIL, the museum's own words in Andika, Greek in Gentium Plus, Arabic in Harmattan, and Coptic and Old Nubian in Noto Sans Coptic. The sign after the Prophet's name comes from Scheherazade New. All of them are open, under the SIL Open Font License.</p>
+<p>The museum serves each typeface cut to the characters that it needs. Where a licence reserves the name of a typeface, the cut files have a name of the museum's own.</p>
+<ul>${typefaceCredits().map((c) => h`<li>${c.cutFrom}${c.family === c.cutFrom ? '' : `, served as “${c.family}”`}. ${c.copyright}${c.licence ? h` <a href="${repositoryUrl()}/blob/main/site/fonts/text/${c.licence.split('/').at(-1)!}" rel="external">Licence of ${c.cutFrom}</a>` : ''}</li>`)}</ul>
 <h2>The engine and the family</h2><p>The pages are made by an engine that the museums of the family of <a href="${parent.url}" rel="external">${parent.name}</a> share. The look, the words and the order of the pages are this museum's own.</p>`);
 }
 

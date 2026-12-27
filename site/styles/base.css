@@ -12,9 +12,9 @@ a:visited { color: var(--visited); }
 a:hover { text-decoration-thickness: 3px; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
 main:focus { outline: none; }
-[lang|="ar"] { font-family: "Harmattan", "Scheherazade New", "Charis SIL", serif; font-size: 1.22em; line-height: 1.4; }
-[lang|="el"], [lang|="grc"] { font-family: "Gentium Plus", "Charis SIL", serif; }
-[lang="cop"], [lang="onw"], [lang$="-Copt"] { font-family: "Noto Sans Coptic", "Charis SIL", serif; }
+[lang|="ar"] { font-family: "Confluence Arabic", "Confluence Arabic 2", "Confluence Text", serif; font-size: 1.22em; line-height: 1.4; }
+[lang|="el"], [lang|="grc"] { font-family: "Confluence Greek", "Confluence Text", serif; }
+[lang="cop"], [lang="onw"], [lang$="-Copt"] { font-family: "Noto Sans Coptic", "Confluence Text", serif; }
 mark { background: var(--ground2); color: var(--ink); font-weight: 700; }
 code { font-family: var(--interface); }
 .needs-script { display: none; }
