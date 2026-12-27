@@ -194,7 +194,7 @@ export function recordPage(ctx: Ctx, r: R): void {
   const over = r.cls === 'event' && JUDGED.has(r.kind) ? t('rec.event') : v.kind;
   const top = plate({ over, title: v.title, rim: rim(v.forms), lines: [v.when && r.cls !== 'place' ? h`<p class="when">${v.when}</p>` : '', r.cls === 'object' ? h`<p class="care">${v.kept ? t('object.care', v.kept) : t('object.noCare')}</p>` : ''] });
   const sentence = v.desc ? h`<p class="lede">${honorific(v.desc)}</p>` : '';
-  const home = v.home ? h`<p class="meta">${v.home.url ? h`<a href="${v.home.url}" rel="external">${t('rec.home.link', v.home.name)}</a>` : t('rec.home', v.home.name)}</p>` : '';
+  const home = v.home?.url ? h`<p class="meta"><a href="${v.home.url}" rel="external">${t('rec.home.link', v.home.name)}</a></p>` : '';
   const tie = v.tie ? h`<p>${v.tie}</p>` : '';
   let body: Raw;
   if (r.cls === 'source') body = sourceBody(ctx, r, v, top, sentence);

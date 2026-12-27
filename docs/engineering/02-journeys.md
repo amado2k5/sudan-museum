@@ -283,9 +283,9 @@ The journey is the one of a visitor who looks for a place: `/`, the field, `/sea
 
 ## 4. A journey through painful history
 
-A page on a painful subject is a **quiet page**. It has no black band, no plum, no arcs and no picture as
-decoration. A quiet page exists only after a second reader has read it. The pages on the government of 1989 to 2019
-and on the war since 2023 also wait until the founder has seen the sentences of section 4 of the frames.
+A page on a painful subject is a **quiet page**. It has no black band, no plum, no arcs and no picture as decoration.
+A quiet page exists only after a second reader has read it. The founder decided the sentences of section 4 of the
+frames on 26 December 2026; the pages on the government of 1989 to 2019 and on the war since 2023 use them.
 
 ### 4.1 How a visitor reaches it
 
@@ -307,9 +307,9 @@ carries the words "A quiet page".
 3. **"What the sources agree on"**: dated facts and counted figures. Each figure stands with who counted it, when,
    and the range where counts differ. The sources stand directly under the block.
 4. The sentence "The order of these accounts is fixed and says nothing about their weight."
-5. The accounts, in the order that the frame gives. For Wadi Halfa these are the Nubian account, the academic
-   consensus, and the official positions of Egypt and Sudan. Each has its label as a heading, the same width and the
-   same type, and its sources directly under it.
+5. The accounts, in the order that the frame gives. For Wadi Halfa these are the academic consensus, the official
+   positions of Egypt and Sudan, and the Nubian account. Each has its label as a heading, the same width and the same
+   type, and its sources directly under it.
 6. The tension cards, where the frames have one on the subject: one question, what is agreed, what is open, and the
    readings with their labels.
 7. **"The words that people use"**: each word that the museum leaves to others, with who uses it and where.
@@ -321,13 +321,14 @@ feeling. It gives no verdict. Where a court has given one, the page reports it a
 ### 4.3 A page on the war
 
 The page about the National Museum in Khartoum follows the same order. The museum's own voice uses only the wordings
-of the frames: "the war in Sudan since 15 April 2023", "the army", and "a paramilitary force that the state created
-in 2013 and joined to its forces by law in 2017". It tells the acts of both the army and the paramilitary force, each
-as the UN document states it: the looting while the paramilitary force held that part of the city, and the damage by
-shelling and air strikes of both sides. Where another page meets an armed group that it does not name, it
-writes "an armed group". The museum explains this in one public sentence, word for word from the frames: "This
-museum does not name armed groups of the modern period that an official list holds. It tells what was done, where,
-when and to whom."
+of the frames: "the war in Sudan since 15 April 2023", "the army", and "the Rapid Support Forces, a paramilitary force
+that the state created in 2013 and joined to its forces by law in 2017". It tells the acts of both the army and the
+Rapid Support Forces, each as the UN document states it: the looting while the Rapid Support Forces held that part of
+the city, and the damage by shelling and air strikes of both sides. Where another page meets an armed group that it
+does not name, it writes "an armed group". The museum explains this in one public sentence, word for word from the
+frames: "This museum names an armed group of the modern period only if it became a government, an army or a legal
+party, or signed a published agreement with a state, and no official list of terrorist organisations holds it. For
+every other group it tells what was done, where, when and to whom."
 
 No photograph of the dead, the wounded or the detained stands on any page. No picture of a burned village, of hunger
 or of flight is used as decoration. A quiet page may show a map, a document, a memorial, a building or a published
@@ -382,10 +383,10 @@ links outward to sources that continue. No sister museum of South Sudan exists, 
 
 - **No account.** Nothing is locked, and nothing is better for a member.
 - **No cookie banner,** because there are no cookies. The device alone keeps the choice of theme.
-- **No tracking.** The lookup runs in the browser. The word that a visitor types stands in the address of the page,
-  `/search/?q=`, when the form is sent; it is used for nothing else, and nobody is followed from page to page. The
-  two names chosen on `/meeting/` go to the museum's own connections service, and the page says so beside the
-  button.
+- **No tracking.** The lookup runs in the browser. The word that a visitor types stands in the address of the page
+  after `#q=`, a part that no browser sends to a server; it is used for nothing else, and nobody is followed from page
+  to page. The two names chosen on `/meeting/` go to the museum's own connections service, and the page says so beside
+  the button.
 - **No AI at run time.** Every page is made before the visit. "Who built The Confluence, and how" says that AI agents built the museum
   under the direction of the founder of islam.museum.
 - **No permission** to use the device's position. A place says its distance from its nearest neighbour, not from
