@@ -123,7 +123,7 @@ These are the forms. The figures and their sources are filled in from cited UN d
 
 ## 6. What the check says, and what the writer does
 
-`check hard-block` prints the file and the line, and never the name it matched.
+`check safety` prints the file and the line, and never the name it matched.
 
 | The writer meets | The writer does |
 |---|---|
