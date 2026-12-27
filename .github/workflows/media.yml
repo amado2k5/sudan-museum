@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   media:
-    uses: amado2k5/museum-engine/.github/workflows/media.yml@ade875f128e8906d51a3b7516af2b394cb886712
+    uses: amado2k5/museum-engine/.github/workflows/media.yml@09daaff457a150fa91694c0d5855783bda44be67
     with:
       environment: ${{ inputs.environment }}
       plan_only: ${{ inputs.plan_only }}
