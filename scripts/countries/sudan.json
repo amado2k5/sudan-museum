@@ -152,7 +152,7 @@
   "Q130712496": "Q1474791",
   "Q1346407": "Q568523"
  },
- "land": {
+ "land": {"event_types": ["Q41397", "Q168247", "Q1219394", "Q8068", "Q25906438", "Q366301"], 
   "note": "states: their citizens, works and participants count as the land's; also_states: kept in the state list only (centre elsewhere); not_land_countries: neighbours inside the box. South Sudan (Q958) counts up to 9 July 2011.",
   "states": [
    "Q1049",
@@ -205,7 +205,7 @@
    39.0,
    23.5
   ],
-  "drop": [
+  "drop": ["Q124057710", "Q17513965", "Q124828940", "Q96649532", "Q16956086", "Q28223405", "Q116470937", "Q122467406", "Q138822865", "Q141814206", 
    "Q39938",
    "Q99555",
    "Q171876",
