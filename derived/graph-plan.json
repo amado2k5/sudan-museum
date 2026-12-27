@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "sudan",
- "rev": "79a9693be17b8683",
+ "rev": "3eb43fdf8a98b74a",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,20 +11,20 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 61,
- "nodes": 39,
- "relationships": 50,
+ "records": 106,
+ "nodes": 66,
+ "relationships": 63,
  "used_percent": {
-  "nodes": 0.02,
-  "relationships": 0.01
+  "nodes": 0.03,
+  "relationships": 0.02
  },
  "labels": {
   "Area": 5,
   "Event": 5,
-  "Holder": 1,
+  "Holder": 15,
   "Monument": 5,
   "Object": 3,
-  "Period": 1,
+  "Period": 14,
   "Person": 7,
   "Place": 7,
   "State": 3,
@@ -35,7 +35,7 @@
   "ABOUT": 4,
   "BORN_IN": 1,
   "CHILD_OF": 1,
-  "FOLLOWS": 2,
+  "FOLLOWS": 15,
   "FOUND_AT": 3,
   "HAD_PARTICIPANT": 5,
   "HELD_BY": 2,
@@ -50,8 +50,8 @@
  "steps": [
   {
    "name": "first rank",
-   "records": 38,
-   "loaded": 38,
+   "records": 65,
+   "loaded": 65,
    "left_out": 0
   },
   {
@@ -81,7 +81,7 @@
  ],
  "left_out": {
   "never": {
-   "source": 22
+   "source": 40
   },
   "no_step": 0,
   "cut": 0,

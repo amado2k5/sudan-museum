@@ -19,12 +19,12 @@
    "no_second_source": 0
   },
   "holder": {
-   "records": 1,
-   "no_date": 1,
-   "no_place": 0,
-   "no_picture": 1,
+   "records": 15,
+   "no_date": 15,
+   "no_place": 14,
+   "no_picture": 15,
    "no_licence": 0,
-   "no_second_source": 1
+   "no_second_source": 15
   },
   "monument": {
    "records": 5,
@@ -43,10 +43,10 @@
    "no_second_source": 0
   },
   "period": {
-   "records": 1,
+   "records": 14,
    "no_date": 0,
-   "no_place": 1,
-   "no_picture": 1,
+   "no_place": 14,
+   "no_picture": 14,
    "no_licence": 0,
    "no_second_source": 0
   },
@@ -67,12 +67,12 @@
    "no_second_source": 0
   },
   "source": {
-   "records": 22,
-   "no_date": 22,
-   "no_place": 22,
-   "no_picture": 22,
+   "records": 40,
+   "no_date": 40,
+   "no_place": 40,
+   "no_picture": 40,
    "no_licence": 0,
-   "no_second_source": 22
+   "no_second_source": 40
   },
   "state": {
    "records": 3,

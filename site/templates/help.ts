@@ -1,7 +1,7 @@
 // The two pages on helping the museum: Volunteer and Donate. The rings, directions and languages that wait are read from
 // the records, so a page never asks for what the museum tells by now. docs/engineering/03-information-architecture.md, section 2.32.
 import { repositoryUrl } from '#engine/site/kit/views.ts';
-import { h, join, num, type Raw } from '#engine/site/lib/html.ts';
+import { h, join, type Raw } from '#engine/site/lib/html.ts';
 import type { R, Store } from '#engine/site/lib/store.ts';
 import { t } from '#engine/site/lib/strings.ts';
 import { rings, towardUrl } from './coil.ts';
@@ -26,13 +26,13 @@ const OTHERS = [
 export function volunteer(store: Store): Page {
   const of = (cls: string): R[] => store.byClass.get(cls) ?? [];
   const all = rings(store);
-  const told = all.filter((r) => r.id);
-  const waiting = all.filter((r) => !r.id);
+  // A ring has its years before the museum tells it: what waits is a ring that holds no record.
+  const waiting = all.filter((r) => !r.id || !store.inChapter.get(r.id)?.length);
   const places = of('place');
   const empty = store.areas.filter((a) => !places.some((p) => p.area === a.id));
   const languages = of('topic').filter((r) => r.kind === 'language');
   return ['Two rivers meet at Khartoum and go on as one. Here, what is written in books can meet what people know.', h`<section class="block prose"><p>AI agents built this museum from open sources. No human historian has reviewed its texts. If you know a town, a language or an age of Sudan, you can see what the agents did not see. The work is not paid.</p></section>
-${waiting.length ? block('untold', 'The rings that are not told yet', h`<p>Each ring of the museum is an age of Sudan. The museum tells <span data-claim="records:period">${num(told.length)}</span> ${told.length === 1 ? 'ring' : 'rings'} so far. These still wait for good sources:</p><ul class="ring-list small">${waiting.map((r) => h`<li><p class="name">${r.label}</p></li>`)}</ul>`) : ''}
+${waiting.length ? block('untold', 'The rings that are not told yet', h`<p>Each ring of the museum is an age of Sudan. These hold no record yet and still wait for good sources:</p><ul class="ring-list small">${waiting.map((r) => h`<li><p class="name">${r.label}</p></li>`)}</ul>`) : ''}
 ${block('lacks', 'What else is missing', h`<ul>${empty.length ? h`<li>No town or village is told yet in ${join(empty.map((a) => h`<a href="${towardUrl(a.id)}">${a.label.replace(/^The /, 'the ')}</a>`), ' and in ')}.</li>` : ''}
 <li>${languages.length ? h`Of all the languages of Sudan, only ${languages.length === 1 ? 'one has' : 'these have'} a page: ${join(languages.map(link), ', ')}.` : 'No language of Sudan has a page.'}</li>
 ${of('group').length ? '' : h`<li>No people of Sudan has a page of its own yet.</li>`}

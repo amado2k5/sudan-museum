@@ -1,5 +1,5 @@
 {
- "about": "The fourteen rings of the coil, from the first outwards, by the names and the slugs of docs/engineering/03-information-architecture.md, section 1.2. A ring that is not yet in schema/periods.json has a name and no years, no page and no link: its first and last year wait for a source.",
+ "about": "The fourteen rings of the coil, from the first outwards, by the names and the slugs of docs/engineering/03-information-architecture.md, section 1.2. A ring that is not yet in schema/periods.json has a name and no years, no page and no link: its first and last year wait for a source. `beside` names the rings that stand at the same time: Darfur had its own sultans until 1874 and from 1898 to 1916, and Taqali its own rulers until 1884 (the articles “Sultanate of Darfur”, revision 1392547541, and “Taqali”, revision 1388355119, of the English Wikipedia).",
  "rings": [
   {"slug": "first-people", "label": "The first people and the first potters"},
   {"slug": "before-kerma", "label": "Before Kerma: the A-Group and its neighbours"},
@@ -10,10 +10,10 @@
   {"slug": "kush-at-meroe", "label": "Kush at Meroe"},
   {"slug": "after-meroe", "label": "After Meroe"},
   {"slug": "christian-kingdoms", "label": "The Christian kingdoms: Nobadia, Makuria, Alwa"},
-  {"slug": "sultanates", "label": "The sultanates: the Funj at Sennar, Darfur, Taqali"},
-  {"slug": "turkish-and-egyptian-rule", "label": "Turkish and Egyptian rule"},
-  {"slug": "mahdist-state", "label": "The Mahdist state"},
-  {"slug": "british-and-egyptian-rule", "label": "British and Egyptian rule"},
+  {"slug": "sultanates", "label": "The sultanates: the Funj at Sennar, Darfur, Taqali", "beside": ["turkish-and-egyptian-rule", "mahdist-state", "british-and-egyptian-rule"]},
+  {"slug": "turkish-and-egyptian-rule", "label": "Turkish and Egyptian rule", "beside": ["sultanates"]},
+  {"slug": "mahdist-state", "label": "The Mahdist state", "beside": ["sultanates"]},
+  {"slug": "british-and-egyptian-rule", "label": "British and Egyptian rule", "beside": ["sultanates"]},
   {"slug": "republic", "label": "The Republic"}
  ]
 }

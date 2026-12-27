@@ -5,7 +5,7 @@ The last column holds the numbers of “Hand back” in one line.
 
 | ID | State | Pull request | Numbers |
 |---|---|---|---|
-| D-01 | open | | |
+| D-01 | in review | #35 | 14 rings, 5 chief places, 15 holders, 40 sources, 47 of 47 own files, 0 faults |
 | D-02 | open | | |
 | D-03 | open | | |
 | D-04 | open | | |

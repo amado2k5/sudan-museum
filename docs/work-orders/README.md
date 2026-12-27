@@ -181,6 +181,84 @@ print(len(last),"paths")' /Volumes/LaCie/sudan-museum-raw
 
 On 26 December 2026 there was nothing to count: the harvest of Sudan had not started. The first order that runs writes the table here, with the day.
 
+**Counted on 27 December 2026** (state of the harvest: RUNNING), 2170 paths:
+
+| paths | source | kind | licence class |
+|---|---|---|---|
+| 5 | african-storybook | file | cc-by |
+| 7 | african-storybook | file | read-only |
+| 1 | aic | metadata | cc0 |
+| 1 | al-thurayya | file | cc-by |
+| 1 | apcz.umk.pl | article | cc-by |
+| 1 | awmc | file | odbl |
+| 10 | cleveland | image | cc0 |
+| 10 | cleveland | metadata | cc0 |
+| 3 | constitute | file | read-only |
+| 415 | copernicus-dem | elevation | copernicus |
+| 2 | dx.plos.org | article | cc-by |
+| 1 | e-journal.unas.ac.id | article | cc-by |
+| 42 | esa-worldcover | file | cc-by |
+| 6 | geoboundaries | file | cc-by |
+| 6 | google-fonts | file | ofl |
+| 1 | ground-work-index | entities | cc0 |
+| 46 | ground-work-index | index | cc0 |
+| 2 | ground-work-index | index | odbl |
+| 24 | hdx | dataset-file | cc-by |
+| 2 | hdx | dataset-file | cc-by-sa |
+| 8 | hdx | dataset-file | odbl |
+| 1 | hdx | dataset-file | us-gov |
+| 7 | hdx | metadata | cc-by |
+| 1 | hdx | metadata | cc-by-sa |
+| 4 | hdx | metadata | odbl |
+| 1 | hdx | metadata | us-gov |
+| 1 | isprs-archives.copernicus.org | article | cc-by |
+| 1 | jhsonline.org | article | cc-by |
+| 3 | journals.openedition.org | article | cc-by-sa |
+| 3 | journals.sub.uni-hamburg.de | article | cc-by-sa |
+| 1 | journals.uclpress.co.uk | article | cc-by |
+| 1 | journals.uhk.cz | article | cc-by-sa |
+| 1 | journals.uj.ac.za | article | cc-by |
+| 1 | jwsr.pitt.edu | article | cc-by |
+| 1 | letterkunde.africa | article | cc-by-sa |
+| 81 | met | image | cc0 |
+| 84 | met | metadata | cc0 |
+| 18 | mia | metadata | cc0 |
+| 8 | natural-earth | file | pd |
+| 1 | ojs.cvut.cz | article | cc-by |
+| 5 | pa-x | file | read-only |
+| 25 | pam-journal.pl | article | cc-by |
+| 1 | penn-museum | dataset-file | cc-by |
+| 1 | periodo | file | cc0 |
+| 4 | pleiades | file | cc-by |
+| 34 | pmc | article-json | cc-by |
+| 34 | pmc | article-pdf | cc-by |
+| 34 | pmc | article-xml | cc-by |
+| 1 | riaa | file | read-only |
+| 9 | rijksmuseum | metadata | cc0 |
+| 11 | smithsonian | metadata | cc0 |
+| 480 | sudan-and-nubia | article | read-only |
+| 5 | udhr-xml | file | read-only |
+| 9 | unicode | file | unicode |
+| 1 | unts | file | read-only |
+| 2 | walters | dump | cc0 |
+| 6 | walters | metadata | cc0 |
+| 261 | wellcome | metadata | cc0 |
+| 100 | wikidata | entities | cc0 |
+| 3 | wikidata | entities-extra | cc0 |
+| 94 | wikisource | html | pd |
+| 94 | wikisource | wikitext | pd |
+| 2 | world-bank | file | cc-by |
+| 2 | www.frontiersin.org | article | cc-by |
+| 1 | www.glossa-journal.org | article | cc-by |
+| 4 | www.mdpi.com | article | cc-by |
+| 11 | wydawnictwo.pan.pl | article | cc-by |
+| 36 | zenodo | dataset-file | cc-by |
+| 13 | zenodo | dataset-file | cc0 |
+| 26 | zenodo | dataset-file | read-only |
+| 22 | zenodo | metadata | cc-by |
+| 13 | zenodo | metadata | cc0 |
+| 13 | zenodo | metadata | read-only |
+
 ### The shared subjects
 
 `registry/subjects.json` of the engine lists the records that `check:launch` asks of this museum. These are all of them, counted on 26 December 2026: 20. An order never makes a record of
