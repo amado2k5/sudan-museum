@@ -201,7 +201,8 @@ them lies the land in dark plum, and the tile is the black of the band, square a
 - Files: `site/static/emblem.svg`, the same drawing as `favicon.svg`; `apple-touch-icon.png`, 180 by 180 px.
 - One drawing serves both themes, because it stands on its own tile. Its colours are its own; the two dye colours of
   "From here" are not in it.
-- It stands before the name in the header (36 px), in the footer (44 px), in the browser's tab, and large in the heading
+- It stands before the name in the header (36 px; 28 px on a small phone and on a
+  phone on its side), in the footer (44 px), in the browser's tab, and large in the heading
   panel of About, Volunteer and Donate (6 rem, and 9 rem from 1280 px up). It never takes the place of the coil.
 
 ## 4. Motion
