@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
-| Needs | D-09 |
+| Needs | D-09; D-09a |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 2 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
@@ -47,23 +47,23 @@ Two stories that others have often told for Nubia are told from its own stones f
    | the History of the Patriarchs | yes, for the Coptic tradition |
    | John of Ephesus and Procopius | no: writers from outside Nubia |
 
-- **Each account has its document.** “Needed” and “wished” are those of “A framed page”, step 4; the points are those of “What the accounts are asked from the ground work” in this folder's README. “Opened” means that the writer of this order read it on 26 December 2026, after the `robots.txt` of its host. “To open” and “asked for” are known by author and title alone: the title page holds, and a document that says nothing on the subject counts as none.
+- **Each account has its document, and is needed or wished** (“A framed page”, step 4). **In hand** is only what can be opened today: “opened on …”, after the `robots.txt` of its host, or “in the museum”. “Not opened yet”, “asked for” and “missing” are not in hand: author and title come from catalogues and from knowledge, the title page holds, and a text that says nothing on the subject counts as none. The points are those of “What the accounts are asked from the ground work” in this folder's README. **Your documents come from this table first, and then from `docs/work-orders/accounts-found.md` of D-09a.** When both have one for the same account, the open one that speaks most directly on the subject stands first, and both may be cited.
 
-   | Record | Account | It is | Document | Where |
+   | Page | Label | Needed or wished | Document | Where |
    |---|---|---|---|---|
-   | `event/kings-of-kush-who-ruled-egypt` | Academic consensus | needed | László Török, “The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization”, Brill, 1997 | asked for, point 50 |
-   | `event/kings-of-kush-who-ruled-egypt` | Academic debate | needed | Bellis and others, on the Kushites, 2019; and Payraudeau 2014, point 51, on the order of the kings | to open: `https://doi.org/10.5508/jhs29552` |
-   | `event/the-coming-of-christianity-to-nubia` | Academic consensus or Academic debate | needed | Martens-Czarnecka, study of the Christian art and faith of Nubia, 2015; and Kobishchanov, 2022 (`https://doi.org/10.15829/2686-973X-2022-113`) | to open: `https://doi.org/10.18778/2084-140X.05.08` |
-   | `event/the-coming-of-christianity-to-nubia` | As Coptic tradition tells it | wished | The History of the Patriarchs, by volume and page | in the slice: `source/history-of-the-patriarchs-evetts` |
-   | `event/the-coming-of-christianity-to-nubia` | As Nubian Christian tradition tells it | needed | Griffith, “The Nubian Texts of the Christian Period”, 1913 | to open: a free scan, by D-08 |
+   | `event/kings-of-kush-who-ruled-egypt` | `Academic consensus` | needed | an open study, still to be found (D-09a). Also, when it can be read: László Török, “The Kingdom of Kush: Handbook of the Napatan-Meroitic Civilization”, Brill, 1997 | missing; the book is asked for, point 50 |
+   | `event/kings-of-kush-who-ruled-egypt` | `Academic debate` | needed | Bellis and others, on the Kushites, 2019; and Payraudeau 2014, point 51, on the order of the kings | not opened yet: `https://doi.org/10.5508/jhs29552` |
+   | `event/the-coming-of-christianity-to-nubia` | `Academic consensus` or `Academic debate` | needed | Martens-Czarnecka, study of the Christian art and faith of Nubia, 2015; and Kobishchanov, 2022 (`https://doi.org/10.15829/2686-973X-2022-113`) | not opened yet: `https://doi.org/10.18778/2084-140X.05.08` |
+   | `event/the-coming-of-christianity-to-nubia` | `As Coptic tradition tells it` | wished | The History of the Patriarchs, by volume and page | in the museum: `source/history-of-the-patriarchs-evetts` |
+   | `event/the-coming-of-christianity-to-nubia` | `As Nubian Christian tradition tells it` | needed | Griffith, “The Nubian Texts of the Christian Period”, 1913 | not opened yet: a free scan, by D-08 |
 
-- **What is missing today.** Nothing: each of the 5 accounts has its document, opened or known by its title. No page would wait today. This is a warning and no decision: step 1 looks for each missing account again.
+- **What is not in hand today,** by `proof.py sources`: 4 of 5 accounts, 4 needed and 0 wished. **Would wait today:** `event/kings-of-kush-who-ruled-egypt`, `event/the-coming-of-christianity-to-nubia`. This is a warning and no decision: D-09a and step 1 look first.
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `schema/sources.json` and what follows from it (“A new source”). A page without a record gets it by “Records by hand”, in `ingest/selected/kings-of-kush-in-egypt-and-the-coming-of-christianity.json` with the step `{ "name": "kings-of-kush-in-egypt-and-the-coming-of-christianity", "run": "selected", "stage": "library", "list": "kings-of-kush-in-egypt-and-the-coming-of-christianity" }` at the end of `ingest/order.json`; `ingest/frames.json` for a record that an importer made; a record by hand carries `x.frame` itself. If the pages have a new family: `site/promises.json`, one line.
 
 ## Steps
 
-1. Branch `wo/D-54a-kings-of-kush-in-egypt-and-the-coming-of-christianity` from `main`. **Look first, before a word is written,** for each needed account that the table “Each account has its document” does not show as opened: the community's own associations, churches, foundations, newspapers and archives; the site of the ministry and the official journal; open books and theses; in English, in Arabic and in the community's language; each after the `robots.txt` of its host. Open each document that is named, and note whose account it can carry and the last page that was read. Write where you looked into `docs/work-orders/proof/D-54a-looked.md`: account, where, day, and last what was found. Only then does a page wait.
+1. Branch `wo/D-54a-kings-of-kush-in-egypt-and-the-coming-of-christianity` from `main`. **Look first, before a word is written,** for each needed account that is not in hand by the table “Each account has its document”: first in `docs/work-orders/accounts-found.md`, where D-09a wrote what it found; then, only for an account that stands there in the second table or nowhere, in the places of “Where an open source is looked for” of this folder's README that D-09a did not name. Open each document that is named, and note whose account it can carry and the last page that was read. Write where you looked into `docs/work-orders/proof/D-54a-looked.md`: account, where, day, and last what was found. Only then does a page wait.
 2. **Write these pages,** each as “A framed page” says. The labels of the table are those that the row allows, in its order. Into the frame of a page go only the labels whose account has a document in the end, and the one stated gap.
 
    | Record | Kind, `order` | Labels, in this order | Way out |

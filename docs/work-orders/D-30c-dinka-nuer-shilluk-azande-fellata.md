@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
-| Needs | D-09; D-30b |
+| Needs | D-09; D-09a; D-30b |
 | May run beside | every other order of group B but D-30a to D-30d: these four run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 5 pages, each page of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames |
@@ -40,29 +40,29 @@ Each community of this order has its page under the name that it uses for itself
    | the own words of Evans-Pritchard and Westermann | no: scholars from outside |
    | the articles of `books-by-order.md` | no, unless the author says that they belong to the people |
 
-- **Each account has its document.** “Needed” and “wished” are those of “A framed page”, step 4; the points are those of “What the accounts are asked from the ground work” in this folder's README. “Opened” means that the writer of this order read it on 26 December 2026, after the `robots.txt` of its host. “To open” and “asked for” are known by author and title alone: the title page holds, and a document that says nothing on the subject counts as none.
+- **Each account has its document, and is needed or wished** (“A framed page”, step 4). **In hand** is only what can be opened today: “opened on …”, after the `robots.txt` of its host, or “in the museum”. “Not opened yet”, “asked for” and “missing” are not in hand: author and title come from catalogues and from knowledge, the title page holds, and a text that says nothing on the subject counts as none. The points are those of “What the accounts are asked from the ground work” in this folder's README. **Your documents come from this table first, and then from `docs/work-orders/accounts-found.md` of D-09a.** When both have one for the same account, the open one that speaks most directly on the subject stands first, and both may be cited.
 
-   | Record | Account | It is | Document | Where |
+   | Page | Label | Needed or wished | Document | Where |
    |---|---|---|---|---|
-   | `group/dinka` | Dinka's own account | needed | Francis Mading Deng, “The Dinka and Their Songs”, Clarendon Press, 1973 | asked for, point 35 |
-   | `group/dinka` | Academic consensus or Academic debate | needed | Godfrey Lienhardt, “Divinity and Experience: The Religion of the Dinka”, Clarendon Press, 1961 | asked for, point 36 |
-   | `group/nuer` | Nuer's own account | needed | Wal Duany, “Neither Palaces nor Prisons: The Constitution of Order among the Nuer”, doctoral thesis, Indiana University, 1992 | asked for, point 11 |
-   | `group/nuer` | Academic consensus or Academic debate | needed | Douglas Johnson, “Colonial policy and prophets: the 'Nuer settlement', 1929–1930”, Journal of the Anthropological Society of Oxford 10, 1979 | to open: the journal's own page at anthro.web.ox.ac.uk |
-   | `group/shilluk` | Shilluk's own account | needed | Texts on the past that Shilluk tellers gave to Diedrich Westermann, in “The Shilluk People”, 1912, with the tellers as Westermann names them | to open: archive.org, item `shillukpeopleth00westgoog` |
-   | `group/shilluk` | Academic consensus or Academic debate | needed | E. E. Evans-Pritchard, “The Divine Kingship of the Shilluk of the Nilotic Sudan”, Cambridge University Press, 1948 | asked for, point 37 |
-   | `group/azande` | Azande's own account | needed | E. E. Evans-Pritchard, “The Zande Trickster”, Clarendon Press, 1967 | asked for, point 38 |
-   | `group/azande` | Academic consensus or Academic debate | needed | E. E. Evans-Pritchard, “The Azande: History and Political Institutions”, Clarendon Press, 1971 | asked for, point 39 |
-   | `group/fellata` | Fellata's own account | needed | – | none known: the page waits |
-   | `group/fellata` | Academic consensus or Academic debate | needed | ʿUmar al-Naqar, “The Pilgrimage Tradition in West Africa”, Khartoum University Press, 1972 | asked for, point 40 |
+   | `group/dinka` | `Dinka's own account` | needed | Francis Mading Deng, “The Dinka and Their Songs”, Clarendon Press, 1973 | not opened yet: asked for, point 35 |
+   | `group/dinka` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (D-09a). Also, when it can be read: Godfrey Lienhardt, “Divinity and Experience: The Religion of the Dinka”, Clarendon Press, 1961 | missing; the book is asked for, point 36 |
+   | `group/nuer` | `Nuer's own account` | needed | Wal Duany, “Neither Palaces nor Prisons: The Constitution of Order among the Nuer”, doctoral thesis, Indiana University, 1992 | not opened yet: asked for, point 11 |
+   | `group/nuer` | `Academic consensus` or `Academic debate` | needed | Douglas Johnson, “Colonial policy and prophets: the 'Nuer settlement', 1929–1930”, Journal of the Anthropological Society of Oxford 10, 1979 | not opened yet: the journal's own page at anthro.web.ox.ac.uk |
+   | `group/shilluk` | `Shilluk's own account` | needed | Texts on the past that Shilluk tellers gave to Diedrich Westermann, in “The Shilluk People”, 1912, with the tellers as Westermann names them | not opened yet: archive.org, item `shillukpeopleth00westgoog` |
+   | `group/shilluk` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (D-09a). Also, when it can be read: E. E. Evans-Pritchard, “The Divine Kingship of the Shilluk of the Nilotic Sudan”, Cambridge University Press, 1948 | missing; the book is asked for, point 37 |
+   | `group/azande` | `Azande's own account` | needed | E. E. Evans-Pritchard, “The Zande Trickster”, Clarendon Press, 1967 | not opened yet: asked for, point 38 |
+   | `group/azande` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (D-09a). Also, when it can be read: E. E. Evans-Pritchard, “The Azande: History and Political Institutions”, Clarendon Press, 1971 | missing; the book is asked for, point 39 |
+   | `group/fellata` | `Fellata's own account` | needed | – | missing: none known |
+   | `group/fellata` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (D-09a). Also, when it can be read: ʿUmar al-Naqar, “The Pilgrimage Tradition in West Africa”, Khartoum University Press, 1972 | missing; the book is asked for, point 40 |
 
-- **What is missing today.** Of 10 accounts, 1 has no document that was opened or is known: 1 needed, 0 wished. Needed: Fellata's own account (`group/fellata`). **Would wait today:** `group/fellata`. This is a warning and no decision: step 1 looks for each missing account again.
+- **What is not in hand today,** by `proof.py sources`: 10 of 10 accounts, 10 needed and 0 wished. **Would wait today:** `group/dinka`, `group/nuer`, `group/shilluk`, `group/azande`, `group/fellata`. This is a warning and no decision: D-09a and step 1 look first.
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account as the first of the accounts.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
 - **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that D-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`, with the step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json` (D-30a writes it, the other three find it); `ingest/own-manifest.jsonl`; `ingest/frames.json` for a record that D-04 made; `site/promises.json`, one line; `schema/sources.json` and what follows from it (“A new source”); `site/addresses.lock`.
 
 ## Steps
 
-1. Branch `wo/D-30c-dinka-nuer-shilluk-azande-fellata` from `main`. **Look first, before a word is written,** for each needed account that the table “Each account has its document” does not show as opened: the community's own associations, churches, foundations, newspapers and archives; the site of the ministry and the official journal; open books and theses; in English, in Arabic and in the community's language; each after the `robots.txt` of its host. Open each document that is named, and note whose account it can carry and the last page that was read. Write where you looked into `docs/work-orders/proof/D-30c-looked.md`: account, where, day, and last what was found. Only then does a page wait.
+1. Branch `wo/D-30c-dinka-nuer-shilluk-azande-fellata` from `main`. **Look first, before a word is written,** for each needed account that is not in hand by the table “Each account has its document”: first in `docs/work-orders/accounts-found.md`, where D-09a wrote what it found; then, only for an account that stands there in the second table or nowhere, in the places of “Where an open source is looked for” of this folder's README that D-09a did not name. Open each document that is named, and note whose account it can carry and the last page that was read. Write where you looked into `docs/work-orders/proof/D-30c-looked.md`: account, where, day, and last what was found. Only then does a page wait.
 2. **The records.** Look in `data/group/` for each community. If D-04 made the record, its id stands. If not, write it by hand as the table has it. `label` is changed to the name that the community uses for itself when a source of its own shows another one; the `id` stays. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a region also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says a `desc` or a `tie` otherwise, write what the source says.
 3. **The pages:**
 

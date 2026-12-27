@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
-| Needs | D-09; D-30a |
+| Needs | D-09; D-09a; D-30a |
 | May run beside | every other order of group B but D-30a to D-30d: these four run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 6 pages, each page of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames |
@@ -40,31 +40,31 @@ Each community of this order has its page under the name that it uses for itself
    | Browne and MacMichael | no: a traveller and an officer |
    | the articles of `books-by-order.md` | no, unless the author says that they belong to the people |
 
-- **Each account has its document.** “Needed” and “wished” are those of “A framed page”, step 4; the points are those of “What the accounts are asked from the ground work” in this folder's README. “Opened” means that the writer of this order read it on 26 December 2026, after the `robots.txt` of its host. “To open” and “asked for” are known by author and title alone: the title page holds, and a document that says nothing on the subject counts as none.
+- **Each account has its document, and is needed or wished** (“A framed page”, step 4). **In hand** is only what can be opened today: “opened on …”, after the `robots.txt` of its host, or “in the museum”. “Not opened yet”, “asked for” and “missing” are not in hand: author and title come from catalogues and from knowledge, the title page holds, and a text that says nothing on the subject counts as none. The points are those of “What the accounts are asked from the ground work” in this folder's README. **Your documents come from this table first, and then from `docs/work-orders/accounts-found.md` of D-09a.** When both have one for the same account, the open one that speaks most directly on the subject stands first, and both may be cited.
 
-   | Record | Account | It is | Document | Where |
+   | Page | Label | Needed or wished | Document | Where |
    |---|---|---|---|---|
-   | `group/fur` | Fur's own account | needed | – | none known: the page waits |
-   | `group/fur` | Academic consensus or Academic debate | needed | R. S. O'Fahey, “The Darfur Sultanate: A History”, Hurst, 2008 | asked for, point 32 |
-   | `group/masalit` | Masalit's own account | needed | – | none known: the page waits |
-   | `group/masalit` | Academic consensus or Academic debate | needed | Lidwien Kapteijns, “Mahdist Faith and Sudanic Tradition”, KPI, 1985 | asked for, point 33 |
-   | `group/zaghawa` | Zaghawa's own account | needed | Sharif Harir, “'Arab Belt' versus 'African Belt'”, in Harir and Tvedt (editors), “Short-Cut to Decay: The Case of the Sudan”, Nordiska Afrikainstitutet, Uppsala, 1994 | asked for, point 27 |
-   | `group/zaghawa` | Academic consensus or Academic debate | needed | Chevrillon-Guibert, study of Zaghawa traders, 2017 | to open: `https://doi.org/10.4000/tem.3303` |
-   | `group/nuba` | Nuba's own account | needed | Suleiman Musa Rahhal (editor), “The Right to Be Nuba”, Red Sea Press, 2001 | asked for, point 2 |
-   | `group/nuba` | Academic consensus or Academic debate | needed | Abdalla, study of the heritage of the Nuba, 2025 | to open: `https://doi.org/10.4000/14zm3` |
-   | `group/kababish` | Kababish's own account | needed | – | none known: the page waits |
-   | `group/kababish` | Academic consensus or Academic debate | needed | Talal Asad, “The Kababish Arabs”, C. Hurst, 1970 | asked for, point 34 |
-   | `group/baggara` | Baggara's own account | needed | – | none known: the page waits |
-   | `group/baggara` | Academic consensus or Academic debate | needed | Manfredi and Roset, “Towards a Dialect History of the Baggara Belt”, 2021 | to open: `https://doi.org/10.3390/languages6030146` |
+   | `group/fur` | `Fur's own account` | needed | – | missing: none known |
+   | `group/fur` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (D-09a). Also, when it can be read: R. S. O'Fahey, “The Darfur Sultanate: A History”, Hurst, 2008 | missing; the book is asked for, point 32 |
+   | `group/masalit` | `Masalit's own account` | needed | – | missing: none known |
+   | `group/masalit` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (D-09a). Also, when it can be read: Lidwien Kapteijns, “Mahdist Faith and Sudanic Tradition”, KPI, 1985 | missing; the book is asked for, point 33 |
+   | `group/zaghawa` | `Zaghawa's own account` | needed | Sharif Harir, “'Arab Belt' versus 'African Belt'”, in Harir and Tvedt (editors), “Short-Cut to Decay: The Case of the Sudan”, Nordiska Afrikainstitutet, Uppsala, 1994 | not opened yet: asked for, point 27 |
+   | `group/zaghawa` | `Academic consensus` or `Academic debate` | needed | Chevrillon-Guibert, study of Zaghawa traders, 2017 | not opened yet: `https://doi.org/10.4000/tem.3303` |
+   | `group/nuba` | `Nuba's own account` | needed | Suleiman Musa Rahhal (editor), “The Right to Be Nuba”, Red Sea Press, 2001 | not opened yet: asked for, point 2 |
+   | `group/nuba` | `Academic consensus` or `Academic debate` | needed | Abdalla, study of the heritage of the Nuba, 2025 | not opened yet: `https://doi.org/10.4000/14zm3` |
+   | `group/kababish` | `Kababish's own account` | needed | – | missing: none known |
+   | `group/kababish` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (D-09a). Also, when it can be read: Talal Asad, “The Kababish Arabs”, C. Hurst, 1970 | missing; the book is asked for, point 34 |
+   | `group/baggara` | `Baggara's own account` | needed | – | missing: none known |
+   | `group/baggara` | `Academic consensus` or `Academic debate` | needed | Manfredi and Roset, “Towards a Dialect History of the Baggara Belt”, 2021 | not opened yet: `https://doi.org/10.3390/languages6030146` |
 
-- **What is missing today.** Of 12 accounts, 4 have no document that was opened or is known: 4 needed, 0 wished. Needed: Fur's own account (`group/fur`); Masalit's own account (`group/masalit`); Kababish's own account (`group/kababish`); Baggara's own account (`group/baggara`). **Would wait today:** `group/fur`, `group/masalit`, `group/kababish`, `group/baggara`. This is a warning and no decision: step 1 looks for each missing account again.
+- **What is not in hand today,** by `proof.py sources`: 12 of 12 accounts, 12 needed and 0 wished. **Would wait today:** `group/fur`, `group/masalit`, `group/zaghawa`, `group/nuba`, `group/kababish`, `group/baggara`. This is a warning and no decision: D-09a and step 1 look first.
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account as the first of the accounts.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
 - **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that D-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`, with the step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json` (D-30a writes it, the other three find it); `ingest/own-manifest.jsonl`; `ingest/frames.json` for a record that D-04 made; `site/promises.json`, one line; `schema/sources.json` and what follows from it (“A new source”); `site/addresses.lock`.
 
 ## Steps
 
-1. Branch `wo/D-30b-fur-masalit-zaghawa-nuba-kababish-baggara` from `main`. **Look first, before a word is written,** for each needed account that the table “Each account has its document” does not show as opened: the community's own associations, churches, foundations, newspapers and archives; the site of the ministry and the official journal; open books and theses; in English, in Arabic and in the community's language; each after the `robots.txt` of its host. Open each document that is named, and note whose account it can carry and the last page that was read. Write where you looked into `docs/work-orders/proof/D-30b-looked.md`: account, where, day, and last what was found. Only then does a page wait.
+1. Branch `wo/D-30b-fur-masalit-zaghawa-nuba-kababish-baggara` from `main`. **Look first, before a word is written,** for each needed account that is not in hand by the table “Each account has its document”: first in `docs/work-orders/accounts-found.md`, where D-09a wrote what it found; then, only for an account that stands there in the second table or nowhere, in the places of “Where an open source is looked for” of this folder's README that D-09a did not name. Open each document that is named, and note whose account it can carry and the last page that was read. Write where you looked into `docs/work-orders/proof/D-30b-looked.md`: account, where, day, and last what was found. Only then does a page wait.
 2. **The records.** Look in `data/group/` for each community. If D-04 made the record, its id stands. If not, write it by hand as the table has it. `label` is changed to the name that the community uses for itself when a source of its own shows another one; the `id` stays. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a region also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says a `desc` or a `tie` otherwise, write what the source says.
 3. **The pages:**
 

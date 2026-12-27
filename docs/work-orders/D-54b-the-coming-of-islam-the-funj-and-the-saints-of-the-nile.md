@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
-| Needs | D-09 |
+| Needs | D-09; D-09a |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 3 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
@@ -38,27 +38,27 @@ A visitor reads how Islam came to the Nile valley as the chronicle, the holy fam
    | the Funj Chronicle and the book of the saints, by writers of the Nile valley | yes, for the Funj and the Sufi tradition; whoever printed or translated them is named |
    | MacMichael's and other officers' own words; Burckhardt | no |
 
-- **Each account has its document.** “Needed” and “wished” are those of “A framed page”, step 4; the points are those of “What the accounts are asked from the ground work” in this folder's README. “Opened” means that the writer of this order read it on 26 December 2026, after the `robots.txt` of its host. “To open” and “asked for” are known by author and title alone: the title page holds, and a document that says nothing on the subject counts as none.
+- **Each account has its document, and is needed or wished** (“A framed page”, step 4). **In hand** is only what can be opened today: “opened on …”, after the `robots.txt` of its host, or “in the museum”. “Not opened yet”, “asked for” and “missing” are not in hand: author and title come from catalogues and from knowledge, the title page holds, and a text that says nothing on the subject counts as none. The points are those of “What the accounts are asked from the ground work” in this folder's README. **Your documents come from this table first, and then from `docs/work-orders/accounts-found.md` of D-09a.** When both have one for the same account, the open one that speaks most directly on the subject stands first, and both may be cited.
 
-   | Record | Account | It is | Document | Where |
+   | Page | Label | Needed or wished | Document | Where |
    |---|---|---|---|---|
-   | `event/the-coming-of-islam-to-nubia` | As Sunni tradition tells it | needed | al-Maqrīzī on Nubia, in the appendix of Burckhardt 1819 | in the slice: `source/burckhardt-nubia-1819` |
-   | `event/the-coming-of-islam-to-nubia` | Academic consensus or Academic debate | needed | Yusuf Fadl Hasan, “The Arabs and the Sudan”, Edinburgh University Press, 1967 | asked for, point 47 |
-   | `event/the-coming-of-islam-to-nubia` | As Sufi tradition tells it | wished | The Ṭabaqāt of Wad Ḍayf Allāh, in the parts that MacMichael translates, “A History of the Arabs in the Sudan”, 1922, volume 2 | to open: a free scan, by D-08 |
-   | `event/the-conversion-of-the-first-funj-king` | As Sunni tradition tells it | wished | – | none known: the label stays out |
-   | `event/the-conversion-of-the-first-funj-king` | Academic debate | needed | Jay Spaulding, “The Heroic Age in Sinnār”, Michigan State University, 1985 | asked for, point 48 |
-   | `event/the-conversion-of-the-first-funj-king` | As Funj tradition tells it | needed | The Funj Chronicle, in MacMichael 1922, volume 2 | to open: a free scan, by D-08 |
-   | `topic/the-saints-of-the-nile` | As Sunni tradition tells it | wished | – | none known: the label stays out |
-   | `topic/the-saints-of-the-nile` | Academic consensus or Academic debate | needed | Neil McHugh, “Holymen of the Blue Nile”, Northwestern University Press, 1994 | asked for, point 49 |
-   | `topic/the-saints-of-the-nile` | As Sufi tradition tells it | needed | The Ṭabaqāt of Wad Ḍayf Allāh, in the parts that MacMichael translates, “A History of the Arabs in the Sudan”, 1922, volume 2 | to open: a free scan, by D-08 |
+   | `event/the-coming-of-islam-to-nubia` | `As Sunni tradition tells it` | needed | al-Maqrīzī on Nubia, in the appendix of Burckhardt 1819 | in the museum: `source/burckhardt-nubia-1819` |
+   | `event/the-coming-of-islam-to-nubia` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (D-09a). Also, when it can be read: Yusuf Fadl Hasan, “The Arabs and the Sudan”, Edinburgh University Press, 1967 | missing; the book is asked for, point 47 |
+   | `event/the-coming-of-islam-to-nubia` | `As Sufi tradition tells it` | wished | The Ṭabaqāt of Wad Ḍayf Allāh, in the parts that MacMichael translates, “A History of the Arabs in the Sudan”, 1922, volume 2 | not opened yet: a free scan, by D-08 |
+   | `event/the-conversion-of-the-first-funj-king` | `As Sunni tradition tells it` | wished | – | missing: none known |
+   | `event/the-conversion-of-the-first-funj-king` | `Academic debate` | needed | an open study, still to be found (D-09a). Also, when it can be read: Jay Spaulding, “The Heroic Age in Sinnār”, Michigan State University, 1985 | missing; the book is asked for, point 48 |
+   | `event/the-conversion-of-the-first-funj-king` | `As Funj tradition tells it` | needed | The Funj Chronicle, in MacMichael 1922, volume 2 | not opened yet: a free scan, by D-08 |
+   | `topic/the-saints-of-the-nile` | `As Sunni tradition tells it` | wished | – | missing: none known |
+   | `topic/the-saints-of-the-nile` | `Academic consensus` or `Academic debate` | needed | an open study, still to be found (D-09a). Also, when it can be read: Neil McHugh, “Holymen of the Blue Nile”, Northwestern University Press, 1994 | missing; the book is asked for, point 49 |
+   | `topic/the-saints-of-the-nile` | `As Sufi tradition tells it` | needed | The Ṭabaqāt of Wad Ḍayf Allāh, in the parts that MacMichael translates, “A History of the Arabs in the Sudan”, 1922, volume 2 | not opened yet: a free scan, by D-08 |
 
-- **What is missing today.** Of 9 accounts, 2 have no document that was opened or is known: 0 needed, 2 wished. No page would wait today. This is a warning and no decision: step 1 looks for each missing account again.
+- **What is not in hand today,** by `proof.py sources`: 8 of 9 accounts, 5 needed and 3 wished. **Would wait today:** `event/the-coming-of-islam-to-nubia`, `event/the-conversion-of-the-first-funj-king`, `topic/the-saints-of-the-nile`. This is a warning and no decision: D-09a and step 1 look first.
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `schema/sources.json` and what follows from it (“A new source”). A page without a record gets it by “Records by hand”, in `ingest/selected/the-coming-of-islam-the-funj-and-the-saints-of-the-nile.json` with the step `{ "name": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile", "run": "selected", "stage": "library", "list": "the-coming-of-islam-the-funj-and-the-saints-of-the-nile" }` at the end of `ingest/order.json`; `ingest/frames.json` for a record that an importer made; a record by hand carries `x.frame` itself. If the pages have a new family: `site/promises.json`, one line.
 
 ## Steps
 
-1. Branch `wo/D-54b-the-coming-of-islam-the-funj-and-the-saints-of-the-nile` from `main`. **Look first, before a word is written,** for each needed account that the table “Each account has its document” does not show as opened: the community's own associations, churches, foundations, newspapers and archives; the site of the ministry and the official journal; open books and theses; in English, in Arabic and in the community's language; each after the `robots.txt` of its host. Open each document that is named, and note whose account it can carry and the last page that was read. Write where you looked into `docs/work-orders/proof/D-54b-looked.md`: account, where, day, and last what was found. Only then does a page wait.
+1. Branch `wo/D-54b-the-coming-of-islam-the-funj-and-the-saints-of-the-nile` from `main`. **Look first, before a word is written,** for each needed account that is not in hand by the table “Each account has its document”: first in `docs/work-orders/accounts-found.md`, where D-09a wrote what it found; then, only for an account that stands there in the second table or nowhere, in the places of “Where an open source is looked for” of this folder's README that D-09a did not name. Open each document that is named, and note whose account it can carry and the last page that was read. Write where you looked into `docs/work-orders/proof/D-54b-looked.md`: account, where, day, and last what was found. Only then does a page wait.
 2. **Write these pages,** each as “A framed page” says. The labels of the table are those that the row allows, in its order. Into the frame of a page go only the labels whose account has a document in the end, and the one stated gap.
 
    | Record | Kind, `order` | Labels, in this order | Way out |
