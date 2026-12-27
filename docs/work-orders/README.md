@@ -344,7 +344,7 @@ The engine's README gets a part with this name; it binds. In this museum these f
 | `schema/former.json` | D-01, D-80 | rows by hand only after the import of the same pull request; no row is ever taken out |
 | `ingest/maps.json`, `schema/geo/` | D-02 (`units`, `pairs`, the outline), D-60 (every other key, the water; `derived/tiles/tiles.json`) | one after the other; D-60 changes nothing of D-02 |
 | `schema/kinds.json` | D-07 | adds two kinds of a route |
-| `ingest/reports/private-lists.json` | every order that changes `content/`, `data/` or `schema/` | never merged by hand: merge `main`, run `private:check --on <today>`, commit |
+| `ingest/reports/private-lists.json` | every order that changes `content/`, `data/`, `schema/`, `ingest/` or `site/` | never merged by hand: merge `main`, run `private:check --on <today>`, commit |
 | `ingest/frames.json` | D-30a to D-30d, D-50a to D-55, D-53 | add rows, change no other row |
 | `schema/sources.json`, `data/source/`, `ingest/stamps.json`, `ingest/state.json` | D-01, and every order that cites something new (“A new source”) | add rows; after `main` is merged in, `museum ingest base` runs again and settles the last three |
 | `schema/holders.json` | D-01, D-55, D-80 | add rows, change no other row |
@@ -587,7 +587,7 @@ Stop the order, write one row into `docs/work-orders/QUESTIONS.md`, and take the
 
 | Command | Result |
 |---|---|
-| `node .engine/bin/museum.ts private:check --on <today>`, before `npm run check` | writes the new mark; commit `ingest/reports/private-lists.json`. Every change in `content/`, `data/` or `schema/` makes the old mark stale. Run it again after `main` is merged in |
+| `node .engine/bin/museum.ts private:check --on <today>`, before `npm run check` | writes the new mark; commit `ingest/reports/private-lists.json`. Every change in `content/`, `data/`, `schema/`, `ingest/` or `site/` makes the old mark stale. Run it again after `main` is merged in |
 | `npm run check` | passes |
 | `npm run build`, then `npm run check:built` | both pass |
 | `npm run check:browser` | passes |

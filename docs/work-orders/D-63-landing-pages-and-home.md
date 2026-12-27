@@ -55,6 +55,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-63-blocks.md 8` | one row for each landing page: address, the blocks that its section names, the blocks in the built page in their order, and last “the same” or what was left out by which rule; 0 open |
 | `ls -d dist/ring/*/north dist/ring/*/east dist/ring/*/between-the-niles dist/ring/*/south dist/ring/*/west` piped to `wc -l` | 70 |
 | `grep -o 'href="/ring/[a-z-]*/"' dist/ring/index.html` piped to `sort -u` and `wc -l`; the same for `dist/index.html` | 14; and the number that section 2.1 names |
+| `node .engine/bin/museum.ts private:check --on <today>`, before `npm run check` | the new mark; `ingest/reports/private-lists.json` is committed |
 | `npm run check`, `npm run build`, `npm run check:browser` | all pass |
 
 ## Hand back
