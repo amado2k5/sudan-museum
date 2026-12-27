@@ -312,8 +312,8 @@ def c_base(_):
         bad.append(f'{len(chapters)} rings, and 14 are asked')
     known = {s['id'] for s in load('schema/sources.json')['sources']}
     holders = load('schema/holders.json')['holders']
-    if len(holders) < 14 or len(known) < 28:
-        bad.append(f'{len(holders)} holders and {len(known)} sources; at least 14 and 28 are asked')
+    if len(holders) < 15 or len(known) < 29:
+        bad.append(f'{len(holders)} holders and {len(known)} sources; at least 15 and 29 are asked')
     if not isinstance(load('schema/former.json')['former'], dict):
         bad.append('former.json has no list "former"')
     areas = load('schema/areas.json')['areas']

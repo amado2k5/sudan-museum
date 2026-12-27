@@ -5,7 +5,7 @@
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
 | Needs | D-09 |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
 
@@ -30,7 +30,7 @@ A visitor learns how things of this land came to Berlin, Munich, Boston, Warsaw 
    - The museum's own words: "Giuseppe Ferlini broke open the pyramid in 1834"; excavated, divided under the law of <year>, removed before the flood, looted, recovered.
    - Left to those who use them: "discovered"; "saved"; "gift"; "treasure hunter" as a job.
 
-- **Sources, by whose account they carry:** **Core, the holders' statements:** the pages of the Egyptian Museum of Berlin and of the State Museum of Egyptian Art in Munich on the gold; of the Museum of Fine Arts in Boston on Kerma; of the National Museum in Warsaw on Faras; of the National Museum in Khartoum as others print them, said so; each with the day on which it was read. Ferlini's own report of 1837 and 1838 in a free edition. The laws on antiquities of 1905, 1952 and 1999, for the division of finds. UNESCO's report on Faras. **Scholars:** Reisner 1923; Michałowski, read and cited; the open studies that `books-by-order.md` lists. **Sudan:** statements of the National Corporation for Antiquities and Museums, with their date. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Sources, by whose account they carry:** **Core, the holders' statements:** the pages of the Egyptian Museum of Berlin and of the State Museum of Egyptian Art in Munich on the gold; of the Museum of Fine Arts in Boston on Kerma; of the National Museum in Warsaw on Faras; of the National Museum in Khartoum as others print them, said so; each with the day on which it was read. Ferlini's own report of 1837 and 1838 in a free edition. The laws on antiquities of 1905, 1952 and 1999, for the division of finds. **Scholars:** Reisner 1923; Michałowski, read and cited; the open studies that `books-by-order.md` lists. **Sudan:** statements of the National Corporation for Antiquities and Museums, with their date. “The books that these orders name” of this folder's README says how a book is found and cited.
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/the-gold-of-amanishakheto-kerma-faras-and-remains.json` with the step `{ "name": "the-gold-of-amanishakheto-kerma-faras-and-remains", "run": "selected", "stage": "library", "list": "the-gold-of-amanishakheto-kerma-faras-and-remains" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
 
@@ -44,7 +44,7 @@ A visitor learns how things of this land came to Berlin, Munich, Boston, Warsaw 
    | `topic/the-gold-of-queen-amanishakheto`, “The gold of Queen Amanishakheto”: the example page of kind G | G | `Academic consensus` or `Academic debate`; `Official position of Sudan`; the holders' statements stand in the core | `person/amanishakheto` |
    | `topic/the-finds-of-kerma`, “The finds of Kerma” | G | the same labels, in the same order | `place/kerma` |
    | `topic/the-wall-paintings-of-faras`, “The wall paintings of Faras” | G | the same labels, in the same order | `area/north` |
-   | `topic/human-remains-in-this-museum`, “Human remains in this museum” | G | the same labels, in the same order: all four pages carry the frame `collections-and-remains` | `area/north` |
+   | `topic/human-remains-in-this-museum`, “Human remains in this museum” | G | the same labels, in the same order | `area/north` |
 
 3. **Write this card** in `content/tensions/`, with `by`, `written`, `question`, `agreed`, `open` and `readings`, and name it in the key `x.tensions` of the record on which it stands: the theme prints a card only on a framed page.
 
@@ -52,9 +52,27 @@ A visitor learns how things of this land came to Berlin, Munich, Boston, Warsaw 
    |---|---|---|
    | `whose-is-the-gold-of-amanishakheto.json`, “Whose is the gold of Amanishakheto” | the holders' statements stand in `agreed`, each named and dated; the readings are `Official position of Sudan` and `Academic debate` | `topic/the-gold-of-queen-amanishakheto` |
 
-4. **What binds each record to this land.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Look at the record that D-04 made, and use its id where it differs from this table; where it is missing, write it by hand: the gold has the kind `history` and an edge to Meroe; the finds of Kerma to Kerma; the paintings to Faras; the page on remains has a `tie` from the holder's or the excavator's own words. A `tie` is a sentence that a source says, and `x.s.tie` names the source.
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
-6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+4. **The record of each page.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Where D-02 or D-04 made the record, its id and its data stay, and it gets what it lacks of this table; an item that D-04 filed under another id gets the id of this table by a row in `keep` of `ingest/wikidata.json`. Where no record is there, write it by hand as the table has it. `x.s.tie` names the source of the `tie`; if the source says a `desc` or a `tie` otherwise, write what the source says.
+
+   | Record | `kind` | `frame` | `label` and `desc` | What binds it: `tie`, to be read in a source, and edges |
+   |---|---|---|---|---|
+   | `topic/the-gold-of-queen-amanishakheto` | `history` | `collections-and-remains` | “The gold of Queen Amanishakheto”: “Jewellery from a pyramid at Meroe, which is in Berlin and Munich today.” | edge `related_to` to `place/meroe`; `tie`: “Giuseppe Ferlini broke open the pyramid in 1834.” |
+   | `topic/the-finds-of-kerma` | `history` | `collections-and-remains` | “The finds of Kerma”: “Things from the graves and the town of Kerma, which are in Boston and Khartoum.” | edge `related_to` to `place/kerma`; `tie`: “The things were dug at Kerma.” |
+   | `topic/the-wall-paintings-of-faras` | `history` | `collections-and-remains` | “The wall paintings of Faras”: “Paintings from the church of Faras, removed before the flood, which are in Warsaw and Khartoum.” | edge `related_to` to `place/faras`; `tie`: “The paintings stood in the church of Faras.” |
+   | `topic/human-remains-in-this-museum` | `ethical` | `collections-and-remains` | “Human remains in this museum”: “How this museum tells of the dead of this land, and why it shows no picture of them.” | edge `related_to` to `place/kerma`; `tie`: the words of an excavator on the graves of Kerma |
+
+   `left_to_others`, one list for each frame:
+   - `collections-and-remains`: `discovered`, `saved`, `gift`, `treasure hunter`
+
+5. **The papers of the United Nations and UNESCO for this order.** “The papers of the United Nations and UNESCO” of this folder's README says how one is asked for and what stands on the page without it. No page of this order waits for one.
+
+   | Paper | It carries | Without it the page |
+   |---|---|---|
+   | UNESCO's reports on the campaign for the monuments of Nubia, with the work at Faras from 1961 to 1964 | how the finds of Faras were divided between Warsaw and Khartoum | tells the division from the holder in Warsaw and from open studies, with the year of the law; the number of paintings stands with who counted |
+   | UNESCO's statements on the museums of Sudan since 2023 | which things of Kerma and Faras in Khartoum are lost | says in one dated line that the museum in Khartoum was looted, with the link to the page of D-52, and that the museum does not know which things are lost |
+
+6. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+7. Two fresh readers for each page and each card, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -79,7 +97,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | no hit |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-gold-of-queen-amanishakheto.md content/en/topic/the-finds-of-kerma.md content/en/topic/the-wall-paintings-of-faras.md content/en/topic/human-remains-in-this-museum.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-55-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: every museum that the cited sources name as a holder of the gold stands on the page, and if one part is lost, that stands there too. |

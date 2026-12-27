@@ -5,7 +5,7 @@
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
 | Needs | D-09; D-66 for the quiet dress |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 4 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
 
@@ -32,9 +32,9 @@ The nineteenth century can be read without a verdict of the museum: who was raid
 
 
 2. **The row “The Mahdi and the Mahdist state, 1881 to 1898”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
-   - Kind: A and F.
+   - Kind: F and A.
    - The agreed core is taken from: Mahdist documents; Egyptian and British records; counts for Omdurman in 1898 with who counted.
-   - Perspectives, in this order: Sunni sources first; Academic consensus; the account of the Ansar; Official positions of Egypt and the United Kingdom at the time.
+   - Perspectives, in this order: Sunni sources first; Academic consensus or debate; the account of the Ansar; Official positions of Egypt and the United Kingdom at the time.
    - The museum's own words: "Muhammad Ahmad, who declared himself the Mahdi in 1881"; "the Mahdist state"; killed, starved, besieged; the opening of his tomb in 1898 is told in words.
    - Left to those who use them: "the false prophet"; "dervishes"; "fanatics"; "reconquest"; "liberation".
 
@@ -49,10 +49,10 @@ The nineteenth century can be read without a verdict of the museum: who was raid
 
    | Record | Kind, `order` | Labels, in this order | Way out |
    |---|---|---|---|
-   | `topic/the-slave-trade-of-the-nineteenth-century`, “The slave trade of the nineteenth century” | A, `modern` | `Academic consensus` or `Academic debate`; `Official position of Egypt`, dated in its first sentence; the own accounts of the peoples raided: `Nuba's own account`, `Shilluk's own account`, `Dinka's own account`, as far as each has a source | `area/north` |
+   | `topic/the-slave-trade-of-the-nineteenth-century`, “The slave trade of the nineteenth century” | A, `modern` | `Academic consensus` or `Academic debate`; `Official position of Egypt`, dated in its first sentence; the own accounts of the peoples raided: `Dinka's own account`; `Nuba's own account`; `Shilluk's own account` | `area/north` |
    | `state/turkish-and-egyptian-rule`, “Turkish and Egyptian rule, 1820 to 1885” | A, `modern` | the same labels, in the same order: both pages carry the frame `slave-trade-and-turkish-and-egyptian-rule` | `area/between-the-niles` |
-   | `person/muhammad-ahmad`, “Muhammad Ahmad, who declared himself the Mahdi in 1881” | A, `islamic` | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; `Ansar's own account`; `Official position of Egypt`; `Official position of the United Kingdom` | `area/between-the-niles` |
-   | `state/mahdist-state`, “The Mahdist state” | A, `islamic` | the same labels, in the same order: both pages carry the frame `mahdi-and-mahdist-state` | `area/between-the-niles` |
+   | `person/muhammad-ahmad`, “Muhammad Ahmad, who declared himself the Mahdi in 1881” | F | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; `Ansar's own account`; `Official position of Egypt`; `Official position of the United Kingdom` | `area/between-the-niles` |
+   | `state/mahdist-state`, “The Mahdist state” | F | the same labels, in the same order: both pages carry the frame `mahdi-and-mahdist-state` | `area/between-the-niles` |
 
 3. **Write this card** in `content/tensions/`, with `by`, `written`, `question`, `agreed`, `open` and `readings`, and name it in the key `x.tensions` of the record on which it stands: the theme prints a card only on a framed page.
 
@@ -60,9 +60,21 @@ The nineteenth century can be read without a verdict of the museum: who was raid
    |---|---|---|
    | `was-the-mahdi-a-reformer-a-liberator-or-a-claimant.json`, “Was the Mahdi a reformer, a liberator or a claimant” | `As Sunni tradition tells it`; `Academic debate`; `Ansar's own account` | `person/muhammad-ahmad` |
 
-4. **What binds each record to this land.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Look at the record that D-04 made, and use its id where it differs from this table; where it is missing, write it by hand: the slave trade has `start` 1820 and the kind `history`; `state/turkish-and-egyptian-rule` has the item Q2464621; `person/muhammad-ahmad` has an edge to Aba Island; `state/mahdist-state` is the registry's id. A `tie` is a sentence that a source says, and `x.s.tie` names the source.
+4. **The record of each page.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Where D-02 or D-04 made the record, its id and its data stay, and it gets what it lacks of this table; an item that D-04 filed under another id gets the id of this table by a row in `keep` of `ingest/wikidata.json`. Where no record is there, write it by hand as the table has it. `x.s.tie` names the source of the `tie`; if the source says a `desc` or a `tie` otherwise, write what the source says.
+
+   | Record | `kind` | `frame` | `label` and `desc` | What binds it: `tie`, to be read in a source, and edges |
+   |---|---|---|---|---|
+   | `topic/the-slave-trade-of-the-nineteenth-century` | `history` | `slave-trade-and-turkish-and-egyptian-rule` | “The slave trade of the nineteenth century”: “How people were raided, sold and taxed along the Nile and in the south, from 1820 to 1885.” | `start` 1820, `end` 1885; `tie`: “People were taken from the Nuba Mountains and the White Nile and sold.”; edge to `place/nuba-mountains` |
+   | `state/turkish-and-egyptian-rule` | `province` | `slave-trade-and-turkish-and-egyptian-rule` | “Turkish and Egyptian rule”: “The rule of the governors of Egypt over Sudan, from 1820 to 1885, with its seat at Khartoum.” | D-04 made it, Q2464621; `tie`: “The governors ruled from Khartoum.” |
+   | `person/muhammad-ahmad` | `person` | `mahdi-and-mahdist-state` | “Muhammad Ahmad”: “A religious teacher from the Nile, who declared himself the Mahdi in 1881 and died at Omdurman in 1885.” | D-04 made it; edges `lived_in` to `place/aba-island` and `died_in` to `place/omdurman` |
+   | `state/mahdist-state` | `state` | `mahdi-and-mahdist-state` | “Mahdist State”: “The state that Muhammad Ahmad founded and the Khalifa Abdallahi ruled from Omdurman, to 1898.” | D-04 made it, Q3125368: the id of the registry; `tie`: “Its seat was Omdurman.” |
+
+   `left_to_others`, one list for each frame:
+   - `slave-trade-and-turkish-and-egyptian-rule`: `pacified`, `opened`, `civilised`
+   - `mahdi-and-mahdist-state`: `the false prophet`, `dervishes`, `fanatics`, `reconquest`, `liberation`
+
 5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
-6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+6. Two fresh readers for each page and each card, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -85,7 +97,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | no hit |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/topic/the-slave-trade-of-the-nineteenth-century.md content/en/state/turkish-and-egyptian-rule.md content/en/person/muhammad-ahmad.md content/en/state/mahdist-state.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-50a-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 5: a proclamation of the Mahdi that is known only through Wingate's book is given as such. |

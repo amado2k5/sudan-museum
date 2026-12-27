@@ -5,7 +5,7 @@
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
 | Needs | D-09; D-66 for the form of a page whose own account stands first |
 | May run beside | every other order of group B but D-30a to D-30d: these four run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 5 pages and 1 card, each page of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames |
 | Second reader | yes, two fresh readers for every page, with the sources open: neither the writer nor the corrector |
 
@@ -37,18 +37,28 @@ Each community of this order has its page under the name that it uses for itself
 
 ## Steps
 
-1. Branch `wo/D-30a-beja-nubians-rashaida-jaalin-shaigiya` from `main`. Look in `data/group/` for each community. If D-04 made the record, its id stands. If not, write it by hand with the slug below. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a region also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says it otherwise, write what the source says.
+1. Branch `wo/D-30a-beja-nubians-rashaida-jaalin-shaigiya` from `main`. Look in `data/group/` for each community. If D-04 made the record, its id stands. If not, write it by hand as the table has it. `label` is changed to the name that the community uses for itself when a source of its own shows another one; the `id` stays. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a region also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says a `desc` or a `tie` otherwise, write what the source says.
 2. **The pages:**
 
-   | Label in section 1 of the frames | Slug, when the record is made by hand | Title in the English Wikipedia | `tie`, to be read in a source |
-   |---|---|---|---|
-   | Beja | `beja` | “Beja people” | “The Beja live in the hills by the Red Sea.” |
-   | Nubian | `nubians` | “Nubians” Q15140604 | “Nubians live along the Nile in the north of Sudan.” |
-   | Rashaida | `rashaida` | “Rashaida people” | “Rashaida live near Kassala.” |
-   | the Arab peoples of the Nile: Ja'alin | `jaalin` | “Ja'alin tribe” | “The Ja'alin live along the Nile between the Fifth Cataract and Khartoum.” |
-   | the Arab peoples of the Nile: Shaigiya | `shaigiya` | “Shaigiya tribe” | “The Shaigiya live along the Nile near Merowe.” |
+   | `id` | `kind` | `label` | `desc` | `tie`, to be read in a source | Its own label | Article |
+   |---|---|---|---|---|---|---|
+   | `group/beja` | `people` | Beja | A people of the Red Sea hills and the coast, with a language of its own. | “The Beja live in the hills by the Red Sea.” | `Beja's own account` | “Beja people” |
+   | `group/nubians` | `people` | Nubians | A people of the Nile between the cataracts, in Sudan and in Egypt. | “Nubians live along the Nile in the north of Sudan.” | `Nubian's own account` | “Nubians” Q15140604 |
+   | `group/rashaida` | `people` | Rashaida | A people of the east who came over the Red Sea in the nineteenth century. | “Rashaida live near Kassala.” | `Rashaida's own account` | “Rashaida people” |
+   | `group/jaalin` | `people` | Ja'alin | An Arabic-speaking people of the Nile between the Fifth Cataract and Khartoum. | “The Ja'alin live along the Nile between the Fifth Cataract and Khartoum.” | `Ja'alin's own account` | “Ja'alin tribe” |
+   | `group/shaigiya` | `people` | Shaigiya | An Arabic-speaking people of the great bend of the Nile, near Merowe. | “The Shaigiya live along the Nile near Merowe.” | `Shaigiya's own account` | “Shaigiya tribe” |
 
-3. **The frame of each page:** `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`: `<Community>'s own account` first, then `Academic consensus` or `Academic debate`; `left_to_others`: the names given by others; `way_out`: a place where the community lives, or its language.
+3. **The frame of each page:** `frame` is `people-and-faiths` for all; `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`: the own label of the table first, then `Academic consensus` when several scholars whom the page names agree, else `Academic debate`; `left_to_others`: `tribe`, `pagan`, and each name that others gave the community, as the opened source spells it (such a name stands only in the paragraph on the names, with who used it); `way_out`:
+
+   | Record | `left_to_others` has also | `way_out` |
+   |---|---|---|
+   | `group/beja` | nothing more | `area/east` |
+   | `group/nubians` | nothing more | `place/dongola` |
+   | `group/rashaida` | nothing more | `place/kassala` |
+   | `group/jaalin` | nothing more | `place/shendi` |
+   | `group/shaigiya` | nothing more | `area/north` |
+
+   A record that stands under this frame carries `x.frame` `people-and-faiths`.
 4. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made), without a heading that says what the sources agree on; “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic account beside it; the names that others gave, with who used them; the way out.
 5. **When no source of the community's own is in the harvest or on an open page,** the page is not published (“A framed page”, step 4). Look first in this order: the harvest; a society, council, club or church of the community that has a public page; a printed book by a member with a free text. Send what is missing to `ground-work`. `/people/` then prints “Its page is not written yet.” behind the name (D-66).
 6. **The card “Who is Arab and who is African in Sudan”,** `content/tensions/who-is-arab-and-who-is-african.json`, by the row of section 5 of the frames: the genealogies as the peoples tell them, each under the label of its people; `Academic consensus` or `Academic debate`. Its place is the key `x.tensions` of the Ja'alin record, by the list of this order: a card is printed only on a framed page.
@@ -65,7 +75,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - The order of the communities in lists is A to Z.
 - A photograph of a colonial traveller is no portrait of a people. The page is complete without a picture.
 - **The Beja page is the example page of kind D** for this museum (section 7 of the frames). Write it first, and let both readers finish it before the other four are begun.
-- The label of an Arab people of the Nile names that people: `Ja'alin's own account`, `Shaigiya's own account`.
+- The label of an Arab people of the Nile names that people, as the table has it.
 - A people of two states (Bishari, Nubians) is told as one people.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:

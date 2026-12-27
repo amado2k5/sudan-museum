@@ -5,7 +5,7 @@
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
 | Needs | D-09; D-66 for the quiet dress |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 8 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
 
@@ -48,13 +48,13 @@ The hardest pages of the Republic before 2003 tell dates, places and counts, wit
 
 
 4. **The row “The laws of September 1983; the execution of Mahmud Muhammad Taha in 1985”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
-   - Kind: A and F.
+   - Kind: F and A.
    - The agreed core is taken from: The laws; the court records; the judgment of 1986 that annulled the sentence.
    - Perspectives, in this order: Sunni sources first; Academic consensus; Finding of the court; the account of his followers.
    - The museum's own words: tried, hanged, annulled.
    - Left to those who use them: "apostate" and "martyr", each under the label of who uses it.
 
-- **Sources, by whose account they carry:** **Core:** the Addis Ababa agreement of 1972; the agreements signed at Machakos and Naivasha from 2002 to 2005, as the UN prints them; resolutions of the Security Council; reports of the UN's special rapporteurs on Sudan, by document number and paragraph; Operation Lifeline Sudan's review of 1996; the reports of the government's committee on abductions; the report of the UN human rights office on 3 June 2019 and after; the criminal act of 1983; the record of the trial of 1985 and the judgment of 1986. **Scholars:** the open studies that `books-by-order.md` lists. **States:** published statements, each with its date. **Communities:** Dinka, Nuer, Shilluk, Nuba and Baggara writers and societies; for Taha the pages of the Republican Brothers, who published the books and the last words. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Sources, by whose account they carry:** **Core:** the Addis Ababa agreement of 1972; the agreements signed at Machakos and Naivasha from 2002 to 2005, as the open collection of peace agreements at `www.peaceagreements.org` prints them; the review of Operation Lifeline Sudan of 1996; the reports of the government's committee on abductions, as open studies print them; the communiqués of the African Union's Peace and Security Council of June 2019 and October 2021; the criminal act of 1983; the record of the trial of 1985 and the judgment of 1986. **Scholars:** the open studies that `books-by-order.md` lists. **States:** published statements, each with its date. **Communities:** Dinka, Nuer, Shilluk, Nuba and Baggara writers and societies; for Taha the pages of the Republican Brothers, who published the books and the last words. “The books that these orders name” of this folder's README says how a book is found and cited.
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/wars-in-the-south-abductions-protests-and-the-laws-of-1983.json` with the step `{ "name": "wars-in-the-south-abductions-protests-and-the-laws-of-1983", "run": "selected", "stage": "library", "list": "wars-in-the-south-abductions-protests-and-the-laws-of-1983" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
 
@@ -65,18 +65,45 @@ The hardest pages of the Republic before 2003 tell dates, places and counts, wit
 
    | Record | Kind, `order` | Labels, in this order | Way out |
    |---|---|---|---|
-   | `event/the-first-war-in-the-south`, “The first war in the south, 1955 to 1972” | A, `modern` | `Finding of` the UN body that the page cites, by name; `Academic consensus` or `Academic debate`; `Official position of Sudan`; `Official position of South Sudan`; the own accounts of the peoples of the south and of the north, each named | `area/south` |
-   | `event/the-second-war-in-the-south`, “The second war in the south, 1983 to 2005” | A, `modern` | the same labels, in the same order | `area/south` |
-   | `event/the-famines-of-1988-and-1998`, “The famines of 1988 and 1998” | A, `modern` | the same labels, in the same order: all three pages carry the frame `wars-in-the-south` | `area/south` |
-   | `topic/the-abductions-of-the-1980s-and-1990s`, “The abductions of the 1980s and 1990s” | A, `modern` | `Finding of` the UN body; `Academic debate`; `Official position of Sudan`; `Dinka's own account`; `Baggara's own account` | `area/west` |
-   | `event/the-protests-of-1964-and-1985`, “The protests of 1964 and 1985” | A, `modern` | `Finding of` the inquiry, where there is one; `Academic consensus` or `Academic debate`; `Official position of Sudan` | `area/between-the-niles` |
-   | `event/the-protests-of-2018-and-2019`, “The protests of 2018 and 2019, and the killing at the sit-in on 3 June 2019” | A, `modern` | the same labels, in the same order | `area/between-the-niles` |
-   | `event/the-takeover-of-october-2021`, “The takeover of October 2021” | A, `modern` | the same labels, in the same order: these three pages carry the frame `protests-and-changes-of-government` | `area/between-the-niles` |
-   | `event/the-laws-of-1983-and-the-trial-of-mahmud-muhammad-taha`, “The laws of September 1983 and the trial of Mahmud Muhammad Taha” | A, `islamic` | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; `Finding of the Supreme Court of Sudan`; `Republican Brothers' own account` | `area/between-the-niles` |
+   | `event/the-first-war-in-the-south`, “The first war in the south, 1955 to 1972” | A, `modern` | `Academic consensus` or `Academic debate`; `Official position of South Sudan`; `Official position of Sudan`; `Azande's own account`; `Dinka's own account`; `Ja'alin's own account`; `Nuer's own account`; `Shilluk's own account` | `area/south` |
+   | `event/the-second-war-in-the-south`, “The second war in the south, 1983 to 2005” | A, `modern` | `Finding of the UN Security Council`; `Academic consensus` or `Academic debate`; `Official position of South Sudan`; `Official position of Sudan`; `Baggara's own account`; `Dinka's own account`; `Nuba's own account`; `Nuer's own account`; `Shilluk's own account` | `area/south` |
+   | `event/the-famines-of-1988-and-1998`, “The famines of 1988 and 1998” | A, `modern` | `Finding of the UN Children's Fund`; `Academic consensus` or `Academic debate`; `Official position of South Sudan`; `Official position of Sudan`; `Baggara's own account`; `Dinka's own account` | `area/south` |
+   | `topic/the-abductions-of-the-1980s-and-1990s`, “The abductions of the 1980s and 1990s” | A, `modern` | `Finding of the UN Children's Fund`; `Academic debate`; `Official position of Sudan`; `Baggara's own account`; `Dinka's own account` | `area/west` |
+   | `event/the-protests-of-1964-and-1985`, “The protests of 1964 and 1985” | A, `modern` | `Academic consensus` or `Academic debate`; `Official position of Sudan` | `area/between-the-niles` |
+   | `event/the-protests-of-2018-and-2019`, “The protests of 2018 and 2019, and the killing at the sit-in on 3 June 2019” | A, `modern` | `Finding of the African Union`; `Finding of the UN human rights office`; `Academic consensus` or `Academic debate`; `Official position of Sudan` | `area/between-the-niles` |
+   | `event/the-takeover-of-october-2021`, “The takeover of October 2021” | A, `modern` | the same labels, in the same order | `area/between-the-niles` |
+   | `event/the-laws-of-1983-and-the-trial-of-mahmud-muhammad-taha`, “The laws of September 1983 and the trial of Mahmud Muhammad Taha” | F | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; `Finding of the Supreme Court of Sudan`; `Republican Brothers' own account` | `area/between-the-niles` |
 
-3. **What binds each record to this land.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Look at the record that D-04 made, and use its id where it differs from this table; where it is missing, write it by hand: each event has its `start`; the abductions have the kind `history` and an edge to a place that a UN report names. A `tie` is a sentence that a source says, and `x.s.tie` names the source.
-4. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
-5. Two fresh readers for each page, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+3. **The record of each page.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Where D-02 or D-04 made the record, its id and its data stay, and it gets what it lacks of this table; an item that D-04 filed under another id gets the id of this table by a row in `keep` of `ingest/wikidata.json`. Where no record is there, write it by hand as the table has it. `x.s.tie` names the source of the `tie`; if the source says a `desc` or a `tie` otherwise, write what the source says.
+
+   | Record | `kind` | `frame` | `label` and `desc` | What binds it: `tie`, to be read in a source, and edges |
+   |---|---|---|---|---|
+   | `event/the-first-war-in-the-south` | `war` | `wars-in-the-south` | “The first war in the south”: “A war between the government in Khartoum and armed men of the south, from 1955 to the agreement of Addis Ababa in 1972.” | `start` 1955, `end` 1972; edge `in_area` to `area/south`; `tie`: “The war was fought in the southern provinces.” |
+   | `event/the-second-war-in-the-south` | `war` | `wars-in-the-south` | “The second war in the south”: “A war between the government in Khartoum and the movement that signed the agreement of 2005.” | `start` 1983, `end` 2005; edge `in_area` to `area/south`; `tie`: “The war was fought in the south, the Nuba Mountains and Blue Nile.” |
+   | `event/the-famines-of-1988-and-1998` | `famine` | `wars-in-the-south` | “The famines of 1988 and 1998”: “Two years of hunger in the Bahr el Ghazal, in the second war in the south.” | `start` 1988, `end` 1998; edge `in_area` to `area/south`; `tie`: “People starved in the Bahr el Ghazal.” |
+   | `topic/the-abductions-of-the-1980s-and-1990s` | `history` | `abductions` | “The abductions of the 1980s and 1990s”: “How people, most of them Dinka, were abducted and held, and how some of them returned.” | `start` 1983, `end` 2002; `tie`: “People were taken from the Bahr el Ghazal to Darfur and Kordofan.”; edge to a place that the source names |
+   | `event/the-protests-of-1964-and-1985` | `protest` | `protests-and-changes-of-government` | “The protests of 1964 and 1985”: “Two times of protest in Khartoum, after each of which a government of officers ended.” | `start` 1964, `end` 1985; edge `occurred_at` to `place/khartoum` |
+   | `event/the-protests-of-2018-and-2019` | `protest` | `protests-and-changes-of-government` | “The protests of 2018 and 2019”: “Protests from December 2018, the end of the government of Omar al-Bashir in April 2019, and the killing at the sit-in in Khartoum on 3 June 2019.” | `start` 2018, `end` 2019; edge `occurred_at` to `place/khartoum` |
+   | `event/the-takeover-of-october-2021` | `event` | `protests-and-changes-of-government` | “The takeover of October 2021”: “The army took power in Khartoum on 25 October 2021.” | `start` 2021; edge `occurred_at` to `place/khartoum` |
+   | `event/the-laws-of-1983-and-the-trial-of-mahmud-muhammad-taha` | `trial` | `laws-of-1983` | “The laws of September 1983 and the trial of Mahmud Muhammad Taha”: “New criminal laws, the trial and the death of Mahmud Muhammad Taha on 18 January 1985, and the judgment of 1986 that annulled the sentence.” | `start` 1983, `end` 1986; edge `occurred_at` to `place/khartoum-north` |
+
+   `left_to_others`, one list for each frame:
+   - `wars-in-the-south`: `mutiny`, `rebels`, `holy war`, `Arab north and African south`
+   - `abductions`: `slave redemption`, `tribal custom`
+   - `protests-and-changes-of-government`: `revolution`, `coup`, `martyr`
+   - `laws-of-1983`: `apostate`, `martyr`
+
+4. **The papers of the United Nations and UNESCO for this order.** “The papers of the United Nations and UNESCO” of this folder's README says how one is asked for and what stands on the page without it. No page of this order waits for one.
+
+   | Paper | It carries | Without it the page |
+   |---|---|---|
+   | Resolutions of the Security Council on the second war: 1547 (2004), 1574 (2004) and 1590 (2005) | the finding of the Council; the mission that watched the agreement | tells the agreement of 2005 from its own text, leaves the label `Finding of the UN Security Council` out, and names the gap |
+   | Reports of the special rapporteurs on Sudan to the Commission on Human Rights: E/CN.4/1994/48, and those of the years to 2002 | abductions, by place and year, with who was asked; acts of all sides | tells the abductions from the committee of the government, from the open study of the Rift Valley Institute and its list of names, and from Dinka writers; it says that the rapporteurs reported, with the years, only when an open study says so |
+   | The papers of the UN Children's Fund on Operation Lifeline Sudan, and on the return of abducted people | food by place and month; the number of people who returned | takes the numbers from the review of 1996 and from open studies, each with who counted; else the label `Finding of the UN Children's Fund` is left out and the gap is named |
+   | The reports of the UN human rights office on Sudan for 2019 and for 2021 to 2022 | the count of the dead of 3 June 2019 and after 25 October 2021 | reads them at `www.ohchr.org`, whose `robots.txt` was open on 26 December 2026; if a report is only a link to the closed site, the counts are those of the doctors' committee, with that name, and of the government, side by side |
+
+5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+6. Two fresh readers for each page, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -84,6 +111,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 - No synonym is chosen for the words of a row.
 - No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
+- The communities stand A to Z by the name of the people; the people of the north and of the south stand in one list. An account that a people has not published is a gap by name (“A framed page”, step 4).
 - The label of the court and that of Taha's followers are new in section 1 of the frames: the row names both holders. Add them to `labels`, and say so in the pull request.
 - An armed group from another country that fought in the south stands as “an armed group”, with what was done, where, when and to whom.
 - People who were abducted are told by name only when they themselves published it as adults. Children are never named.
@@ -102,7 +130,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | no hit |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 8 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/event/the-first-war-in-the-south.md content/en/event/the-second-war-in-the-south.md content/en/event/the-famines-of-1988-and-1998.md content/en/topic/the-abductions-of-the-1980s-and-1990s.md content/en/event/the-protests-of-1964-and-1985.md content/en/event/the-protests-of-2018-and-2019.md content/en/event/the-takeover-of-october-2021.md content/en/event/the-laws-of-1983-and-the-trial-of-mahmud-muhammad-taha.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-50c-five.md 40` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: a scholar on the causes of the famine of 1988 is told to the end of the argument: the raids and the politics of relief, and not only the drought. |

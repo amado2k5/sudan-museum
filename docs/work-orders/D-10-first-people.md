@@ -4,14 +4,14 @@
 |---|---|
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
 | Needs | D-09 |
-| May run beside | every other order of group B; it shares `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 5 to 15 accounts, from 8 names. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | no |
 
 ## Goal
 
-The page “The first people and the first potters” at `/ring/first-people/` tells this ring in the museum's voice, with its sources, and its best-known people, places, things and events have their accounts. It runs from 50,000 BCE to 3,800 BCE.
+The page “The first people and the first potters” at `/ring/first-people/` tells this ring in the museum's voice, with its sources, and its best-known people, places, things and events have their accounts. It runs to 3,800 BCE; the museum gives this ring no first year.
 
 ## Read
 

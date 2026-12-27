@@ -5,7 +5,7 @@
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
 | Needs | D-09; D-66 for the quiet dress |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 4 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
 
@@ -38,7 +38,7 @@ Five pieces of land and one border can be read with what was signed and judged i
    - The museum's own words: "the Hala'ib Triangle, which Egypt administers and Sudan claims": the same words as Egypt's museum is asked to use; every map carries both lines.
    - Left to those who use them: "occupied"; "Egyptian" or "Sudanese" as a settled fact.
 
-- **Sources, by whose account they carry:** **Core:** the result of the vote of January 2011 as its commission printed it; resolution 1999 (2011) and the resolutions on Abyei; the final award of the Permanent Court of Arbitration of 22 July 2009, read to its dissent; the agreement of 19 January 1899 and the administrative order of 1902, in a printed edition; for al-Fashaga the treaty of 1902 between Britain and Ethiopia and the exchange of notes of 1972. **States:** letters of Egypt, Sudan, South Sudan and Ethiopia to the Security Council, by document number and day; official pages. **Communities:** the Ngok Dinka and the Misseriya in their submissions to the court and their own publications; Bisharin and Ababda writers. **Scholars:** the open studies that `books-by-order.md` lists. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Sources, by whose account they carry:** **Core:** the result of the vote of January 2011 as its commission printed it; the final award of the Permanent Court of Arbitration of 22 July 2009, read to its dissent; the agreement of 19 January 1899 and the administrative order of 1902, in a printed edition; for al-Fashaga the treaty of 1902 between Britain and Ethiopia and the exchange of notes of 1972. **States:** official pages and published statements of Egypt, Sudan, South Sudan and Ethiopia, each with its day. **Communities:** the Ngok Dinka and the Misseriya in their submissions to the court and their own publications; Bisharin and Ababda writers. **Scholars:** the open studies that `books-by-order.md` lists. “The books that these orders name” of this folder's README says how a book is found and cited.
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards in `content/tensions/`; `content/reviews/pages.json`; `site/addresses.lock`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. A page without a record gets it by “Records by hand”, in `ingest/selected/the-line-of-2011-and-the-borders.json` with the step `{ "name": "the-line-of-2011-and-the-borders", "run": "selected", "stage": "library", "list": "the-line-of-2011-and-the-borders" }` at the end of `ingest/order.json`; a record that stands under a frame carries `"flags":["contested"]` or the key `x.frame`.
 
@@ -49,10 +49,10 @@ Five pieces of land and one border can be read with what was signed and judged i
 
    | Record | Kind, `order` | Labels, in this order | Way out |
    |---|---|---|---|
-   | `event/the-separation-of-south-sudan-in-2011`, “The separation of South Sudan in 2011” | B | `Finding of` the body that the page cites; `Academic consensus` or `Academic debate`; `Official position of South Sudan`; `Official position of Sudan`; the own accounts, each named | `area/south` |
-   | `place/abyei`, “Abyei”: the example page of kind B | B | `Finding of the Permanent Court of Arbitration`; `Official position of South Sudan`; `Official position of Sudan`; `Ngok Dinka's own account`; `Misseriya's own account`: it shares the frame `separation-and-abyei` with the page above | `area/south` |
+   | `event/the-separation-of-south-sudan-in-2011`, “The separation of South Sudan in 2011” | B | `Finding of the UN Security Council`; `Academic consensus` or `Academic debate`; `Official position of South Sudan`; `Official position of Sudan`; `Ngok Dinka's own account`; `Misseriya's own account` | `area/south` |
+   | `place/abyei`, “Abyei”: the example page of kind B | B | `Finding of the Permanent Court of Arbitration`; `Official position of South Sudan`; `Official position of Sudan`; `Ngok Dinka's own account`; `Misseriya's own account` | `area/south` |
    | `place/halaib-triangle`, “The Hala'ib Triangle and Bir Tawil” | B | `Academic consensus` or `Academic debate`; `Official position of Egypt`; `Official position of Sudan`; `Ababda's own account`; `Bisharin's own account` | `area/east` |
-   | `place/al-fashaga`, “Al-Fashaga” | B | `Academic consensus` or `Academic debate`; `Official position of Ethiopia`; `Official position of Sudan`: it shares the frame `borders-of-1899-and-1902` with the page above | `area/east` |
+   | `place/al-fashaga`, “Al-Fashaga” | B | `Academic consensus` or `Academic debate`; `Official position of Ethiopia`; `Official position of Sudan` | `area/east` |
 
 3. **Write this card** in `content/tensions/`, with `by`, `written`, `question`, `agreed`, `open` and `readings`, and name it in the key `x.tensions` of the record on which it stands: the theme prints a card only on a framed page.
 
@@ -60,9 +60,30 @@ Five pieces of land and one border can be read with what was signed and judged i
    |---|---|---|
    | `why-the-south-left.json`, “Why the south left” | `Official position of South Sudan`; `Official position of Sudan`; `Academic consensus` | `event/the-separation-of-south-sudan-in-2011` |
 
-4. **What binds each record to this land.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Look at the record that D-04 made, and use its id where it differs from this table; where it is missing, write it by hand: the separation has `start` 2011 and the kind `independence`; the three places come from D-02 with the flag `contested`. `place/bir-tawil` has its own record with one sentence and the link: its page is that of the triangle. A `tie` is a sentence that a source says, and `x.s.tie` names the source.
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
-6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+4. **The record of each page.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Where D-02 or D-04 made the record, its id and its data stay, and it gets what it lacks of this table; an item that D-04 filed under another id gets the id of this table by a row in `keep` of `ingest/wikidata.json`. Where no record is there, write it by hand as the table has it. `x.s.tie` names the source of the `tie`; if the source says a `desc` or a `tie` otherwise, write what the source says.
+
+   | Record | `kind` | `frame` | `label` and `desc` | What binds it: `tie`, to be read in a source, and edges |
+   |---|---|---|---|---|
+   | `event/the-separation-of-south-sudan-in-2011` | `independence` | `separation-and-abyei` | “The separation of South Sudan”: “The south voted in January 2011, and South Sudan became independent on 9 July 2011.” | `start` 2011; edge `in_area` to `area/south`; `tie`: “South Sudan became independent on 9 July 2011.” |
+   | `place/abyei` | `region` | `separation-and-abyei` | “Abyei”: “Abyei, whose final status has not been agreed.” | D-02 made it, with the flag `contested`; `tie`: “The Ngok Dinka live in Abyei, and the Misseriya bring their cattle there.” |
+   | `place/halaib-triangle` | `region` | `borders-of-1899-and-1902` | “The Hala'ib Triangle”: “The Hala'ib Triangle, which Egypt administers and Sudan claims.” | D-02 made it, with the flag `contested`; edge `in_area` to `area/east`. `place/bir-tawil` has a record of its own with one sentence and the link: its page is that of the triangle |
+   | `place/al-fashaga` | `region` | `borders-of-1899-and-1902` | “Al-Fashaga”: “Farmland between the Atbara and the Setit, which Sudan and Ethiopia both claim.” | D-02 made it, with the flag `contested`; edge `in_area` to `area/east` |
+
+   `left_to_others`, one list for each frame:
+   - `separation-and-abyei`: `secession`, `lost south`
+   - `borders-of-1899-and-1902`: `occupied`. “Egyptian” and “Sudanese” as a settled fact are held by the readers, because the two words stand in the labels.
+
+5. **The papers of the United Nations and UNESCO for this order.** “The papers of the United Nations and UNESCO” of this folder's README says how one is asked for and what stands on the page without it. No page of this order waits for one.
+
+   | Paper | It carries | Without it the page |
+   |---|---|---|
+   | Resolution 1996 (2011) of the Security Council, 8 July 2011 | what the Council said of the independence on the next day | tells the vote and the day from the commission of the referendum and from the two states, leaves the label `Finding of the UN Security Council` out, and names the gap |
+   | Resolution 1990 (2011) on Abyei | the force in Abyei and what it was asked to do | tells Abyei from the award of 2009, the protocol of 2004 (`www.peaceagreements.org`) and the words of both states and both peoples; it says in one line that a UN force has been there since 2011, when an open source says so |
+   | Letters of Egypt and Sudan to the Security Council on the triangle, from 1958 on | the claims of both states, with their days | gives each claim as an official page or an open study with the text of the letter prints it, and names both the letter and the study |
+   | The notes of Ethiopia and Sudan of 1972 on their border, in the United Nations Treaty Series | what the two states agreed on the farms of al-Fashaga | tells it from an open study that quotes the notes; else the gap is named |
+
+6. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
+7. Two fresh readers for each page and each card, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -71,11 +92,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - No synonym is chosen for the words of a row.
 - “The Hala'ib Triangle, which Egypt administers and Sudan claims” and “Abyei, whose final status has not been agreed” stand to the letter.
 - The separation is told to 9 July 2011 and no further. What followed stands on no page of this museum.
-- No line is drawn on any map until question 1 of the README is answered. The page tells the lines in words: the 22nd parallel of 1899, and the administrative line of 1902.
+- No line is drawn at the triangle, Bir Tawil, Abyei and al-Fashaga until question 1 of the README is answered. The page tells the lines in words: the 22nd parallel of 1899, and the administrative line of 1902.
 - Egypt's museum tells the triangle too. The words are the same on both sides: send a word that would differ to the lead before it is merged.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
+- the award cannot be read: `docs.pca-cpa.org` refused our program on 26 December 2026, while `pca-cpa.org` was open;
 - the row names no Ethiopian position for al-Fashaga, and section 1 of the frames does: use the label, and say so in the pull request;
 - two readers give different answers to one of the five questions, twice in a row.
 
@@ -85,7 +107,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | no hit |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/event/the-separation-of-south-sudan-in-2011.md content/en/place/abyei.md content/en/place/halaib-triangle.md content/en/place/al-fashaga.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-51-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 4: the award of 2009 changed the borders of an expert commission in part: the page says which part it kept and which it changed. |

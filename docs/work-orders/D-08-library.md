@@ -31,7 +31,7 @@ Every book, article and inscription that a page cites has its own page: title, a
 3. Write `ingest/inscriptions.json`: `v` 1; `off` for every collection without an inscription of this land; `sites`, `holders`, `keep` empty. The inscriptions of the kings of Kush and the Meroitic texts come as books: Breasted 1906, Griffith 1911 and 1912.
 4. Add the steps `library` and `inscriptions` after the routes. Plan, import.
 5. Write `docs/work-orders/books-by-order.md`: a part `## D-…` for each order from D-10 to D-55 with the sources that serve it, by `source/…` id, and the books of the README that the harvest does not have. The content orders read this list first.
-6. For each book that a content order names, look that its title page and its page index are there. What is missing goes into one request to `ground-work`: the item, and the pages that are cited.
+6. For each book that a content order names, look that its title page and its page index are there. What is missing goes into one request to `ground-work`: the item, and the pages that are cited. The papers of the United Nations and UNESCO that the tables of D-50b to D-52 and D-55 name go into the same request, each by its number.
 7. Import again, check, build, `addresses:lock`.
 
 ## Rules of this order
@@ -42,7 +42,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - Read and cite only, no copy of text or picture: `source/khan-arabic-documents-2024` (CC BY-NC); every licence with NC or ND; an Arabic book of 1931 or later; a transcription made by a third party.
 - A book that is free in the United States only: no plate and no page is copied before the author's life and 70 years have passed.
 - The text of the Qur'an is never typed.
-- A report of the UN is linked and cited by its document number and paragraph. “CC BY-IGO” without a version is a link only.
+- A report of the UN is cited by its document number and paragraph, as “The papers of the United Nations and UNESCO” of the README says. “CC BY-IGO” without a version is a link only.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
@@ -53,7 +53,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/source/*.jsonl` | 28 in `schema-00.jsonl`, and in the files of the library one record for each distinct work of the inputs |
+| `wc -l data/source/*.jsonl` | 29 in `schema-00.jsonl`, and in the files of the library one record for each distinct work of the inputs |
 | `grep -c '^## D-' docs/work-orders/books-by-order.md` | 34: one part for each of D-10 to D-19d, D-20 to D-24, D-30a to D-31, D-40, D-50a to D-55; a part without a source names the request |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 

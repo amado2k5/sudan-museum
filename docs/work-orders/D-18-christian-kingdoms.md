@@ -4,7 +4,7 @@
 |---|---|
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
 | Needs | D-09 |
-| May run beside | every other order of group B; it shares `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
 | Size | the text of the slice (counted with `proof.py words`) is widened; estimated: 20 to 35 accounts, from 15 names. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | no |
@@ -22,7 +22,7 @@ The page “The Christian kingdoms: Nobadia, Makuria, Alwa” at `/ring/christia
 ## Inputs
 
 - The record `period/christian-kingdoms` of `schema/periods.json`; every record of this ring in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
-- **Sources, in the order in which they are opened:** the ten sources of the slice, `source/khan-arabic-documents-2024` first (read and cite); Griffith, The Nubian Texts of the Christian Period, 1913; Crum and others in free editions; the open reports on Old Dongola; Ibn Hawqal and al-Maqrizi as Burckhardt 1819 gives them, said so. “The books that these orders name” of this folder's README says how a book is found and cited.
+- **Sources, in the order in which they are opened:** the ten sources of the slice, `source/khan-arabic-documents-2024` first (read and cite); Griffith, The Nubian Texts of the Christian Period, 1913; the reports on Old Dongola that `books-by-order.md` lists by title, and no other; Ibn Hawqal and al-Maqrizi as Burckhardt 1819 gives them, said so. “The books that these orders name” of this folder's README says how a book is found and cited.
 - **Example:** `content/en/period/christian-kingdoms.md`, the text of ring 9 in the slice, with its `.cites.json`; for an account `content/en/monument/throne-hall-of-dongola.md`.
 - **Files that this order writes:** `content/en/period/christian-kingdoms.md` with its `.cites.json`; the accounts, each with its `.cites.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. Nothing under `data/` by hand: “A repair of a record”.
 

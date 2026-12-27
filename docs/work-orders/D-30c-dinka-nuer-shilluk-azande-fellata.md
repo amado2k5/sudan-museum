@@ -5,7 +5,7 @@
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
 | Needs | D-09; D-30b |
 | May run beside | every other order of group B but D-30a to D-30d: these four run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 5 pages, each page of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames |
 | Second reader | yes, two fresh readers for every page, with the sources open: neither the writer nor the corrector |
 
@@ -37,18 +37,28 @@ Each community of this order has its page under the name that it uses for itself
 
 ## Steps
 
-1. Branch `wo/D-30c-dinka-nuer-shilluk-azande-fellata` from `main`. Look in `data/group/` for each community. If D-04 made the record, its id stands. If not, write it by hand with the slug below. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a region also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says it otherwise, write what the source says.
+1. Branch `wo/D-30c-dinka-nuer-shilluk-azande-fellata` from `main`. Look in `data/group/` for each community. If D-04 made the record, its id stands. If not, write it by hand as the table has it. `label` is changed to the name that the community uses for itself when a source of its own shows another one; the `id` stays. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a region also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says a `desc` or a `tie` otherwise, write what the source says.
 2. **The pages:**
 
-   | Label in section 1 of the frames | Slug, when the record is made by hand | Title in the English Wikipedia | `tie`, to be read in a source |
-   |---|---|---|---|
-   | Dinka | `dinka` | “Dinka people” | “The Dinka live along the White Nile and west of it.” |
-   | Nuer | `nuer` | “Nuer people” | “The Nuer live along the Sobat and the Bahr el Ghazal.” |
-   | Shilluk | `shilluk` | “Shilluk people” | “The Shilluk live on the west bank of the White Nile around Kodok.” |
-   | Azande | `azande` | “Azande people” | “The Azande live in the far south-west and in two other states.” |
-   | Fellata | `fellata` | “Fula people” | “Fellata live around Gedaref, on the Blue Nile and in Darfur.” |
+   | `id` | `kind` | `label` | `desc` | `tie`, to be read in a source | Its own label | Article |
+   |---|---|---|---|---|---|---|
+   | `group/dinka` | `people` | Dinka | A people of the White Nile and the land west of it, with a language of its own. | “The Dinka live along the White Nile and west of it.” | `Dinka's own account` | “Dinka people” |
+   | `group/nuer` | `people` | Nuer | A people of the Sobat and the Bahr el Ghazal, with a language of its own. | “The Nuer live along the Sobat and the Bahr el Ghazal.” | `Nuer's own account` | “Nuer people” |
+   | `group/shilluk` | `people` | Shilluk | A people of the west bank of the White Nile, whose kings had their seat at Kodok. | “The Shilluk live on the west bank of the White Nile around Kodok.” | `Shilluk's own account` | “Shilluk people” |
+   | `group/azande` | `people` | Azande | A people of the far south-west, who also live in two other states. | “The Azande live in the far south-west and in two other states.” | `Azande's own account` | “Azande people” |
+   | `group/fellata` | `people` | Fellata | People of West African descent, many of them Fula or Hausa, who live in the east, on the Blue Nile and in Darfur. | “Fellata live around Gedaref, on the Blue Nile and in Darfur.” | `Fellata's own account` | “Fula people” |
 
-3. **The frame of each page:** `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`: `<Community>'s own account` first, then `Academic consensus` or `Academic debate`; `left_to_others`: the names given by others; `way_out`: a place where the community lives, or its language.
+3. **The frame of each page:** `frame` is `people-and-faiths` for all; `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`: the own label of the table first, then `Academic consensus` when several scholars whom the page names agree, else `Academic debate`; `left_to_others`: `tribe`, `pagan`, and each name that others gave the community, as the opened source spells it (such a name stands only in the paragraph on the names, with who used it); `way_out`:
+
+   | Record | `left_to_others` has also | `way_out` |
+   |---|---|---|
+   | `group/dinka` | nothing more | `area/south` |
+   | `group/nuer` | nothing more | `area/south` |
+   | `group/shilluk` | nothing more | `place/kodok` |
+   | `group/azande` | nothing more | `area/south` |
+   | `group/fellata` | nothing more; the page itself says who uses “Fellata” | `area/east` |
+
+   A record that stands under this frame carries `x.frame` `people-and-faiths`.
 4. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made), without a heading that says what the sources agree on; “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic account beside it; the names that others gave, with who used them; the way out.
 5. **When no source of the community's own is in the harvest or on an open page,** the page is not published (“A framed page”, step 4). Look first in this order: the harvest; a society, council, club or church of the community that has a public page; a printed book by a member with a free text. Send what is missing to `ground-work`. `/people/` then prints “Its page is not written yet.” behind the name (D-66).
 6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.

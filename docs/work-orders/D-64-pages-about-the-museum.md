@@ -28,7 +28,7 @@ A visitor can see who made this museum, from what, under which licences, what it
 
 1. Branch `wo/D-64-pages-about-the-museum` from `main`.
 2. **How it was made.** `/about/method/` keeps its first sentence: “AI agents built this museum under the direction of the founder of islam.museum.” It says how a text is written, who reads it a second time (an AI model with no part in the writing), and what a quiet page is.
-3. **The sentence on armed groups.** Section 4 of the frames, sentence 9, decided by the founder, and section 2.32 of the information architecture give two wordings of it. The frames stand above: `/about/names/` has sentence 9, to the letter, and no other wording of it stands anywhere on the site.
+3. **The sentence on armed groups.** `/about/names/` has sentence 9 of section 4 of the frames, decided by the founder, to the letter, and no other wording of it stands anywhere on the site.
 4. **Names:** the closed labels of `schema/perspectives.json`, each with one line on what it means; the order of the names; the notes on the lands whose status is disputed.
 5. **Sources and licences:** one line for each source with its terms as its page prints them; the credits of pictures, maps, typefaces and data sets, word for word; what is read and cited only, and why.
 6. **What is missing:** from `docs/work-orders/missing.md` and the frames: the accounts that have no source, the thin rings, the languages without a text. Plain sentences, counted.

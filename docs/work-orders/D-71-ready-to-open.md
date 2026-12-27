@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
-| Needs | D-70, which needs all of group B: D-10 to D-19d fill the floors of the rings; these, D-20 to D-24, D-30a to D-31, D-53 and D-50a to D-55 the accounts and the read pages; D-40 to D-40c the stories; D-61 the guides, the people and the typed queries; D-65 the lines of the states; the answer to question 4 of the README |
+| Needs | D-70, which needs all of group B: D-10 to D-19d fill the floors of the rings; these, D-20 to D-24, D-30a to D-31, D-53 and D-50a to D-55 the accounts and the read pages; D-40 to D-40c the stories; D-61 the guides, the people and the typed queries; D-65 the lines of the states |
 | May run beside | nothing |
 | Model | Sonnet; the reader Opus |
 | Size | 8 journeys, 5 workflows, one list of launch checks |
@@ -27,18 +27,18 @@ The founder gets one message with everything that is needed to open the museum: 
 
 ## Steps
 
-1. Branch `wo/D-71-ready-to-open` from `main`. Set these seven numbers of `floors` in `museum.json` from the real counts, each at 80% to 90% of what is there, and give a reason for each that becomes lower than it is today: `min_nodes` (take the proposal of D-62, compared with a new `graph:plan`), `min_pages`, `chapter_pages` (80% to 90% of the pages of the **thinnest** ring, as `derived/coverage.json` counts them), `stories`, `guides`, `start_people`, `typed_queries`. The others stay.
+1. Branch `wo/D-71-ready-to-open` from `main`. **The floors only rise.** For each of these seven numbers of `floors` in `museum.json` take 80% of the real count, and write it when it is above the number of today: `min_nodes` (the proposal of D-62, compared with a new `graph:plan`), `min_pages`, `chapter_pages` (the pages of the **thinnest** ring, as `derived/coverage.json` counts them), `stories`, `guides`, `start_people`, `typed_queries`. Else the number of today stays. The others stay. **Nobody lowers a floor:** a count below the floor of today is the first case of “Stop and ask”.
 2. **`max_writes` is a ceiling and no floor:** above it a deploy stops. Take the number of files of the build, `find dist -type f -not -path 'dist/_meta/*' | wc -l`, and set `max_writes` to it, rounded up to the next thousand. The pictures and the tiles have their own runs, whose number the founder reads from the plan. Compare the sum of all (the pages twice, for UAT and production) with “R2 writes are shared” of the runbook.
 3. `node .engine/bin/museum.ts unit-lines` once more: where a state has a record of a ring now and its entry still says `{"none":true}`, write the line as D-65 says.
 4. `node .engine/bin/museum.ts check:launch`. Repair each finding, or name the order that owes it and stop:
 
    | Check | Asks for | Written by |
    |---|---|---|
-   | `coverage` | words, citations and record pages of each ring; accounts of the records of importance 1 and 2 | D-10 to D-19d; every order that `docs/work-orders/accounts.md` names; for the rings 11 to 14 the answer to question 4 |
+   | `coverage` | words, citations and record pages of each ring; accounts of the records of importance 1 and 2 | D-10 to D-19d; every order that `docs/work-orders/accounts.md` names |
    | `places-complete` | the 18 states: page, name in a script of the country, position, a line for each of the fourteen rings | D-02, D-65 |
    | `ready` | stories; guides, people to start with, typed queries; packs; nodes of the graph; the card of the first page | D-40 to D-40c; D-61; D-06; D-62; D-63 |
    | `second-reader` | the line of each framed page and each card | D-30a to D-30d, D-50a to D-55, D-53 |
-   | `registry` | the records whose ids the registry fixes | D-04, D-07, D-31 |
+   | `registry` | the nineteen shared subjects, each with its `own` | D-04, D-07, D-31, by the table of “The shared subjects” |
    | `verified`, `own-voice` | no open note of a writer, no word of judgment | the order of the text |
    | the flags and the protected folder | the lock of the flags; the entry of this museum | D-09; the lead |
 
@@ -58,6 +58,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
+- a count is below its floor, for example a ring with fewer than 20 record pages: write the floor, the count, the ring or the class, and the source that could fill it. The founder decides;
 - `check:launch` fails for a reason that no order owns;
 - the sum of all writes does not fit into what is left of the month's free million, less the fifth that the runbook keeps for repairs.
 

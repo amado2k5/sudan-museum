@@ -22,7 +22,7 @@ Whoever types a name finds it: “Meroe”, “Meroë”, “مروي”, “Umm
 
 - `schema/search.json` (the slice's folds); `schema/search-guides.json` with one row in `typed` and empty `guides`, `first` and `start.people`; shape in the engine's `fixture/schema/search-guides.json`.
 - The records of D-02 to D-09 and their names.
-- **The address of a search:** the slice puts the word behind `#q=`, so that it is never sent to the host. The information architecture still writes `/search/?q=` in lines 896 and 1166. `#q=` stays, and `/about/privacy/` says what is true (D-64).
+- **The address of a search:** the slice puts the word behind `#q=`, so that it is never sent to the host. `#q=` stays, and `/about/privacy/` says what is true (D-64).
 - **Example** of a row of the 200: `| مروي | Arabic | a site | place/meroe | place/meroe | came-first |`.
 
 ## Steps

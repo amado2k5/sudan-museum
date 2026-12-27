@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
-| Needs | D-03; D-04; D-05; D-06; D-07; D-08; the engine from `2bf1a25` on, with `museum flags:lock`; the state of Sudan in `HARVEST-STATUS.md` is GROWING or FINAL |
+| Needs | D-03; D-04; D-05; D-06; D-07; D-08; the state of Sudan in `HARVEST-STATUS.md` is GROWING or FINAL |
 | May run beside | nothing: it reads every record |
 | Model | Sonnet; the second reader Opus |
 | Size | every record of `data/`, counted with `cat data/*/*.jsonl` piped to `wc -l`. The slice has 46 records in twelve classes; estimated 5,000 to 18,000 after D-08 |
@@ -55,7 +55,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-09-reader.md 200` | one row for each flagged record and for 200 others, by id; 0 open |
 | `python3 -I docs/work-orders/proof.py accounts all` | no record twice, no order that this folder lacks, the number for each order; the records of importance 1 without a row are rings, directions, sources and records under a frame |
 | `node .engine/bin/museum.ts ingest --on <today>` a second time, then `git status --short` | no new change |
-| `node .engine/bin/museum.ts private:check` | 0 |
+| `node .engine/bin/museum.ts private:check --on <today>` | 0 |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

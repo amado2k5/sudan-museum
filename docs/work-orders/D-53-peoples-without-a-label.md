@@ -5,7 +5,7 @@
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
 | Needs | D-30d |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | one list; 27 peoples are known from the articles that were read for these orders. How many get a page is what step 3 finds |
 | Second reader | yes: the list and each answer; then two fresh readers for every page |
 
@@ -37,11 +37,11 @@ A Murle, a Berti or an Ingessana who looks for their people under “People” f
 ## Steps
 
 1. Branch `wo/D-53-peoples-without-a-label` from `main`. Write the list into `docs/work-orders/proof/D-53-peoples.md`, one row each: every people that a source of the harvest names as living in this land (in the south: to 2011), with the name that it uses for itself, the source of that name, number and counter where one exists, and last the answer of step 3 with its proof.
-2. Make a `group` record for each by “Records by hand”: label, names, places, language, sources, and **`tie`**, the sentence of its source that says where the people live, with that source in `x.s.tie`. `/people/` then prints “Its page is not written yet.” behind the name (D-66).
+2. Make a `group` record for each by “Records by hand”: `id` `group/<the name in small letters, with hyphens>`, `kind` `people`, `label` the name of the list, `desc` “A people of <the place that the source names>.”, names, places, language, sources, and **`tie`**, the sentence of its source that says where the people live, with that source in `x.s.tie`. `/people/` then prints “Its page is not written yet.” behind the name (D-66).
 3. For each people answer one question, with the page that proves it: **has it a published source of its own?** That is a book, an article, a site or a recording whose author, or whose named speaker, says that they belong to the people, and which speaks about it. A grammar, a word list, a Bible of a mission or a book by an outsider is none.
 4. The second reader checks the list and each answer. Repair.
-5. **For each people with yes:** add `<People>'s own account` to `labels` of `schema/perspectives.json`, and the people's name to the line `<Community>'s own account` in section 1 of the frames, in the same pull request, so that both lists are one. The line there ends with “and the other peoples of the south (to 2011)”: a people of the south is covered already. Write the frame (kind D) and the page as D-30a says: 400 to 700 words, five citations.
-6. Two fresh readers for each page; the lines into `content/reviews/pages.json`; build, `addresses:lock`.
+5. **For each people with yes:** add `<People>'s own account` to `labels` of `schema/perspectives.json`, and the people's name to the line `<Community>'s own account` in section 1 of the frames, in the same pull request, so that both lists are one. The line there ends with “and the other peoples of the south (to 2011)”: a people of the south is covered already. Write the frame as D-30a says (`frame` `people-and-faiths`, kind D, the own label first, the same `left_to_others`, the way out to the direction in which the people live) and the page: 400 to 700 words, five citations.
+6. Two fresh readers for each page, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”; the lines into `content/reviews/pages.json`; build, `addresses:lock`.
 7. **For each people with no** the record and the sentence stay. Ask `ground-work` once for a source of their own, with the list.
 
 ## Rules of this order

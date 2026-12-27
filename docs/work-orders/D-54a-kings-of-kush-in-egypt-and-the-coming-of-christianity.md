@@ -5,7 +5,7 @@
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
 | Needs | D-09 |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 2 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. Counted from sections 2, 5 and 7 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
 
@@ -31,12 +31,12 @@ Two stories that others have often told for Nubia are told from its own stones f
    - Left to those who use them: "black pharaohs"; "Ethiopian dynasty" outside quotation; "Egyptianised" as a judgment.
 
 
-2. **The row “The coming of Christianity and of Islam; the treaty called the baqt; the first Funj king's conversion; the saints of the Nile”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
-   - Kind: E and F.
+2. **The row “The coming of Christianity”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: E.
    - The agreed core is taken from: the texts of each tradition, each with its date and distance from the events.
-   - Perspectives, in this order: Before Islam: Academic consensus or debate; As each tradition tells it. The Islamic era: Sunni sources first; Academic consensus or debate; As each other tradition tells it.
-   - The museum's own words: "is told", "the chronicle says", "the treaty is known from writers of <century>".
-   - Left to those who use them: "myth", "really", "proved"; "Arabisation" as a settled process.
+   - Perspectives, in this order: Academic consensus or debate; As each tradition tells it.
+   - The museum's own words: "is told", "the chronicle says".
+   - Left to those who use them: "myth", "really", "proved".
 
 - **Sources, by whose account they carry:** **Kush:** the stela of Piye, Breasted 1906, volume 4, with the number of each paragraph; the stelae in Budge, Annals of Nubian Kings, 1912; the Assyrian records in a free translation, by the number of the text; Herodotus, book 2, and Manetho as others quote him; open studies of the last thirty years, which `books-by-order.md` lists. **Christianity:** `source/john-of-ephesus-1860`, by book and chapter; Procopius; the inscription of Silko; the open reports on Old Dongola and Faras; `source/history-of-the-patriarchs-evetts`; the texts of Griffith 1913 for the voice of the Nubian Church itself. “The books that these orders name” of this folder's README says how a book is found and cited.
 - **Example, for the form and not for the lengths:** `content/en/event/baqt-and-church-of-old-dongola.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json`, its lines in `content/reviews/pages.json`.
@@ -50,7 +50,7 @@ Two stories that others have often told for Nubia are told from its own stones f
    | Record | Kind, `order` | Labels, in this order | Way out |
    |---|---|---|---|
    | `event/kings-of-kush-who-ruled-egypt`, “The kings of Kush who ruled Egypt”: the example page of kind E | E, `ancient` | `Academic consensus`; `Academic debate`: the row names no other account, and the engine asks for two labels | `area/north` |
-   | `event/the-coming-of-christianity-to-nubia`, “The coming of Christianity to Nubia” | E, `ancient` | `Academic consensus` or `Academic debate`; `As Coptic tradition tells it`; `As Nubian Christian tradition tells it`: it carries the frame `coming-of-the-faiths` of the slice | `area/north` |
+   | `event/the-coming-of-christianity-to-nubia`, “The coming of Christianity to Nubia” | E, `ancient` | `Academic consensus` or `Academic debate`; `As Coptic tradition tells it`; `As Nubian Christian tradition tells it` | `area/north` |
 
 3. **Write this card** in `content/tensions/`, with `by`, `written`, `question`, `agreed`, `open` and `readings`, and name it in the key `x.tensions` of the record on which it stands: the theme prints a card only on a framed page.
 
@@ -58,9 +58,19 @@ Two stories that others have often told for Nubia are told from its own stones f
    |---|---|---|
    | `the-kings-of-kush-in-egypt.json`, “The kings of Kush in Egypt: a Kushite or an Egyptian story” | the inscriptions of Kush and the Egyptian records stand in `agreed`, each with its date and its writer; the readings are two views of scholars, each under `Academic debate` and with the scholar named | `event/kings-of-kush-who-ruled-egypt` |
 
-4. **What binds each record to this land.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Look at the record that D-04 made, and use its id where it differs from this table; where it is missing, write it by hand: the first has a `start` with “about” and the source of the year, and an edge to `state/kush`; the second has `start` 543 and an edge to `state/nobadia`. A `tie` is a sentence that a source says, and `x.s.tie` names the source.
+4. **The record of each page.** A record without `tie`, a ring, a direction or an edge to a place gets no page, and no check says so. Where D-02 or D-04 made the record, its id and its data stay, and it gets what it lacks of this table; an item that D-04 filed under another id gets the id of this table by a row in `keep` of `ingest/wikidata.json`. Where no record is there, write it by hand as the table has it. `x.s.tie` names the source of the `tie`; if the source says a `desc` or a `tie` otherwise, write what the source says.
+
+   | Record | `kind` | `frame` | `label` and `desc` | What binds it: `tie`, to be read in a source, and edges |
+   |---|---|---|---|---|
+   | `event/kings-of-kush-who-ruled-egypt` | `event` | `kush-and-egypt` | “The kings of Kush who ruled Egypt”: “Kings of Kush went down the Nile and ruled Egypt too, for a time in the eighth and seventh centuries BCE.” | `start` with “about” and the source of the year; edge `related_to` to `state/kush`; `tie`: “Piye set out from Napata.” |
+   | `event/the-coming-of-christianity-to-nubia` | `event` | `coming-of-christianity` | “The coming of Christianity to Nubia”: “The kings of Nobadia, Makuria and Alwa were baptised in the sixth century.” | `start` 543; edge `related_to` to `state/nobadia`; `tie`: “The king of Nobadia was baptised in 543.” |
+
+   `left_to_others`, one list for each frame:
+   - `kush-and-egypt`: `black pharaohs`, `Ethiopian dynasty`, `Egyptianised`
+   - `coming-of-christianity`: `myth`, `really`, `proved`
+
 5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing. A page does not wait for the answer when it has two accounts.
-6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+6. Two fresh readers for each page and each card, “Claude Opus 5.6, reader A” and “Claude Sonnet 5.6, reader B”, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -83,7 +93,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | no hit |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 2 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/kings-of-kush-who-ruled-egypt.md content/en/event/the-coming-of-christianity-to-nubia.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/D-54a-five.md 10` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 5: Manetho is known only through later writers and is given as such. |

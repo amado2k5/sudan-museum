@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
-| Needs | D-05; D-09; the engine command `museum unit-lines` and the key `record` in `units` of `schema/admin.json` (the engine pull request “points of the slices”, not merged on 26 December 2026) |
+| Needs | D-02; D-05; D-09 |
 | May run beside | every other order of group B; no other order of this group writes `ingest/unit-lines.json` |
 | Model | Opus; the reader Sonnet |
 | Size | 18 states by 14 rings: 252 entries, counted from `units` of `schema/admin.json` as D-02 fills it and `chapters` of `schema/periods.json`. How many are lines and how many say “none” is what the command of step 2 prints |
@@ -15,12 +15,12 @@ A visitor who opens the page of a state sees at each of the fourteen rings one s
 
 ## Read
 
-- The engine's contract of `ingest/unit-lines.json`, as that pull request brings it, and the check `places-complete` in `tools/check/launch.ts`: it asks each state for a line for every ring, and without these lines `check:launch` never passes.
+- The engine's contract of `ingest/unit-lines.json`, `contracts/places.md`, section 3.6, and the check `places-complete` in `tools/check/launch.ts`: it asks each state for a line for every ring, and without these lines `check:launch` never passes.
 - `docs/engineering/05-editorial-frames.md`, section 2; “A text and its citations” and “Run an import” of this folder's README.
 
 ## Inputs
 
-- The records of `data/` after D-09; the accounts that are written already; `schema/admin.json` (the keys of the states stand in D-02, step 2); `schema/periods.json`.
+- The records of `data/` after D-09; the accounts that are written already; `schema/admin.json` (the keys of the states stand in D-02, step 3); `schema/periods.json`.
 - **The file that this order writes,** `ingest/unit-lines.json`: `{"v":1,"lines":{"<state>":{"<id of the ring>":{"line":"…","src":"source/…","at":"<the place in the source>"}}}}`; a ring of which the museum holds nothing has `{"none":true}`. Also `docs/work-orders/proof/D-65-reader.md`, and the records that the import changes.
 - **Two finished lines,** from the texts and records of the slice; both belong to the state `northern`:
 
@@ -35,7 +35,7 @@ A visitor who opens the page of a state sees at each of the fourteen rings one s
 
 ## Steps
 
-1. Branch `wo/D-65-lines-of-the-states` from `main`. Look that `node .engine/bin/museum.ts --help` names `unit-lines`. If it does not, this order waits. Look also that each of the 18 records has `x.unit` with its key: without it `check:launch` says “has no record” of that state. If one lacks it, its row of `units` lacks `record`: repair it as D-02 says.
+1. Branch `wo/D-65-lines-of-the-states` from `main`. Look that each of the 18 records has `x.unit` with its key: without it `check:launch` says “has no record” of that state. If one lacks it, its row of `units` lacks `record`: repair it as D-02 says.
 2. `node .engine/bin/museum.ts unit-lines` prints, for each state and each ring, the records that the museum holds. Keep the list in `$MUSEUM_WORK/unit-lines.txt`.
 3. **One line for each state and ring that has a record.** One sentence, at most 200 signs, that says what stood, happened, was made or was found **in this state in this ring**. Take the record with the lowest number of importance; of two, the one with more sources in `src`; of two again, the first by the alphabet. The sentence rests on one place in one source, which was opened: `src` is the id of the source, `at` the item, the page or the article with its revision.
 4. A record under a frame gives no line while another record is there. If it is the only one, the line is a dated sentence of the agreed core of its page, once both readers have passed that page; until then the entry is missing, and the pull request names it.

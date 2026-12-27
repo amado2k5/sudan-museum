@@ -6,79 +6,79 @@ and 5 for the opening and after it (C). Whoever takes an order needs that order,
 The rules of `docs/work-orders/README.md` of the engine apply to every order. `docs/engineering/05-editorial-frames.md` stands above every order:
 its words are used to the letter. An order that begins writes its line in `STATE.md`; a question goes into `QUESTIONS.md`.
 
-**The harvest of Sudan had not started on 26 December 2026.** D-01 and D-66 can be done now. D-02 to D-09 wait until the state is GROWING or FINAL, and every order of
-group B but D-66 waits for D-09. Numbers of records in these orders are therefore estimates, and each says so.
+**The harvest of Sudan had not started on 26 December 2026.** D-01, and D-66 after it, can be done before the harvest. D-02 to D-09 wait until the state is GROWING or FINAL. Every order of
+group B waits for D-09, but for two: D-66 needs D-01 alone, and D-60 needs D-02 and D-04. Numbers of records in these orders are therefore estimates, and each says so.
 
 ## All orders, in the order of work
 
-“Needs” names orders of this folder (D), orders of the engine (E), engine commands that are still on their way, and answers. The full
+“Needs” names orders of this folder (D), orders of the engine (E), and answers. The full
 wording stands in the head of each order.
 
 | ID | Title | Needs | May run beside | Model | Second reader | Size |
 |---|---|---|---|---|---|---|
-| D-01 | [The base lists](D-01-base-lists.md) | the thin slice (merged); no harvest | D-66 | Sonnet | no | 14 rings, 5 directions, 14 holders, 28 sources; 47 files of the slice (counted with … |
-| D-02 | [Places: the gazetteer](D-02-places.md) | D-01, E-01, the state GROWING or FINAL | D-08 | Sonnet | no | not measured: Sudan has no harvest yet. Estimated 1,000 to 3,000 records, from rule A in … |
-| D-03 | [islam.museum's records of this land](D-03-islam-museum-records.md) | D-02, E-02, `private:check`, the state GROWING or FINAL | D-08 | Haiku | no | estimated: 50 to 700 records, from the counts of `contracts/im.md`, section 8 (472, 1,085, … |
-| D-04 | [States, rulers, persons, events and works](D-04-states-rulers-persons.md) | D-03, E-03, `private:check`, the state GROWING or FINAL | D-08 | Sonnet | yes | not measured: no harvest yet. Estimated 3,000 to 12,000 records, with `max_records` 80000 … |
+| D-01 | [The base lists](D-01-base-lists.md) | the thin slice (merged); no harvest | nothing; D-66 comes after it | Sonnet | no | 14 rings, 5 directions, 15 holders, 29 sources; 47 files of the slice (counted with … |
+| D-02 | [Places: the gazetteer](D-02-places.md) | D-01, E-01, E-09, the outline of the states, the state GROWING or FINAL | D-08 | Sonnet | no | not measured: Sudan has no harvest yet. Estimated 1,000 to 3,000 records, from rule A in … |
+| D-03 | [islam.museum's records of this land](D-03-islam-museum-records.md) | D-02, E-02, the state GROWING or FINAL | D-08 | Haiku | no | estimated: 50 to 700 records, from the counts of `contracts/im.md`, section 8 (472, 1,085, … |
+| D-04 | [States, rulers, persons, events and works](D-04-states-rulers-persons.md) | D-03, E-03, the state GROWING or FINAL | D-08 | Sonnet | yes | not measured: no harvest yet. Estimated 3,000 to 12,000 records, with `max_records` 80000 … |
 | D-05 | [Objects from the open collections](D-05-objects.md) | D-04, E-13, the state GROWING or FINAL | D-08 | Sonnet | yes | not measured: `contracts/objects.md`, line 45, says that Sudan has no lines yet. Estimated … |
-| D-06 | [Pictures](D-06-pictures.md) | D-05, E-14, `flags:lock`, the state GROWING or FINAL | D-07, D-08 | Sonnet for the import; Opus for every look | yes | not measured: no harvest yet |
-| D-07 | [Roads and crossings](D-07-routes.md) | D-02, E-12, the state GROWING or FINAL | D-03 to D-06 | Sonnet | no | 8 routes by hand (the list of “Steps”) |
+| D-06 | [Pictures](D-06-pictures.md) | D-05, E-14, the state GROWING or FINAL | D-07, D-08 | Sonnet for the import; Opus for every look | yes | not measured: no harvest yet |
+| D-07 | [Roads and crossings](D-07-routes.md) | D-02, E-12, the state GROWING or FINAL | D-03 to D-06 | Sonnet | no | 9 routes by hand (the list of “Steps”) |
 | D-08 | [The library: books, articles, inscriptions](D-08-library.md) | D-01, E-10, E-11, the state GROWING or FINAL | D-02 to D-07 | Sonnet | no | not measured: no harvest yet. The slice has 10 sources; the orders of group B name about 50 … |
-| D-09 | [Flags, gaps, and the sharing out of the accounts](D-09-flags-and-gaps.md) | D-03 to D-08, `flags:lock`, the state GROWING or FINAL | nothing | Sonnet; the second reader Opus | yes | every record of `data/`, counted with `cat data/*/*.jsonl` piped to `wc -l`. The slice has … |
-| D-10 | [Ring 1: The first people and the first potters](D-10-first-people.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | no | estimated: 5 to 15 accounts, from 8 names. The exact number of accounts is the row count of … |
-| D-11 | [Ring 2: Before Kerma: the A-Group and its neighbours](D-11-before-kerma.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | no | estimated: 5 to 12 accounts, from 6 names. The exact number of accounts is the row count of … |
-| D-12 | [Ring 3: Kerma and its neighbours](D-12-kerma.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | no | estimated: 12 to 25 accounts, from 13 names. The exact number of accounts is the row count … |
-| D-13 | [Ring 4: Under the kings of Egypt](D-13-under-the-kings-of-egypt.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | no | estimated: 12 to 25 accounts, from 15 names. The exact number of accounts is the row count … |
-| D-14 | [Ring 5: After the New Kingdom: the centuries with few written records](D-14-after-the-new-kingdom.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | no | estimated: 3 to 8 accounts, from 4 names; the thinnest ring. The exact number of accounts … |
-| D-15 | [Ring 6: Kush at Napata](D-15-kush-at-napata.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | no | estimated: 25 to 40 accounts, from 27 names. The exact number of accounts is the row count … |
-| D-16 | [Ring 7: Kush at Meroe](D-16-kush-at-meroe.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | no | estimated: 30 to 45 accounts, from 29 names; the richest ring before the Christian … |
-| D-17 | [Ring 8: After Meroe](D-17-after-meroe.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | no | estimated: 8 to 18 accounts, from 11 names. The exact number of accounts is the row count … |
-| D-18 | [Ring 9: The Christian kingdoms: Nobadia, Makuria, Alwa](D-18-christian-kingdoms.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | no | the text of the slice (counted with `proof.py words`) is widened; estimated: 20 to 35 … |
-| D-19 | [Ring 10: The sultanates: the Funj at Sennar, Darfur, Taqali](D-19-sultanates.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | no | estimated: 25 to 40 accounts, from 23 names. The exact number of accounts is the row count … |
-| D-19a | [Ring 11: Turkish and Egyptian rule](D-19a-turkish-and-egyptian-rule.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | yes | one sentence, and estimated 12 to 25 accounts, from 15 names. The exact number of accounts … |
-| D-19b | [Ring 12: The Mahdist state](D-19b-mahdist-state.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | yes | one sentence, and estimated 10 to 20 accounts, from 14 names. The exact number of accounts … |
-| D-19c | [Ring 13: British and Egyptian rule](D-19c-british-and-egyptian-rule.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | yes | one sentence, and estimated 15 to 25 accounts, from 20 names. The exact number of accounts … |
-| D-19d | [Ring 14: The Republic](D-19d-republic.md) | D-09 | every other order of group B; it shares `content/reviews/pages.json`, … | Opus | yes | one sentence, and estimated 15 to 30 accounts, from 18 names. The exact number of accounts … |
+| D-09 | [Flags, gaps, and the sharing out of the accounts](D-09-flags-and-gaps.md) | D-03 to D-08, the state GROWING or FINAL | nothing | Sonnet; the second reader Opus | yes | every record of `data/`, counted with `cat data/*/*.jsonl` piped to `wc -l`. The slice has … |
+| D-10 | [Ring 1: The first people and the first potters](D-10-first-people.md) | D-09 | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | no | estimated: 5 to 15 accounts, from 8 names. The exact number of accounts is the row count of … |
+| D-11 | [Ring 2: Before Kerma: the A-Group and its neighbours](D-11-before-kerma.md) | D-09 | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | no | estimated: 5 to 12 accounts, from 6 names. The exact number of accounts is the row count of … |
+| D-12 | [Ring 3: Kerma and its neighbours](D-12-kerma.md) | D-09 | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | no | estimated: 12 to 25 accounts, from 13 names. The exact number of accounts is the row count … |
+| D-13 | [Ring 4: Under the kings of Egypt](D-13-under-the-kings-of-egypt.md) | D-09 | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | no | estimated: 12 to 25 accounts, from 15 names. The exact number of accounts is the row count … |
+| D-14 | [Ring 5: After the New Kingdom: the centuries with few written records](D-14-after-the-new-kingdom.md) | D-09 | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | no | estimated: 3 to 8 accounts, from 4 names; the thinnest ring. The exact number of accounts … |
+| D-15 | [Ring 6: Kush at Napata](D-15-kush-at-napata.md) | D-09 | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | no | estimated: 25 to 40 accounts, from 27 names. The exact number of accounts is the row count … |
+| D-16 | [Ring 7: Kush at Meroe](D-16-kush-at-meroe.md) | D-09 | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | no | estimated: 30 to 45 accounts, from 29 names; the richest ring before the Christian … |
+| D-17 | [Ring 8: After Meroe](D-17-after-meroe.md) | D-09 | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | no | estimated: 8 to 18 accounts, from 11 names. The exact number of accounts is the row count … |
+| D-18 | [Ring 9: The Christian kingdoms: Nobadia, Makuria, Alwa](D-18-christian-kingdoms.md) | D-09 | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | no | the text of the slice (counted with `proof.py words`) is widened; estimated: 20 to 35 … |
+| D-19 | [Ring 10: The sultanates: the Funj at Sennar, Darfur, Taqali](D-19-sultanates.md) | D-09 | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | no | estimated: 25 to 40 accounts, from 23 names. The exact number of accounts is the row count … |
+| D-19a | [Ring 11: Turkish and Egyptian rule](D-19a-turkish-and-egyptian-rule.md) | D-09; D-50a | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | yes | one text of 300 to 600 words, and estimated 12 to 25 accounts, from 15 names. The exact … |
+| D-19b | [Ring 12: The Mahdist state](D-19b-mahdist-state.md) | D-09; D-50a | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | yes | one text of 300 to 600 words, and estimated 10 to 20 accounts, from 14 names. The exact … |
+| D-19c | [Ring 13: British and Egyptian rule](D-19c-british-and-egyptian-rule.md) | D-09; D-50b | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | yes | one text of 300 to 600 words, and estimated 15 to 25 accounts, from 20 names. The exact … |
+| D-19d | [Ring 14: The Republic](D-19d-republic.md) | D-09; D-50b; D-50c; D-51; D-52 | every other order of group B; it shares `ingest/own-manifest.jsonl`, … | Opus | yes | one text of 300 to 600 words, and estimated 15 to 30 accounts, from 18 names. The exact … |
 | D-20 | [The direction: Toward the north](D-20-north.md) | D-09 | every other order of group B; it shares `ingest/places.json`, … | Opus | no | estimated: 35 to 50 accounts of places, from 27 names. The exact number of accounts is the … |
 | D-21 | [The direction: Toward the east](D-21-east.md) | D-09 | every other order of group B; it shares `ingest/places.json`, … | Opus | no | estimated: 25 to 40 accounts of places, from 16 names. The exact number of accounts is the … |
 | D-22 | [The direction: Toward the land between the Niles](D-22-between-the-niles.md) | D-09 | every other order of group B; it shares `ingest/places.json`, … | Opus | no | estimated: 25 to 40 accounts of places, from 17 names. The exact number of accounts is the … |
 | D-23 | [The direction: Toward the south, to 9 July 2011](D-23-south.md) | D-09 | every other order of group B; it shares `ingest/places.json`, … | Opus | no | estimated: 20 to 35 accounts of places, from 20 names. The exact number of accounts is the … |
 | D-24 | [The direction: Toward the west](D-24-west.md) | D-09 | every other order of group B; it shares `ingest/places.json`, … | Opus | no | estimated: 30 to 45 accounts of places, from 17 names. The exact number of accounts is the … |
-| D-30a | [Beja, Nubian, Rashaida, Ja'alin and Shaigiya](D-30a-beja-nubians-rashaida-jaalin-shaigiya.md) | D-09; D-66 for the form of a page whose own account stands first | every other order of group B but D-30a to D-30d: these four run one after the other, … | Opus; both readers Opus | yes | 5 pages and 1 card, each page of 400 to 700 words and at least 5 citations. Counted from … |
-| D-30b | [Fur, Masalit, Zaghawa, Nuba, Kababish and Baggara](D-30b-fur-masalit-zaghawa-nuba-kababish-baggara.md) | D-09; D-30a | every other order of group B but D-30a to D-30d: these four run one after the other, … | Opus; both readers Opus | yes | 6 pages, each page of 400 to 700 words and at least 5 citations. Counted from the list of … |
-| D-30c | [Dinka, Nuer, Shilluk, Azande (to 2011) and Fellata](D-30c-dinka-nuer-shilluk-azande-fellata.md) | D-09; D-30b | every other order of group B but D-30a to D-30d: these four run one after the other, … | Opus; both readers Opus | yes | 5 pages, each page of 400 to 700 words and at least 5 citations. Counted from the list of … |
-| D-30d | [Copt, Greek, Jewish, the Ansar and the Khatmiyya](D-30d-copts-greeks-jews-ansar-khatmiyya.md) | D-09; D-30c | every other order of group B but D-30a to D-30d: these four run one after the other, … | Opus; both readers Opus | yes | 5 pages, each page of 400 to 700 words and at least 5 citations. Counted from the list of … |
-| D-31 | [Languages and scripts](D-31-languages-and-scripts.md) | D-08; D-09 | every other order of group B; it shares `ingest/order.json`, `museum.json` (`scripts` … | Opus for the texts; Sonnet for the records | no | 12 languages and 5 scripts: 16 new pages, because Old Nubian is done. Counted from the … |
+| D-30a | [Beja, Nubian, Rashaida, Ja'alin and Shaigiya](D-30a-beja-nubians-rashaida-jaalin-shaigiya.md) | D-09; D-66 for the form of a page whose own account stands first | every other order of group B but D-30a to D-30d: these four run one after the other, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 5 pages and 1 card, each page of 400 to 700 words and at least 5 citations. Counted from … |
+| D-30b | [Fur, Masalit, Zaghawa, Nuba, Kababish and Baggara](D-30b-fur-masalit-zaghawa-nuba-kababish-baggara.md) | D-09; D-30a | every other order of group B but D-30a to D-30d: these four run one after the other, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 6 pages, each page of 400 to 700 words and at least 5 citations. Counted from the list of … |
+| D-30c | [Dinka, Nuer, Shilluk, Azande (to 2011) and Fellata](D-30c-dinka-nuer-shilluk-azande-fellata.md) | D-09; D-30b | every other order of group B but D-30a to D-30d: these four run one after the other, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 5 pages, each page of 400 to 700 words and at least 5 citations. Counted from the list of … |
+| D-30d | [Copt, Greek, Jewish, the Ansar and the Khatmiyya](D-30d-copts-greeks-jews-ansar-khatmiyya.md) | D-09; D-30c | every other order of group B but D-30a to D-30d: these four run one after the other, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 5 pages, each page of 400 to 700 words and at least 5 citations. Counted from the list of … |
+| D-31 | [Languages and scripts](D-31-languages-and-scripts.md) | D-08; D-09 | every other order of group B; it shares `ingest/order.json`, `museum.json` (`scripts` … | Opus for the texts; Sonnet for the records | no | 17 pages: 12 languages and 5 scripts. 16 are new, and Old Nubian is widened from 90 words. … |
 | D-40 | [Stories: the choice of the next nineteen](D-40-stories.md) | D-09; D-07 for the roads | every other order of group B; it shares `site/addresses.lock` (“Files that several orders … | Opus | no | 30 candidates, 19 of them chosen; the floor of `museum.json` is 20 stories, and the slice … |
 | D-40a | [Stories 1 to 6](D-40a-stories-1-to-6.md) | D-40 | every other order of group B, the other two orders of stories among them; it shares … | Opus | no | six stories of 600 to 1,200 words, each with five to eight parts |
 | D-40b | [Stories 7 to 12](D-40b-stories-7-to-12.md) | D-40 | every other order of group B, the other two orders of stories among them; it shares … | Opus | no | six stories of 600 to 1,200 words, each with five to eight parts |
 | D-40c | [Stories 13 to 19](D-40c-stories-13-to-19.md) | D-40 | every other order of group B, the other two orders of stories among them; it shares … | Opus | no | seven stories of 600 to 1,200 words, each with five to eight parts |
-| D-50a | [The slave trade and Turkish and Egyptian rule; the Mahdi and the Mahdist state](D-50a-slave-trade-and-the-mahdist-state.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Opus; both readers Opus | yes | 4 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. … |
-| D-50b | [British and Egyptian rule; the drowning of Wadi Halfa and Nubia in 1964](D-50b-british-and-egyptian-rule-and-wadi-halfa.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Opus; both readers Opus | yes | 3 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted … |
-| D-50c | [The wars in the south and the famines; the abductions; the protests; the laws of September 1983](D-50c-wars-in-the-south-abductions-protests-and-the-laws-of-1983.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Opus; both readers Opus | yes | 8 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted … |
-| D-51 | [The separation of South Sudan, Abyei, the Hala'ib Triangle and Bir Tawil, al-Fashaga](D-51-the-line-of-2011-and-the-borders.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Opus; both readers Opus | yes | 4 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. … |
-| D-52 | [The government of 1989 to 2019; Darfur since 2003; the war since 15 April 2023; the National Museum](D-52-since-2003-and-the-war-since-2023.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Opus; both readers Opus | yes | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
-| D-53 | [Peoples that have no label yet](D-53-peoples-without-a-label.md) | D-30d | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Opus; both readers Opus | yes | one list; 27 peoples are known from the articles that were read for these orders. How many … |
-| D-54a | [The kings of Kush who ruled Egypt; the coming of Christianity](D-54a-kings-of-kush-in-egypt-and-the-coming-of-christianity.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Opus; both readers Opus | yes | 2 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
-| D-54b | [The coming of Islam to Nubia; the first Funj king; the saints of the Nile](D-54b-the-coming-of-islam-the-funj-and-the-saints-of-the-nile.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Opus; both readers Opus | yes | 3 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
-| D-55 | [The gold of Queen Amanishakheto; the finds of Kerma; the wall paintings of Faras; human remains](D-55-the-gold-of-amanishakheto-kerma-faras-and-remains.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Opus; both readers Opus | yes | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
-| D-60 | [The maps](D-60-maps.md) | D-02, E-09, outline, extract and terrain | every order of groups A and B after D-02; it changes no record | Sonnet | no | frame `[21.5, 3, 39, 23.5]` instead of `[21.5, 8.5, 39, 23.5]`, zooms 4 to 12; the number … |
+| D-50a | [The slave trade and Turkish and Egyptian rule; the Mahdi and the Mahdist state](D-50a-slave-trade-and-the-mahdist-state.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 4 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. … |
+| D-50b | [British and Egyptian rule; the drowning of Wadi Halfa and Nubia in 1964](D-50b-british-and-egyptian-rule-and-wadi-halfa.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 3 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted … |
+| D-50c | [The wars in the south and the famines; the abductions; the protests; the laws of September 1983](D-50c-wars-in-the-south-abductions-protests-and-the-laws-of-1983.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 8 pages; the core of each page 400 to 600 words, each account 100 to 200 words. Counted … |
+| D-51 | [The separation of South Sudan, Abyei, the Hala'ib Triangle and Bir Tawil, al-Fashaga](D-51-the-line-of-2011-and-the-borders.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 4 pages and 1 card; the core of each page 400 to 600 words, each account 100 to 200 words. … |
+| D-52 | [The government of 1989 to 2019; Darfur since 2003; the war since 15 April 2023; the National Museum](D-52-since-2003-and-the-war-since-2023.md) | D-09; D-66 for the quiet dress | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
+| D-53 | [Peoples that have no label yet](D-53-peoples-without-a-label.md) | D-30d | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | one list; 27 peoples are known from the articles that were read for these orders. How many … |
+| D-54a | [The kings of Kush who ruled Egypt; the coming of Christianity](D-54a-kings-of-kush-in-egypt-and-the-coming-of-christianity.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 2 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
+| D-54b | [The coming of Islam to Nubia; the first Funj king; the saints of the Nile](D-54b-the-coming-of-islam-the-funj-and-the-saints-of-the-nile.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 3 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
+| D-55 | [The gold of Queen Amanishakheto; the finds of Kerma; the wall paintings of Faras; human remains](D-55-the-gold-of-amanishakheto-kerma-faras-and-remains.md) | D-09 | every other order of group B; it shares `schema/perspectives.json`, `ingest/order.json`, … | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read | yes | 4 pages and 1 card; the core of each page 300 to 600 words, each account 100 to 200 words. … |
+| D-60 | [The maps](D-60-maps.md) | D-02, D-04, E-09, extract and terrain | every order of groups A and B after D-04; it changes no record | Sonnet | no | frame `[21.5, 3, 39, 23.5]`, zooms 4 to 12; the number of tiles comes from the plan of the … |
 | D-61 | [Search](D-61-search.md) | D-09, D-31 | every other order of group B; it changes `schema/search.json` and … | Sonnet | no | 50 guides, 12 typed queries and 40 known people (`floors` of `museum.json`), and a list of … |
 | D-62 | [The graph](D-62-graph.md) | D-09 | every other order of group B | Haiku | no | the number of records after D-09; limits 170,000 nodes and 340,000 relations (85% is … |
 | D-63 | [The landing pages and the coil](D-63-landing-pages-and-home.md) | D-10 to D-19d, D-20 to D-24, D-66 | D-50a to D-55, D-61, D-62, D-64 | Opus for the words; Sonnet for the templates | no | the first page and the landing pages of sections 2.1, 2.2, 2.5, 2.7 to 2.9 and 2.27, and 70 … |
 | D-64 | [The pages about the museum](D-64-pages-about-the-museum.md) | D-06, D-08, D-09, D-60 | every other order of group B but D-66, which also writes `site/templates/tools.ts`: whoever … | Opus; the reader Opus | yes | 9 pages, whose texts stand in `site/templates/tools.ts`; counted with … |
-| D-65 | [The lines of the 18 states](D-65-lines-of-the-states.md) | D-05, D-09, `unit-lines` and the key `record` | every other order of group B; no other order of this group writes `ingest/unit-lines.json` | Opus; the reader Sonnet | yes | 18 states by 14 rings: 252 entries, counted from `units` of `schema/admin.json` as D-02 … |
+| D-65 | [The lines of the 18 states](D-65-lines-of-the-states.md) | D-02, D-05, D-09 | every other order of group B; no other order of this group writes `ingest/unit-lines.json` | Opus; the reader Sonnet | yes | 18 states by 14 rings: 252 entries, counted from `units` of `schema/admin.json` as D-02 … |
 | D-66 | [The forms of pages that the slice lacks](D-66-page-forms.md) | D-01 | every order of groups A and B but D-63 and D-64, which write the same templates: whoever … | Opus | yes | six forms, counted from the information architecture against the slice's templates (the … |
 | D-70 | [Every screen and every reader](D-70-every-screen-and-every-reader.md) | all of group B | nothing: it reads and repairs the whole site | Sonnet; Opus for what a screen reader hears | no | seven screens by two themes by 36 pages: 504 looks, and the whole site by `check:browser` |
-| D-71 | [Ready to open](D-71-ready-to-open.md) | D-70, question 4 | nothing | Sonnet; the reader Opus | yes | 8 journeys, 5 workflows, one list of launch checks |
+| D-71 | [Ready to open](D-71-ready-to-open.md) | D-70 | nothing | Sonnet; the reader Opus | yes | 8 journeys, 5 workflows, one list of launch checks |
 | D-72 | [After the founder's first deploy](D-72-after-the-first-deploy.md) | D-71, the first deploy | D-81 | Sonnet | no | one deploy; a second one of at most 50 changed files |
-| D-80 | [The final import](D-80-final-import.md) | D-09, D-65, the state FINAL, `private:check`; for its last step the orders that fill the floors | D-70 to D-72 wait for it when it starts first; else nothing | Sonnet; Opus for the looks and the reader | yes | the difference between the count of that day and the counts in the pull requests of D-02 to … |
+| D-80 | [The final import](D-80-final-import.md) | D-09, D-65, the state FINAL; for its last step the orders that fill the floors | D-70 to D-72 wait for it when it starts first; else nothing | Sonnet; Opus for the looks and the reader | yes | the difference between the count of that day and the counts in the pull requests of D-02 to … |
 | D-81 | [A second language, proved on ten pages](D-81-second-language.md) | D-63; question 2 of the README | D-72; D-80 | Opus; the reader Opus, and a person who speaks the language if the founder names one | yes | 10 pages and the strings of `site/strings/en.json` (285 on 26 December 2026, counted with … |
 
 ## What can run at the same time
 
-- **First D-01, alone or beside D-66.** Both can be done before the harvest starts.
-- **Then D-02**; beside it **D-08**, as soon as E-10 and E-11 are merged. **D-07** follows D-02 and may run beside D-03 to D-06.
+- **First D-01, then D-66,** which reads its files. Both can be done before the harvest starts.
+- **Then D-02,** which writes the outline of the country before it imports a place; beside it **D-08**, as soon as E-10 and E-11 are merged. **D-07** follows D-02 and may run beside D-03 to D-06.
 - **D-03, D-04, D-05 and D-06 run one after the other,** because each reads the records of the one before. They and D-02, D-07 and D-08 all write
   `ingest/order.json`, `ingest/stamps.json` and `ingest/state.json`: whoever merges second runs the import again on the new `main`.
 - **D-09 stands alone.** Nobody writes an account before it is merged.
@@ -86,14 +86,16 @@ wording stands in the head of each order.
   “Files that several orders write” names what they share. Merge `main` before the pull request.
 - **D-30a, D-30b, D-30c and D-30d run one after the other:** all four write `ingest/selected/communities.json`. D-53 follows them.
 - **Good first orders of group B:** D-18 (the slice is its base), D-20 (the most records), D-16, D-30a (the example page of kind D), D-51 (its words stand on two directions and every map).
-- **Best after others:** D-19a to D-19d after D-50a to D-52, D-40a to D-40c after D-40, D-63 after all rings and directions, D-64 after D-60, D-65 as late as it can, because
+- **D-19a and D-19b need D-50a, D-19c needs D-50b, D-19d needs D-50b to D-52:** their texts lead to those pages.
+- **D-60 may begin after D-04.**
+- **Best after others:** D-40a to D-40c after D-40, D-63 after all rings and directions, D-64 after D-60, D-65 as late as it can, because
   every record that comes after it can turn a “none” into a line.
 - **D-70, D-71 and D-72 stand at the end, one after the other.** D-80 runs when the harvest is FINAL and D-65 is merged, but not while D-70 or D-71 is open.
 - **The machine is shared:** one full build or one import at a time on it. Writing and reading can go on beside.
 
 ## Open for the founder
 
-Four questions. The founder's decisions of 26 December 2026 are not asked again; the nine sentences of section 4 of the frames and the name of the Rapid Support Forces are among them.
+Three questions, each with the advice of these orders beside it. The founder's decisions of 26 December 2026 are not asked again; the nine sentences of section 4 of the frames and the name of the Rapid Support Forces are among them.
 Until an answer is there, the stricter reading holds, as each row says.
 
 | No. | Question | Answers to choose from | Waits | Until the answer |
@@ -101,9 +103,10 @@ Until an answer is there, the stricter reading holds, as each row says.
 | 1 | The frames say that every map carries both lines at the Hala'ib Triangle, and the line of each official position at Bir Tawil and al-Fashaga. The harvest has no such lines with clear terms. From which source are they drawn? | (a) From the UN's own geodata, after its terms are cleared in writing. (b) From the public-domain boundary data of the United States Department of State, compared with the texts of 1899 and 1902 and with the award on Abyei: the advice of these orders. (c) No line, for good: the notes alone. | D-60, for the lines only | No line is drawn there. The two notes stand on every map. |
 | 2 | Which language comes first after English? | (a) Arabic: the advice of these orders. (b) Nobiin or Beja, for a few pages. (c) None before the museum has been open for some months. | D-81 | English alone; every name in its own tongues. |
 | 3 | May anybody write to an institution or a community: the holders of the gold and of the paintings of Faras, Sudan's own museum service, Nubian and Beja societies, the archive “Tales of Jewish Sudan”? Any contact is the founder's. | (a) The founder writes, from a list that D-55 and D-30a to D-30d hand over. (b) The founder writes to communities only. (c) Nobody writes. | nothing; the orders go on | Nobody writes to anybody. Open pages are read and cited. |
-| 4 | The rings from Turkish and Egyptian rule to the Republic have, by section 2.3 of the information architecture, one sentence and no text. The launch check `coverage` asks every ring for 300 words and 5 citations, so the museum could never open. Which gives way? | (a) The engine lets a museum name rings whose subject stands under a frame, and asks them for one sentence: the advice of these orders. (b) The museum changes section 2.3, and each of the four rings gets a text in the words of the frames, read by two readers. | D-71 | One sentence in each of the four rings. |
 
-**Settled on 26 December 2026 by the lead, and written into the orders:** the order of the accounts for the kinds D, E, F and G, as the rows of the frames have it; the stories are
+**Settled by the lead on 26 and 27 December 2026, and written into the orders:** the four rings from Turkish and Egyptian rule to the Republic each have a text of 300 to 600 words, read by two
+readers (D-19a to D-19d); the page on Wadi Halfa and Nubia in 1964 is of the kind A, with the Nubian account after the scholars and the states, and the Nubians' own page is of the kind D (D-50b, D-30a);
+the map reaches 3° north (D-60); the order of the accounts for the kinds D, E, F and G, as the rows of the frames have it; the stories are
 chosen by count (D-40); a people with a published source of its own gets a label (D-53).
 
 **Decided in these orders, for the lead to look at:** the line between the directions is the line between states, with the Butana in the east (D-02); the chief place of a direction
@@ -115,22 +118,15 @@ An order points to a passage by its heading. The passage then belongs to the ord
 
 ### The engine
 
-`museum.json` names the engine by a commit, `ade875f128e8906d51a3b7516af2b394cb886712`. `npm run engine` accepts only a version such as `v1.2.3`, and on 26 December
-2026 the engine had no version: the command stops with “engine.ref must be a version like v1.2.3.” So, until the engine has one:
+Phase B starts when the engine has its first version and `museum.json` of every museum names it. Then:
 
 ```sh
-git clone https://github.com/amado2k5/museum-engine.git ../engine
-git -C ../engine checkout 2bf1a25   # or a later commit of main that holds the engine orders which your order needs
-ln -s ../engine .engine
+npm run engine
 ```
 
-`.engine` is ignored by git. The pin in `museum.json` (`engine.ref`, `engine.sha`) is moved by the lead for all museums together: no order changes it. Once it names a
-version, `npm run engine` is used. `museum <command>` in an order means `node .engine/bin/museum.ts <command>`.
-
-`flags:lock` came with `2bf1a25`. Two commands were not in the engine's `main` on 26 December 2026: `private:check`, and `unit-lines` (the pull request “points of the
-slices”). An order whose head names one of them waits for it. An order after D-09 that imports runs `private:check` and `flags:lock`.
-
-The key `record` in `units` of `schema/admin.json`, the file `ingest/alt.json` and `contested` for persons and events were on the same branch or in open engine orders (E-03, E-14). Look in the engine before you begin.
+It puts the engine into `.engine`, which git ignores. If it stops, stop and tell: write what it printed into the pull request or into `docs/work-orders/QUESTIONS.md`, and take no other way to
+the engine. The version in `museum.json` is moved by the lead for all museums together: no order changes it. `museum <command>` in an order means `node .engine/bin/museum.ts <command>`, and
+`<today>` in a command is the day as 2027-01-05.
 
 ### Work folders
 
@@ -169,6 +165,34 @@ print(len(last),"paths")' /Volumes/LaCie/sudan-museum-raw
 
 On 26 December 2026 there was nothing to count: the harvest of Sudan had not started. The first order that runs writes the table here, with the day.
 
+### The shared subjects
+
+`registry/subjects.json` of the engine lists the records that `check:launch` asks of this museum. These are all of them, counted on 26 December 2026: 20. An order never makes a record of
+one of these subjects under another id. A museum that is not the home writes a short record with the key `own` and no account: the page is that of the home.
+
+| Record | Home | `own` in this museum | Order that makes it |
+|---|---|---|---|
+| `state/kerma` | this museum | no key | D-04 |
+| `state/kush` | this museum | no key | D-04 |
+| `state/nobadia` | this museum | no key | D-04 |
+| `state/makuria` | this museum | no key | the slice; D-04 keeps it |
+| `state/alwa` | this museum | no key | D-04 |
+| `state/funj-sultanate` | this museum | no key | D-04 |
+| `state/darfur-sultanate` | this museum | no key | D-04 |
+| `state/mahdist-state` | this museum | no key | D-04; its page D-50a |
+| `state/anglo-egyptian-sudan` | this museum | no key | D-04; its page D-50b |
+| `route/sudan-pilgrim-road` | this museum | no key | D-07 |
+| `topic/meroitic` | this museum | no key | D-31 |
+| `topic/old-nubian` | this museum | no key | the slice; D-31 widens its text |
+| `state/roman-empire` | none: each museum tells its own part | no key | D-04, list `shared` |
+| `state/abbasid-caliphate` | iraq | `own: "iraq"` | D-04, list `shared` |
+| `state/mamluk-sultanate` | egypt | `own: "egypt"` | D-04, list `shared` |
+| `state/ottoman-empire` | turkey | `own: "turkey"` | D-04, list `shared` |
+| `state/muhammad-ali-dynasty` | egypt | `own: "egypt"` | D-04, list `shared` |
+| `topic/hadrami-diaspora` | yemen | `own: "yemen"` | D-04, list `shared` |
+| `topic/arabic-script` | islam.museum | `own: "im"` | D-03 when the import brings it, else D-31 |
+| `route/central-sahara-roads` | algeria | `own: "algeria"` | D-07 |
+
 ### Read the state first
 
 ```sh
@@ -200,7 +224,7 @@ The orders name the works below by author and year. **They were named from gener
 3. If a book is not in the harvest, read the single pages that the text needs at a library that shows them freely, after its `robots.txt`, and cite them by the printed page. The page that was opened
    gets its line in `ingest/own-manifest.jsonl` and its file in `MUSEUM_OWN_RAW`, as “Records by hand” says. Never fetch a whole book.
 4. A whole book is asked of `ground-work`. **No order waits for one book alone.** A sentence that only that book carries is left out, and the pull request names it.
-5. A document of the UN, a court or a state that an order names by its number or its day is looked up by it and read before it is cited. If the number leads elsewhere, the order is wrong and the document is right.
+5. A document of a court or a state that an order names by its number or its day is looked up by it and read before it is cited. If the number leads elsewhere, the order is wrong and the document is right. For papers of the United Nations and UNESCO the next passage holds.
 
 | Work | Orders |
 |---|---|
@@ -236,6 +260,21 @@ The museum tells the south to 9 July 2011. The importer of places gives no direc
 `in_area` to `area/south`. The sentence “South Sudan became independent on 9 July 2011. This museum tells its history to that day and no further.” stands on each of them, on each people of the south,
 on `/toward/south/`, and in the south of the ring of the Republic. No fact, office or count after that day is written.
 
+### The papers of the United Nations and UNESCO
+
+`documents.un.org`, `un.org`, `undocs.org` and `whc.unesco.org` are closed to our programs, with their subdomains, and so are `www.unesco.org` and `unesdoc.unesco.org`: their `robots.txt` names our reader.
+The founder saves the papers by hand, from a list that the ground-work session keeps. So:
+
+1. **Ask by number.** The order's table names each paper by its number. Send the numbers to `ground-work` once, as “Ask the ground work” says. The numbers were written from general knowledge:
+   if one leads to another paper, the order is wrong and the paper is right.
+2. **Nobody waits.** The page is written, read and merged with what can be read. The table says what it tells without each paper.
+3. **Another open source may carry a finding,** when it prints the paper's own words: a court, a state, an open study, or an open page of an agency (`www.ohchr.org`, `www.unhcr.org`, `reliefweb.int`). The page
+   then names both: “<paper, number and paragraph>, as <source> prints it”. A newspaper that sums a paper up is no such source.
+4. **The label `Finding of <body>`** stands on a page only when the body's own words were read, in the paper or by rule 3. Else it is left out of `labels` of the frame.
+5. **The closing part of the page names the gap,** after `:: end`: “The museum has not read <paper, number>. The site of the <United Nations or UNESCO> is closed to its programs. <What is therefore missing here.>”
+6. A figure of section 4 of the frames whose paper was not read stays out, with its clause. When the paper comes, the page's order is opened again, with two fresh readers (D-80).
+7. Before any page is opened, its host's `robots.txt` is read, in a command of its own, and its answer looked at. A host that disallows our reader or refuses it is cited by link only.
+
 ### Ask the ground work
 
 One message for one order, with everything that it lacks, by the script of the mailbox:
@@ -249,7 +288,7 @@ answer: finish the order without the material, or take the next one. Never start
 
 ### Run an import
 
-1. `node .engine/bin/museum.ts private:check`. If a list is missing, stop: an import without the lists does not run.
+1. `node .engine/bin/museum.ts private:check --on <today>`. If a list is missing, stop: an import without the lists does not run.
 2. Write the settings file of the order, and add its step to `ingest/order.json` at the place that the order names.
 3. `node .engine/bin/museum.ts ingest --plan --blocked-report "$MUSEUM_WORK/blocked.json"`. Compare the plan with the
    numbers of the order. A plan writes no record.
@@ -258,7 +297,7 @@ answer: finish the order without the material, or take the next one. Never start
    work folder and is never copied, quoted or committed.
 6. Run the same import again. It must change no file (`git status --short` prints the same list).
 7. `node .engine/bin/museum.ts flags:lock`, and commit `schema/flags.lock.json`.
-8. `npm run check`, then `node .engine/bin/museum.ts private:check` once more; commit `ingest/reports/private-lists.json`.
+8. `npm run check`, then `node .engine/bin/museum.ts private:check --on <today>` once more; commit `ingest/reports/private-lists.json`.
    The report gives **one number** for all private lists together, and never an id or a name.
 
 ### A repair of a record
@@ -286,13 +325,16 @@ The engine's README gets a part with this name; it binds. In this museum these f
 | `ingest/order.json`, `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json` | D-01 to D-09, D-30a to D-31, D-50a to D-55, D-53, D-65, D-80, and an order that repairs a record | the later one merges `main`, keeps every step, and runs the import and `flags:lock` again; the last two files are never merged by hand |
 | `ingest/own-manifest.jsonl` | every order that opens a page outside the harvest | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
 | `schema/areas.json`, `schema/rings.json` | D-01, D-02, D-66 | one after the other |
-| `schema/former.json` | D-01, D-80 | add rows; no row is ever taken out |
+| `schema/former.json` | D-01, D-80 | rows by hand only after the import of the same pull request; no row is ever taken out |
+| `ingest/maps.json`, `schema/geo/` | D-02 (`units`, `pairs`, the outline), D-60 (every other key, the water) | one after the other; D-60 changes nothing of D-02 |
+| `schema/kinds.json` | D-07 | adds two kinds of a route |
+| `schema/holders.json`, `schema/sources.json` | D-01, D-55, D-80 | add rows, change no other row |
 | `ingest/selected/communities.json`, `data/group/` | D-30a, D-30b, D-30c, D-30d | one after the other, in this order |
 | `ingest/places.json`, `ingest/wikidata.json`, `schema/record-fixes.json` | D-02, D-04, D-09, then any repair | add rows, change no other row |
 | `schema/first-rank.json`, `schema/picture-links.json` | D-01, D-04, D-06 | one after the other |
-| `schema/perspectives.json`, `content/reviews/pages.json` | D-30a to D-30d, D-50a to D-55, D-53; `pages.json` also D-19a to D-19d | add rows, change no other row |
+| `schema/perspectives.json`, `content/reviews/pages.json` | D-30a to D-30d, D-50a to D-55, D-53 | add rows, change no other row |
 | `site/templates/`, `site/styles/`, `site/strings/en.json` | D-60, D-63, D-64, D-66, D-70 | D-66 first; whoever merges second merges `main` before |
-| `museum.json` | D-31 (`scripts`), D-60 (`map.frame`), D-71 (`floors`) | each its own key |
+| `museum.json` | D-31 (`scripts`), D-71 (`floors`, which only rise) | each its own key |
 | `site/addresses.lock` | every order that makes a page | never merged by hand: merge `main`, build, `addresses:lock` |
 | `docs/work-orders/STATE.md`, `docs/work-orders/QUESTIONS.md` | every order | its own line or row |
 
@@ -385,10 +427,12 @@ Every order D-10 to D-19d makes these, for one ring. The page is type 3 of `docs
 1. **The years.** Read the row of the ring in `schema/periods.json`, as D-01 wrote it. If the records of the first import contradict a limit, change the row with its source, and say so in the pull request.
 2. **The text of the ring,** 600 to 900 words by `proof.py words`, at least 10 citations from at least 4 sources (the floors are 300 words and 5 citations). In this order: what changed at the
    beginning; how people lived; who ruled, and where; what was made and what remains; what is not known; what came next. It names at least one place in each direction that has records of the ring, clockwise
-   from the north, and says in which directions the museum holds nothing yet. **The rings 11 to 14 have one sentence instead,** as their orders say.
+   from the north, and says in which directions the museum holds nothing yet. **For the rings 11 to 14 step 5 holds instead.**
 3. **The accounts** of this order in `docs/work-orders/accounts.md`, all of them.
 4. **The names that must have a page.** Each has one, or a row in `docs/work-orders/QUESTIONS.md`, and stands in the pull request under "Not in the import". Nobody adds one from memory.
-5. **The lead picture,** at most one: a picture that passed its look, of a place or an object, never under a frame, never remains. Without one the page is complete. The rings 11 to 14 have none.
+5. **The rings 11 to 14,** whose subjects stand under frames, have a text of 300 to 600 words with at least 5 citations from at least 3 sources, in the neutral words of the frames: who ruled, from where, what changed on the
+   land. What is contested gets one dated line and the link to its framed page. Two readers read it before it is public, as D-19a to D-19d say.
+6. **The lead picture,** at most one: a picture that passed its look, of a place or an object, never under a frame, never remains. Without one the page is complete. The rings 11 to 14 have none.
 
 This museum has no seals: the arc of a ring is drawn by `site/templates/coil.ts` for all rings alike.
 
@@ -407,7 +451,7 @@ Every order D-20 to D-24 makes these, for one direction. The pages are types 4 a
 
 ### A framed page
 
-The orders D-30a to D-30d, D-50a to D-55 and D-53 make pages of the types 24 (quiet: a frame of the kind A, B or C, alone or with another kind) and 25 (labelled
+The orders D-30a to D-30d, D-50a to D-55 and D-53 make pages of the types 24 (quiet: a frame whose row has the kind A, B or C, alone or with another kind; the record carries the first letter of the row) and 25 (labelled
 accounts: D to G) of `docs/engineering/03-information-architecture.md`. The pattern, for its form and not for its lengths, is
 `content/en/event/baqt-and-church-of-old-dongola.md`, its frame in `schema/perspectives.json`, its card `content/tensions/what-the-baqt-was.json` and its two lines in
 `content/reviews/pages.json`.
@@ -430,12 +474,13 @@ accounts: D to G) of `docs/engineering/03-information-architecture.md`. The patt
    correction. The writer notes the last page that was read.
 8. "The museum has read", never "the page has read". Wikipedia is cited at its `/wiki/` address with the revision.
 9. **The way out:** one line to a calmer page, the one that the order names.
-10. **Two fresh readers,** neither the writer nor the corrector, read the text that
+10. **Two fresh readers,** two agents with no part in the text: neither the writer nor the corrector. **The names are exact.** The head of the text has `by: Claude Opus 5.6` for its writer. The lines in
+    `content/reviews/pages.json` have `reader` “Claude Opus 5.6, reader A” and in `second` the `reader` “Claude Sonnet 5.6, reader B”: a model, a comma and a role. The role is never “writer” or “reviser”. The two read the text that
     `node .engine/tools/check/second-reader.ts <id>` prints, and open its sources. They answer the five questions of the
-    engine's `docs/engineering/08-editorial-method.md`, section 9. When both give the same answers, the line goes into
+    engine's `docs/engineering/08-editorial-method.md`, section 9. When `nothing-serious` and `gap-stated` are both true, the answer is `gap-stated`. When both readers give the same answers, the line goes into
     `content/reviews/pages.json`. A change of one word makes the line stale: read again.
 11. **The build makes the page only when the line stands** and holds for the present words. Before that `dist/` has no page, and that is right. After the line: `npm run build`, then `node .engine/bin/museum.ts addresses:lock`, and commit `site/addresses.lock`.
-12. A page of the kinds A, B or C is quiet: the text card, no arc, no colour, no movement, no picture as decoration. A page of
+12. A page of the kinds A, B or C, and of the frames `mahdi-and-mahdist-state` and `laws-of-1983`, is quiet: the text card, no arc, no colour, no movement, no picture as decoration. A page of
     the kinds D to G has the same blocks in the museum's usual frame.
 
 13. **The five tests.** The first framed pages of four museums were stopped at their first reading, each time by one of these. The reader answers all five for each page, one row each in
@@ -482,7 +527,7 @@ Stop the order, write one row into `docs/work-orders/QUESTIONS.md`, and take the
 | `npm run build`, then `npm run check:built` | both pass |
 | `npm run check:browser` | passes |
 | `node .engine/bin/museum.ts check:launch --list` | names no page, card or account of this order |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | no hit |
 | `uv run python .engine/tools/cite/verify.py --check` | exit code 0 |
 
 ### Hand back, in every order

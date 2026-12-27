@@ -5,7 +5,7 @@
 | Museum | The Confluence, the museum of Sudan (`amado2k5/sudan-museum`) |
 | Needs | D-09; D-30a |
 | May run beside | every other order of group B but D-30a to D-30d: these four run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `ingest/order.json`, `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Claude Opus 5.6 writes; Claude Opus 5.6, reader A, and Claude Sonnet 5.6, reader B, read |
 | Size | 6 pages, each page of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames |
 | Second reader | yes, two fresh readers for every page, with the sources open: neither the writer nor the corrector |
 
@@ -37,19 +37,30 @@ Each community of this order has its page under the name that it uses for itself
 
 ## Steps
 
-1. Branch `wo/D-30b-fur-masalit-zaghawa-nuba-kababish-baggara` from `main`. Look in `data/group/` for each community. If D-04 made the record, its id stands. If not, write it by hand with the slug below. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a region also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says it otherwise, write what the source says.
+1. Branch `wo/D-30b-fur-masalit-zaghawa-nuba-kababish-baggara` from `main`. Look in `data/group/` for each community. If D-04 made the record, its id stands. If not, write it by hand as the table has it. `label` is changed to the name that the community uses for itself when a source of its own shows another one; the `id` stays. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a region also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them a community gets no page, and no check says so. If the source says a `desc` or a `tie` otherwise, write what the source says.
 2. **The pages:**
 
-   | Label in section 1 of the frames | Slug, when the record is made by hand | Title in the English Wikipedia | `tie`, to be read in a source |
-   |---|---|---|---|
-   | Fur | `fur` | “Fur people” | “The Fur live around Jebel Marra.” |
-   | Masalit | `masalit` | “Masalit people” | “The Masalit live around Geneina and in Chad.” |
-   | Zaghawa | `zaghawa` | “Zaghawa people” | “The Zaghawa live in the north of Darfur and in Chad.” |
-   | Nuba | `nuba` | “Nuba peoples” | “The Nuba peoples live in the hills of South Kordofan.” |
-   | the Arab peoples of Kordofan: Kababish | `kababish` | “Kababish tribe” | “The Kababish keep camels in the north of Kordofan.” |
-   | the Arab peoples of Darfur and Kordofan: Baggara | `baggara` | “Baggara Arabs” | “The Baggara keep cattle in the south of Kordofan and Darfur.” |
+   | `id` | `kind` | `label` | `desc` | `tie`, to be read in a source | Its own label | Article |
+   |---|---|---|---|---|---|---|
+   | `group/fur` | `people` | Fur | A people of Darfur around Jebel Marra, with a language of its own. | “The Fur live around Jebel Marra.” | `Fur's own account` | “Fur people” |
+   | `group/masalit` | `people` | Masalit | A people of the west of Darfur and of Chad, with a language of its own. | “The Masalit live around Geneina and in Chad.” | `Masalit's own account` | “Masalit people” |
+   | `group/zaghawa` | `people` | Zaghawa | A people of the north of Darfur and of Chad, with a language of its own. | “The Zaghawa live in the north of Darfur and in Chad.” | `Zaghawa's own account` | “Zaghawa people” |
+   | `group/nuba` | `people` | Nuba | Many peoples of the hills of South Kordofan, with many languages. | “The Nuba peoples live in the hills of South Kordofan.” | `Nuba's own account` | “Nuba peoples” |
+   | `group/kababish` | `people` | Kababish | An Arabic-speaking people who keep camels in the north of Kordofan. | “The Kababish keep camels in the north of Kordofan.” | `Kababish's own account` | “Kababish tribe” |
+   | `group/baggara` | `people` | Baggara | Arabic-speaking peoples who keep cattle in the south of Kordofan and Darfur. | “The Baggara keep cattle in the south of Kordofan and Darfur.” | `Baggara's own account` | “Baggara Arabs” |
 
-3. **The frame of each page:** `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`: `<Community>'s own account` first, then `Academic consensus` or `Academic debate`; `left_to_others`: the names given by others; `way_out`: a place where the community lives, or its language.
+3. **The frame of each page:** `frame` is `people-and-faiths` for all; `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`: the own label of the table first, then `Academic consensus` when several scholars whom the page names agree, else `Academic debate`; `left_to_others`: `tribe`, `pagan`, and each name that others gave the community, as the opened source spells it (such a name stands only in the paragraph on the names, with who used it); `way_out`:
+
+   | Record | `left_to_others` has also | `way_out` |
+   |---|---|---|
+   | `group/fur` | nothing more | `place/jebel-marra` |
+   | `group/masalit` | nothing more | `area/west` |
+   | `group/zaghawa` | nothing more | `area/west` |
+   | `group/nuba` | nothing more | `place/nuba-mountains` |
+   | `group/kababish` | nothing more | `area/west` |
+   | `group/baggara` | the name of the mounted militias, as the row on Darfur leaves it to others | `area/west` |
+
+   A record that stands under this frame carries `x.frame` `people-and-faiths`.
 4. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made), without a heading that says what the sources agree on; “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; the academic account beside it; the names that others gave, with who used them; the way out.
 5. **When no source of the community's own is in the harvest or on an open page,** the page is not published (“A framed page”, step 4). Look first in this order: the harvest; a society, council, club or church of the community that has a public page; a printed book by a member with a free text. Send what is missing to `ground-work`. `/people/` then prints “Its page is not written yet.” behind the name (D-66).
 6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
@@ -66,7 +77,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - A photograph of a colonial traveller is no portrait of a people. The page is complete without a picture.
 - What was done to the Fur, the Masalit and the Zaghawa since 2003, and to the Masalit in 2023, is told on the pages of D-52. Here one dated line and the link once those pages are read. The page of a people is not a page of its dead.
 - The Nuba are many peoples with many languages: the page says so in its first sentence.
-- “Janjaweed” is a word that a row leaves to others. It stands in no page of this order.
+- The name for the mounted militias, which the row on Darfur leaves to others, stands on no page of this order.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
