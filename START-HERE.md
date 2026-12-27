@@ -33,12 +33,12 @@ This is the ground work for the museum of Sudan: the sources, the lists and the 
 
 ## Jobs
 
-Each job can be started again: it skips what its manifest already holds. First check that it is not running (`ps -p <pid>`).
+Each job can be started again: it skips what its manifest already holds. The queues of all countries lie on the Mac's own disk, in `~/.cache/ground-work-lanes/`, each with a log.
 
-| Job | Pid | Log | Start again |
-|---|---|---|---|
-| Books, then their index | 82562, waits for Yemen's books (79460) | `logs/books-waiter.log` | `scripts/run/sudan_books_after_yemen.sh <pid to wait for>` |
-| Commons pictures, then the picture check | 26174, waits for Yemen's pictures (79470) | `logs/commons-waiter.log` | `scripts/run/sudan_commons_after_yemen.sh <pid to wait for>` |
+| Job | Queue | Its place |
+|---|---|---|
+| Books, then their index | `lane.sh books` | after Indonesia, Pakistan and Yemen |
+| Commons pictures, then the picture check | `lane2.sh commons-b` | after Pakistan and Yemen |
 
 One download at a time from archive.org, two Commons jobs and two OCR workers at most on the whole Mac.
 
