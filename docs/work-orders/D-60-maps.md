@@ -61,7 +61,21 @@ Every place page shows where it lies. The map shows the Niles: sand without reli
    - “The Hala'ib Triangle, which Egypt administers and Sudan claims.”
    - “Abyei, whose final status has not been agreed.”
 
-   **The line of 9 July 2011 is an overlay, off at first.** It is one row of `overlays`: `name` “The line between Sudan and South Sudan, 9 July 2011”, `date` 2011, `frame` “05-editorial-frames.md, the separation of South Sudan in 2011; Abyei”, `asked_in` “2.30”, `note` “Abyei, whose final status has not been agreed.”, and `from`, a file of the harvest whose licence is open and whose year is known. **It never comes from OpenStreetMap,** and also not from a geoBoundaries file that names OpenStreetMap as its source: the tools stop at such a file. It ends on both sides of Abyei. `build-geo.py` writes `derived/geo/overlays/<name>.json` with `source`, `licence`, `credit`, `date`, `note`, `frame` and `lines`, at most 500,000 bytes. The visitor turns it on, and its source and date stand beside it. Without such a file `overlays` stays empty, and the map is whole without it. **Hala'ib, Bir Tawil, Abyei and al-Fashaga** get no line, also not as an overlay: their notes stand under the map, and the pages of D-51 tell the lines in words.
+   **The line of 9 July 2011 is an overlay, off at first.** It is one row of `overlays`: `name` `line-2011`, the name of its file; `label` “The line between Sudan and South Sudan, 9 July 2011”, the words for the visitor; `date` 2011; `frame` “05-editorial-frames.md, section 2, The separation of South Sudan in 2011; Abyei”, in exactly this form, because the tools read the section and the row and stop when one is not there; `asked_in` “2.30”; `note` “Abyei, whose final status has not been agreed.”, and `from`, a file of the harvest whose licence is open and whose year is known. **It never comes from OpenStreetMap,** and also not from a geoBoundaries file that names OpenStreetMap as its source: the tools stop at such a file. It ends on both sides of Abyei. `build-geo.py` writes `derived/geo/overlays/line-2011.json` with `source`, `licence`, `credit`, `date`, `note`, `frame` and `lines`, at most 500,000 bytes. The visitor turns it on, and its source and date stand beside it. Without such a file `overlays` stays empty, and the map is whole without it. **Hala'ib, Bir Tawil, Abyei and al-Fashaga** get no line, also not as an overlay: their notes stand under the map, and the pages of D-51 tell the lines in words.
+
+4a. **The notes on printed maps,** `schema/map-notes.json` (contract, section 7b). A scan of a printed map that shows land with a disputed border, or whose date is doubtful, waits in the import until this file has a note for it. The note then stands before the credit of the map on every page. An engine without `schema/disputed-borders.json` does not know the file: stop and tell. The file is `{ "notes": [ … ] }`, and its rows are:
+
+   - **a disputed land,** `{ "land": "<id>", "note": "…" }`: one or two sentences in the words of its row in section 2 of `docs/engineering/05-editorial-frames.md`, without a verdict and without a word that the row does not carry:
+
+     | `land` | The row of the frames | Scans that show it |
+     |---|---|---|
+     | `halaib` | “The Hala'ib Triangle and Bir Tawil; al-Fashaga” | 0 |
+     | `abyei` | “The separation of South Sudan in 2011; Abyei” | 0 |
+
+   - **a doubtful date,** `{ "map": "<local_path of its line>", "note": "…" }`, for each such map that a page or a list of the museum uses: the date that is printed on the map itself, or the one in the record of its holder, and the note says which of the two. Open the map or the record; nobody guesses a year. When both are silent, the note says that. A row for a map takes the place of the notes on lands: when the map also shows a land of the table, the note says both.
+
+   On 27 December 2026 the harvest has no such scan; the notes stand ready for the maps that come later. A map without its note stays out, and the hand-back says how many. The import reads the file by itself.
+
 5. **One known pair for each direction.** Before a tile is built, prove that no source has its columns exchanged:
 
    | Direction | The pair |
@@ -156,6 +170,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `ls -l site/static/map-sudan.svg` | at most 40,000 bytes |
 | `git ls-files derived/tiles site/map-styles.json`, and `git diff --stat main -- site/map-styles.json schema/geo/units-1.json` | `derived/tiles/tiles.json` and `site/map-styles.json`, no `.pmtiles`; and nothing |
 | `python3 -I docs/work-orders/proof.py lies D-60` | five pairs, all right |
+| `node -e 'import("./.engine/tools/ingest/lib/map-notes.ts").then((m) => console.log(m.mapRules().notes.length))'` | 2 or more: the notes on printed maps are read, and no row has a fault |
 | `python3 -I -c "import json;print(len(json.load(open('ingest/maps.json'))['pairs']),json.load(open('museum.json'))['map']['frame'])"` | 18 [21.5, 3, 39, 23.5] |
 | `grep -l OpenStreetMap derived/geo/overlays/*.json`, when an overlay is there | prints nothing |
 | `python3 -I -c "import json;p=json.load(open('site/promises.json'));print(p['atlas'],'/search/map.json' in p['search'])"` | {'page': '/map/', 'index': '/map/index.json'} False |
