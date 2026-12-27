@@ -147,7 +147,6 @@ Nubian churches that show them keep their record and their text, and the picture
 - Where the line runs between two directions, place by place: fixed from the gazetteer.
 - The chief place from which each direction opens: fixed from the sources and the gazetteer.
 - The exact rings before Kerma and after Meroe: fixed from the sources.
-- Which lines the map can draw at the contested lands, each with its source: decided from the first import.
 - Which of today's languages get a page at the start: decided from the first import.
 - The slice below has no harvested picture. The harvest requests for it are sent to the ground-work session.
 

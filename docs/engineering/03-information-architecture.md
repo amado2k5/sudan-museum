@@ -742,8 +742,8 @@ words are whole without the colours. No place is measured from Khartoum or from 
 - **Blocks:**
   1. The ring line and the heading panel, as on the page of its class.
   2. The picture, under the rules of 2.0. A page about a people has no portrait as its lead picture.
-  3. For the kinds E, F and G: "What the sources agree on", with its sources under it. For the kind D this block is
-     left out, because the frame puts the community's own account first.
+  3. "What the sources agree on", with its sources under it. For the kind D it holds plain facts that nobody disputes,
+     and the community's own account is the first of the accounts after it.
   4. The sentence "The order of these accounts is fixed and says nothing about their weight."
   5. The accounts in the order of the frame, each with its label and its sources under it. For a people: the
      community's own account, then the academic account beside it. For a collection: the holder's statement in the
@@ -840,18 +840,30 @@ words are whole without the colours. No place is measured from Khartoum or from 
   5. The source, the date and the licence of the ground of the map and of every line on it.
   6. The ways on: "All directions", "All rings".
 - **Data:** the engine's map part and its tiles; `areaView` for block 4; `position` for the points.
-- **Without scripts:** block 2 is not shown. Blocks 3 and 4 are the page.
+- **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
+  `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
+  The still map and the lists stand first, and the page is complete with them. The script lays the moving map over the
+  still one only when the tiles, the index and the points are there. Nothing is asked of another host.
+- **Its files.** The index is `/map/index.json`: `{ "frame", "tiles": { "light", "dark" }, "first", "files": [{
+  "file", "box", "group" }], "groups", "notes", "credits" }`. A point is `[lat, lon, id, name, group, step 1 to 3,
+  rank 0 to 99, name in its own script or null, its language or null]`. The order of the map says how the points are
+  cut into files. No file is above 100 KB. The files hold only records with a sure position, and none that `no_points`
+  of `ingest/maps.json` names.
+- **Its address** is `#<zoom>/<lat>/<lon>`.
+- **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
+  date. The museum's sentence on borders and the full credit stand under the map and are always visible.
+- **Without scripts:** block 2 holds the still map, without buttons and without choices. Blocks 3 and 4 follow it.
 - **Filled by a script:** `map` (2.0.1).
-- **Contested land.** Every map that reaches the place carries both lines and the note:
-  - "The Hala'ib Triangle, which Egypt administers and Sudan claims." The two lines are those of the agreement of
-    1899 and of the administrative line of 1902. Both have the same weight and the same colour.
+- **Contested land.** No map draws a border line (decision E30 of the engine). Every map that reaches the place
+  carries the note under it:
+  - "The Hala'ib Triangle, which Egypt administers and Sudan claims." The page on the land tells both lines in words:
+    that of the agreement of 1899 and the administrative line of 1902.
   - "Abyei, whose final status has not been agreed."
-  - Bir Tawil and al-Fashaga have the line of each official position, named as such.
-- **The line of 2011.** No map shows the south as a part of today's Sudan. Until the border lines have their sources,
-  the page says under the map: "The map draws a net of degrees and no border, river or coast. Those lines wait for
-  their sources. It reaches over the land of South Sudan, which became independent on 9 July 2011: this museum tells
-  the history of that land to that day and no further." Once lines are drawn, the line between Sudan and South Sudan
-  is one of them, with that date.
+  - For Bir Tawil and al-Fashaga the page tells the line of each official position in words, named as such.
+- **The line of 2011.** No map shows the south as a part of today's Sudan. The page says under the map: "The map draws
+  a net of degrees and no border, river or coast. The rivers and the coast wait for their sources. It reaches over the
+  land of South Sudan, which became independent on 9 July 2011: this museum tells the history of that land to that day
+  and no further." Once the map has rivers and coast, the first two sentences become "The map draws no border."
 - **The small drawing on a record page** shows rivers, coast and one point, and no border. If its point lies in a
   contested land, the note stands under it.
 
@@ -1104,13 +1116,12 @@ A number is never written as praise. The museum gives no count of pyramids as a 
 | Where the line runs between two directions, place by place | 4, 5, 6, 11, 30: which direction a place has |
 | The exact rings before Kerma and after Meroe | 1, 2, 3, 4: the number, names and slugs of rings |
 | The chief place from which each direction opens | 5, 6 |
-| Which lines there are at the contested lands, each with its source; until then the map draws none and shows its note | 30 |
 | Which living languages get a page at the start | 9, 10: the rows and the pages |
 | The slice has no harvested picture | 1, 3, 11, 12, 14, 16, 17: they must stand well without one |
 
 The founder decided the two questions of section 4 of the frames on 26 December 2026: the Rapid Support Forces are
-named; the Islamist movement of 1989 and its chief thinker are not. Page types 14, 15, 17 and 24 follow this, and
-nothing on any page says that a name is left out, beyond the public sentence.
+named; the Islamist movement of 1989 is not. Page types 14, 15, 17 and 24 follow this, and nothing on any page says
+that a name is left out, beyond the public sentence.
 
 The thin slice builds these pages: `/`, `/ring/`, one ring, its five directions, `/toward/`, `/place/old-dongola/`,
 `/state/makuria/`, one ruler, one monument, one event, `/search/`, `/map/`, `/meeting/`, the lists by name, the
@@ -1137,13 +1148,12 @@ its second reader first.
 11. The quiet dress goes to the frames of the kinds A, B and C. The kinds D, E, F and G keep the museum's usual
     dress with labelled accounts, so that the page of a people does not look like the page of a painful event. The
     concept names four quiet subjects; this rule covers them and the other frames of the same kinds.
-12. For a people, the community's own account stands before everything else, as the frame says, and no block of
-    agreed facts stands above it.
+12. For a people, the community's own account is the first of the accounts, as the frame says. Above it stands a short
+    agreed core of plain facts that nobody disputes, as the engine asks of every page under a frame.
 13. The way out of a quiet page leads to the page of its direction. The frames do not name a way out.
 14. The rings under a frame keep their usual page, with an opening text of 300 to 600 words that two readers read. The
     accounts of what is contested stand on the framed pages.
-15. The page of a contested land is a quiet page. The large map carries both lines at all times. The small drawing
-    on a record has no border at all.
+15. The page of a contested land is a quiet page. No map draws a border line; the page tells both lines in words.
 16. The rim is a straight line of text, because a curve would break the joining of Arabic letters and the wrapping
     on a phone.
 17. "Near here" reaches 50 km and shows eight at most.
@@ -1164,6 +1174,5 @@ its second reader first.
 - The small drawing of a position and the map part are described in the architecture document, but not in
   `site/kit/`.
 - The browser check knows the services `search`, `texts` and `graph`; the three states of `map` need a fourth.
-- The architecture document keeps border lines off by default; the frames ask for both lines on every map.
 - `homeOf` makes the address of a sister's page from the record's id. Egypt has an engine of its own, so each link
   to it must be tested once.

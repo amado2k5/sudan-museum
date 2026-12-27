@@ -189,8 +189,8 @@ Running text (step 0) grows with the width of the screen, and every other size g
   `/about/method/`.
 - The directions: north at `/toward/north/`; east at `/toward/east/`; the land between the Niles at
   `/toward/between-the-niles/`; south at `/toward/south/`; west at `/toward/west/`.
-- Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and shows
-  its note, which also says that South Sudan became independent on 9 July 2011.
+- No map draws a border line (decision E30 of the engine). The note stands under the map and also says that South
+  Sudan became independent on 9 July 2011.
 
 ## 4. Motion
 
@@ -274,3 +274,38 @@ caution flag, uses `/share.jpg`.
 - Each face of section 2 with real names, in both themes, at 320 px and at 3840 px.
 - Each movement of section 4, with and without reduced motion.
 - The contrast table against the rendered page, not only against the tokens.
+
+## 12. The land map
+
+The Niles: the sand has no relief, the rivers are dark and broad, the green strip beside them is narrow, and the
+wetland of the south is easy to see.
+
+The file `site/map-styles.json` holds these colours for both themes. The engine draws the land with them
+(order E-09, `tools/maps/build-basemap.py`), and the moving map takes the colour of its places from it
+(`03-information-architecture.md`, section 2.30). The file is final, by decision E30 of the engine; no order changes it.
+
+| What it is | Name in the file | Light | Dark |
+|---|---|---|---|
+| The ground of the page | `background` | `#F1E3BC` | `#101E20` |
+| Bare land, in shadow | `land.shadow` | `#DFCB97` | `#0D191B` |
+| Bare land, flat | `land.flat` | `#EDDDB0` | `#18282A` |
+| Bare land, in the light | `land.light` | `#F8EED0` | `#2A3C3D` |
+| Farmland, in shadow | `cultivated.shadow` | `#A9C08A` | `#1E3B25` |
+| Farmland, flat | `cultivated.flat` | `#B9CD9A` | `#26472C` |
+| Farmland, in the light | `cultivated.light` | `#C8D9AC` | `#305536` |
+| Scrub | `scrub` | `#D5D59C` | `#23372A` |
+| Built land | `built` | `#D0A878` | `#4C3A25` |
+| Wetland | `wetland` | `#93C2AC` | `#1B4D45` |
+| Shallow water | `water_shallow` | `#7C8F9E` | `#3C4A78` |
+| Deep water | `water_deep` | `#C5CDC6` | `#1B2548` |
+| Rivers | `river_line` | `#566878` | `#5A6CA6` |
+| Canals | `canal_line` | `#7C8F9E` | `#3C4A78` |
+| The coast | `coast_line` | `#4D463A` | `#77819C` |
+| A place on the map | `point` | `#6A1E47` | `#EBA9CB` |
+| Strength of scrub, a share of 1 | `scrub_strength` | 0.6 | 0.6 |
+| Strength of built land, a share of 1 | `built_strength` | 0.8 | 0.8 |
+| Strength of the coast, a share of 1 | `coast_strength` | 0.5 | 0.5 |
+| Strength of the relief on farmland, a share of 1 | `relief_on_cultivated` | 0.2 | 0.2 |
+
+- A place has at least 3 to 1 against every layer of the land, the shadows included.
+- The picture of the land holds no border and no name.

@@ -27,6 +27,16 @@ The closed list for `schema/perspectives.json`:
 - `As <tradition> tells it`: Sunni, Sufi, Mahdist, Coptic and Nubian Christian tradition, and the tradition of a
   named people
 
+Three accounts are **needed** on a framed page: the academic view; the official position of the state whose act or
+claim the page tells; and the own account of each people that the page names as a victim. A finding of a court, a
+commission or a UN body is needed when it is the only source of the core. Every other account of the row is
+**wished**: when the museum has no text of it, its label is left off that page, and the closing part says in one
+sentence whose account the museum has not read. At least two accounts always have a source.
+
+One needed account of a page may say openly that the museum found no published text of it. It then stands under its
+label with that one sentence, which begins "The museum has found no published text of". With two such gaps, or without
+the own account on the page of a community itself (kind D), the page waits.
+
 ## 2. The frames
 Where a row has two kinds, the first letter is the kind that the record carries, and the accounts follow its order
 (decision E28 of the engine); the second letter says only which further accounts are collected.
@@ -38,7 +48,7 @@ Where a row has two kinds, the first letter is the kind that the record carries,
 | The wars in the south, 1955 to 1972 and 1983 to 2005; the famines of 1988 and 1998 | A | The agreements of Addis Ababa (1972) and Naivasha (2005); UN counts with who counted | Findings of UN bodies; Academic consensus; Official positions of Sudan (dated) and South Sudan; the accounts of the peoples of the south and of the north | "the first and the second war in the south"; the movement that signed the agreement of 2005 and became the government of South Sudan is named | "mutiny"; "rebels"; "holy war" in the museum's voice; "Arab north and African south" as a full account |
 | Abductions and slavery in the 1980s and 1990s | A | UN reports; the reports of the committee that the government set up; academic studies | Findings of UN bodies; Academic debate; Official position of Sudan at the time; Dinka and Baggara accounts | abducted, held, forced to work, returned | "slave redemption" as a settled good; "tribal custom" as a full account |
 | The separation of South Sudan in 2011; Abyei | B | The vote of January 2011; the award of the Permanent Court of Arbitration of 2009; Security Council resolutions | Finding of the court; Official positions of South Sudan and Sudan; Ngok Dinka and Misseriya accounts | "South Sudan became independent on 9 July 2011"; told to that day and no further; "Abyei, whose final status has not been agreed" | "secession" as blame; "lost south" |
-| The Hala'ib Triangle and Bir Tawil; al-Fashaga | B | The agreement of 1899 and the administrative line of 1902; official statements | Academic consensus; Official positions of Egypt and Sudan, in alphabetical order; Bisharin and Ababda accounts | "the Hala'ib Triangle, which Egypt administers and Sudan claims": the same words as Egypt's museum is asked to use; every map carries both lines | "occupied"; "Egyptian" or "Sudanese" as a settled fact |
+| The Hala'ib Triangle and Bir Tawil; al-Fashaga | B | The agreement of 1899 and the administrative line of 1902; official statements | Academic consensus; Official positions of Egypt and Sudan, in alphabetical order; Bisharin and Ababda accounts | "the Hala'ib Triangle, which Egypt administers and Sudan claims": the same words as Egypt's museum is asked to use; no map draws a border line (decision E30 of the engine), and the page tells both lines in words | "occupied"; "Egyptian" or "Sudanese" as a settled fact |
 | The government of 1989 to 2019 | A and C | Decrees and laws; court judgments in Sudan after 2019; UN reports | Findings of UN bodies and courts; Academic consensus; Official position of Sudan, dated | "the government of Omar al-Bashir"; "army officers took power on 30 June 1989, with an Islamist movement"; the movement and its parties are not named | "salvation"; "regime"; "the civilisational project"; every name of the movement |
 | The protests of 1964, 1985 and 2018 to 2019, each followed by a change of government; the killing at the sit-in in Khartoum on 3 June 2019; the takeover of October 2021 | A | Official inquiries; UN reports; counts with who counted | Findings of UN bodies and inquiries; Academic consensus; Official position of Sudan, dated | protested, were shot, resigned, took power | "revolution" and "coup", each under the label of who uses it; "martyr" |
 | The laws of September 1983; the execution of Mahmud Muhammad Taha in 1985 | F and A | The laws; the court records; the judgment of 1986 that annulled the sentence | Sunni sources first; Academic consensus; Finding of the court; the account of his followers | tried, hanged, annulled | "apostate" and "martyr", each under the label of who uses it |
@@ -61,10 +71,10 @@ ever: burials of Kerma and the naturally preserved bodies of the desert are told
 - islam.museum's list holds the Sudanese chapter of an international movement, in three forms of its name. The
   movement that stood with the officers of 1989, and the parties that came from it, are not named in this museum.
   The page writes "the government of Omar al-Bashir" and "an Islamist movement".
-- The chief thinker of that movement cannot be told without it. The founder decided on 26 December 2026: neither
-  the movement nor its chief thinker is named, and no record of that person is written.
-- A leader of a listed organisation lived in Khartoum in the 1990s. It is left out. The strike on the al-Shifa
-  factory in 1998 is told as an act of the United States, "after attacks by an armed group on two of its embassies".
+- A person who cannot be told without naming an organisation that section 4 leaves unnamed has no record. The engine
+  leaves out whom it must; no document says who.
+- The strike on the al-Shifa factory in 1998 is told as an act of the United States, "after attacks by an armed group
+  on two of its embassies".
 - An armed group from Uganda that fought in the south before 2011 is on official lists: "an armed group".
 - **The naming test** (the method, section 6). The movement that signed the agreement of 2005 became a government
   and is named. The paramilitary force of the war since 2023 was a force of the state by law, and no list that
@@ -106,24 +116,24 @@ These are the forms. The figures and their sources are filled in from cited UN d
 **Decided by the founder on 26 December 2026:**
 
 - The paramilitary force of the war since 2023 is named: the Rapid Support Forces.
-- The Islamist movement of 1989 and its chief thinker are not named.
+- The Islamist movement of 1989 is not named.
 
 ## 5. Tension cards
 
 | Card | Readings |
 |---|---|
-| Was Darfur a genocide | Finding of the International Commission of Inquiry; the warrants of the International Criminal Court; Official position of the United States; Official position of Sudan, dated; Academic debate |
+| Was Darfur a genocide | Finding of the International Commission of Inquiry; the warrants of the International Criminal Court; Academic debate; Official position of Sudan, dated; Official position of the United States |
 | Who is Arab and who is African in Sudan | the genealogies as the peoples tell them; Academic consensus |
 | Was the Mahdi a reformer, a liberator or a claimant | Sunni sources; Academic debate; the account of the Ansar |
 | The kings of Kush in Egypt: a Kushite or an Egyptian story | the inscriptions of Kush; the Egyptian records; Academic debate |
 | What the baqt was: a treaty, a truce or a tribute | the Arabic writers; the Nubian evidence; Academic debate |
 | How the Funj became Muslim | the Funj Chronicle; Academic debate |
 | Whose is the gold of Amanishakheto | Holders' statements; Official position of Sudan |
-| Why the south left | Official positions of South Sudan and Sudan; Academic consensus |
+| Why the south left | Academic consensus; Official positions of South Sudan and Sudan |
 
 ## 6. What the check says, and what the writer does
 
-`check hard-block` prints the file and the line, and never the name it matched.
+`check safety` prints the file and the line, and never the name it matched.
 
 | The writer meets | The writer does |
 |---|---|
