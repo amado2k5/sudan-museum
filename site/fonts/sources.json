@@ -1,5 +1,5 @@
 {
- "about": "The faces of The Confluence, as the packages @fontsource/charis-sil, @fontsource/andika, @fontsource/harmattan, @fontsource/noto-sans-coptic and @fontsource/gentium-plus (each version 6.0.0, SIL Open Font License 1.1) give them: one file for each subset, weight and style. The files stand in site/fonts/src/ with the licence of each face and are not served. From the latin-ext files the signs were taken out that the latin file of the same face holds, so that each sign stands in one file; `museum fonts:subset` cuts them to the characters of the pages. Scheherazade New (@fontsource/scheherazade-new, version 6.0.0, the same licence) gives one sign alone, U+FDFA after the Prophet's name, which Harmattan does not hold.",
+ "about": "The faces of The Confluence, as the packages @fontsource/charis-sil, @fontsource/andika, @fontsource/noto-sans-coptic and @fontsource/gentium-plus (each version 6.0.0, SIL Open Font License 1.1) give them: one file for each subset, weight and style. The files stand in site/fonts/src/ with the licence of each face and are not served. From the latin-ext files the signs were taken out that the latin file of the same face holds, so that each sign stands in one file; `museum fonts:subset` cuts them to the characters of the pages. Scheherazade New (@fontsource/scheherazade-new, version 6.0.0, the same licence) gives one sign alone, U+FDFA after the Prophet's name, which Harmattan does not hold. The full Harmattan 4.400 from Google Fonts (ofl/harmattan) supplies both the dotted circle and its Arabic marks, and the digits in Arabic place names.",
  "faces": [
   {
    "family": "Charis SIL",
@@ -111,23 +111,23 @@
   },
   {
    "family": "Harmattan",
-   "file": "harmattan-arabic-400-normal.woff2",
+   "file": "Harmattan-Regular.ttf",
    "weight": "400",
    "style": "normal",
    "subsets": [
     "arab"
    ],
-   "licence": "OFL-harmattan.txt"
+   "licence": "OFL-harmattan-google.txt"
   },
   {
    "family": "Harmattan",
-   "file": "harmattan-arabic-700-normal.woff2",
+   "file": "Harmattan-Bold.ttf",
    "weight": "700",
    "style": "normal",
    "subsets": [
     "arab"
    ],
-   "licence": "OFL-harmattan.txt"
+   "licence": "OFL-harmattan-google.txt"
   },
   {
    "family": "Noto Sans Coptic",

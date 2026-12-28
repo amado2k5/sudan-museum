@@ -4,9 +4,41 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/confluence-text-italic-latin-76f9da9c5b.woff2",
-  "bytes": 21620,
-  "range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+  "file": "text/confluence-text-italic-latin-eac77d4384.woff2",
+  "bytes": 15132,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013, U+2018-2019, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "520f8d1f2d6a14af",
+  "cutFrom": "Charis SIL",
+  "licence": "text/OFL-charis-sil.txt",
+  "copyright": "Copyright (c) 1997-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Charis\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Text",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin-ext",
+  "file": "text/confluence-text-italic-latin-ext-b37b2cfe33.woff2",
+  "bytes": 2496,
+  "range": "U+02BB",
+  "scripts": [
+   "latn"
+  ],
+  "source": "520f8d1f2d6a14af",
+  "cutFrom": "Charis SIL",
+  "licence": "text/OFL-charis-sil.txt",
+  "copyright": "Copyright (c) 1997-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Charis\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Text",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin-more",
+  "file": "text/confluence-text-italic-latin-more-040853ae72.woff2",
+  "bytes": 2552,
+  "range": "U+0308",
   "scripts": [
    "latn"
   ],
@@ -20,9 +52,41 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/confluence-text-regular-latin-269d4f7a13.woff2",
-  "bytes": 20388,
-  "range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+  "file": "text/confluence-text-regular-latin-0ef8fe9037.woff2",
+  "bytes": 14116,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013, U+2018-2019, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "1b8fe6882b2e167a",
+  "cutFrom": "Charis SIL",
+  "licence": "text/OFL-charis-sil.txt",
+  "copyright": "Copyright (c) 1997-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Charis\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Text",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/confluence-text-regular-latin-ext-562001f342.woff2",
+  "bytes": 2524,
+  "range": "U+02BB",
+  "scripts": [
+   "latn"
+  ],
+  "source": "1b8fe6882b2e167a",
+  "cutFrom": "Charis SIL",
+  "licence": "text/OFL-charis-sil.txt",
+  "copyright": "Copyright (c) 1997-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Charis\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Text",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/confluence-text-regular-latin-more-26fb4fa9f9.woff2",
+  "bytes": 2536,
+  "range": "U+0308",
   "scripts": [
    "latn"
   ],
@@ -36,9 +100,41 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/confluence-text-bold-latin-23bb4127a6.woff2",
-  "bytes": 20248,
-  "range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+  "file": "text/confluence-text-bold-latin-3ee2e4e47f.woff2",
+  "bytes": 13968,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013, U+2018-2019, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "7dc9b8b34c76315f",
+  "cutFrom": "Charis SIL",
+  "licence": "text/OFL-charis-sil.txt",
+  "copyright": "Copyright (c) 1997-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Charis\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Text",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/confluence-text-bold-latin-ext-1d1ae1b1a2.woff2",
+  "bytes": 2516,
+  "range": "U+02BB",
+  "scripts": [
+   "latn"
+  ],
+  "source": "7dc9b8b34c76315f",
+  "cutFrom": "Charis SIL",
+  "licence": "text/OFL-charis-sil.txt",
+  "copyright": "Copyright (c) 1997-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Charis\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Text",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/confluence-text-bold-latin-more-083f43aaac.woff2",
+  "bytes": 2540,
+  "range": "U+0308",
   "scripts": [
    "latn"
   ],
@@ -52,9 +148,25 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/confluence-text-italic-latin-ext-b49de9c0a3.woff2",
-  "bytes": 23248,
-  "range": "U+0100-0130, U+0132-0148, U+014A-0151, U+0154-017F, U+02B0-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1E00-1E9F, U+1EF2-1EFF",
+  "file": "text/confluence-text-italic-latin-ext-8387fbcbfb.woff2",
+  "bytes": 4596,
+  "range": "U+0100-0101, U+0113, U+012B, U+0144, U+015F, U+0162, U+016B, U+02BD, U+02BF, U+1E24-1E25, U+1E29, U+1E63",
+  "scripts": [
+   "latn"
+  ],
+  "source": "cc7a2de916614aa8",
+  "cutFrom": "Charis SIL",
+  "licence": "text/OFL-charis-sil.txt",
+  "copyright": "Copyright (c) 1997-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Charis\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Text",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin-more",
+  "file": "text/confluence-text-italic-latin-more-7a4264c706.woff2",
+  "bytes": 3176,
+  "range": "U+0219, U+0254, U+025B, U+0308",
   "scripts": [
    "latn"
   ],
@@ -68,9 +180,25 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/confluence-text-regular-latin-ext-bb9e33c6b1.woff2",
-  "bytes": 21572,
-  "range": "U+0100-0130, U+0132-0148, U+014A-0151, U+0154-017F, U+02B0-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1E00-1E9F, U+1EF2-1EFF",
+  "file": "text/confluence-text-regular-latin-ext-277ad4d4e9.woff2",
+  "bytes": 4532,
+  "range": "U+0100-0101, U+0113, U+012B, U+0144, U+015F, U+0162, U+016B, U+02BD, U+02BF, U+1E24-1E25, U+1E29, U+1E63",
+  "scripts": [
+   "latn"
+  ],
+  "source": "781d6df7be05e394",
+  "cutFrom": "Charis SIL",
+  "licence": "text/OFL-charis-sil.txt",
+  "copyright": "Copyright (c) 1997-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Charis\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Text",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/confluence-text-regular-latin-more-a8cff5e3dc.woff2",
+  "bytes": 3208,
+  "range": "U+0219, U+0254, U+025B, U+0308",
   "scripts": [
    "latn"
   ],
@@ -84,9 +212,25 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/confluence-text-bold-latin-ext-fb668b06ac.woff2",
-  "bytes": 21728,
-  "range": "U+0100-0130, U+0132-0148, U+014A-0151, U+0154-017F, U+02B0-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1E00-1E9F, U+1EF2-1EFF",
+  "file": "text/confluence-text-bold-latin-ext-df631c20b2.woff2",
+  "bytes": 4484,
+  "range": "U+0100-0101, U+0113, U+012B, U+0144, U+015F, U+0162, U+016B, U+02BD, U+02BF, U+1E24-1E25, U+1E29, U+1E63",
+  "scripts": [
+   "latn"
+  ],
+  "source": "dfebf2414aeb25d7",
+  "cutFrom": "Charis SIL",
+  "licence": "text/OFL-charis-sil.txt",
+  "copyright": "Copyright (c) 1997-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Charis\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Text",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/confluence-text-bold-latin-more-e094b0f75d.woff2",
+  "bytes": 3168,
+  "range": "U+0219, U+0254, U+025B, U+0308",
   "scripts": [
    "latn"
   ],
@@ -100,9 +244,41 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/confluence-interface-regular-latin-62bdd10acd.woff2",
-  "bytes": 17752,
-  "range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+  "file": "text/confluence-interface-regular-latin-ebbf8d3b97.woff2",
+  "bytes": 11896,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013, U+2018-2019, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "2e2532baa413e852",
+  "cutFrom": "Andika",
+  "licence": "text/OFL-andika.txt",
+  "copyright": "Copyright (c) 2004-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Andika\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Interface",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/confluence-interface-regular-latin-ext-48ec1c0612.woff2",
+  "bytes": 2484,
+  "range": "U+02BB",
+  "scripts": [
+   "latn"
+  ],
+  "source": "2e2532baa413e852",
+  "cutFrom": "Andika",
+  "licence": "text/OFL-andika.txt",
+  "copyright": "Copyright (c) 2004-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Andika\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Interface",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/confluence-interface-regular-latin-more-550cb5f81c.woff2",
+  "bytes": 2532,
+  "range": "U+0308",
   "scripts": [
    "latn"
   ],
@@ -116,9 +292,41 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/confluence-interface-bold-latin-12211c4c48.woff2",
-  "bytes": 17932,
-  "range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+  "file": "text/confluence-interface-bold-latin-c4a8d17aac.woff2",
+  "bytes": 11984,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013, U+2018-2019, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "4f11a31d4153f726",
+  "cutFrom": "Andika",
+  "licence": "text/OFL-andika.txt",
+  "copyright": "Copyright (c) 2004-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Andika\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Interface",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/confluence-interface-bold-latin-ext-e0d3202ce0.woff2",
+  "bytes": 2488,
+  "range": "U+02BB",
+  "scripts": [
+   "latn"
+  ],
+  "source": "4f11a31d4153f726",
+  "cutFrom": "Andika",
+  "licence": "text/OFL-andika.txt",
+  "copyright": "Copyright (c) 2004-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Andika\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Interface",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/confluence-interface-bold-latin-more-6359f0b548.woff2",
+  "bytes": 2524,
+  "range": "U+0308",
   "scripts": [
    "latn"
   ],
@@ -132,9 +340,25 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/confluence-interface-regular-latin-ext-84cde037a3.woff2",
-  "bytes": 19480,
-  "range": "U+0100-0130, U+0132-0148, U+014A-0151, U+0154-017F, U+02B0-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1E00-1E9F, U+1EF2-1EFF",
+  "file": "text/confluence-interface-regular-latin-ext-f92ea3c134.woff2",
+  "bytes": 4096,
+  "range": "U+0100-0101, U+0113, U+012B, U+0144, U+015F, U+0162, U+016B, U+02BD, U+02BF, U+1E24-1E25, U+1E29, U+1E63",
+  "scripts": [
+   "latn"
+  ],
+  "source": "0fffb3dd350d7001",
+  "cutFrom": "Andika",
+  "licence": "text/OFL-andika.txt",
+  "copyright": "Copyright (c) 2004-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Andika\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Interface",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/confluence-interface-regular-latin-more-9ede65aa14.woff2",
+  "bytes": 3100,
+  "range": "U+0219, U+0254, U+025B, U+0308",
   "scripts": [
    "latn"
   ],
@@ -148,9 +372,25 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/confluence-interface-bold-latin-ext-46f2ce92af.woff2",
-  "bytes": 19900,
-  "range": "U+0100-0130, U+0132-0148, U+014A-0151, U+0154-017F, U+02B0-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1E00-1E9F, U+1EF2-1EFF",
+  "file": "text/confluence-interface-bold-latin-ext-8175c8d095.woff2",
+  "bytes": 4144,
+  "range": "U+0100-0101, U+0113, U+012B, U+0144, U+015F, U+0162, U+016B, U+02BD, U+02BF, U+1E24-1E25, U+1E29, U+1E63",
+  "scripts": [
+   "latn"
+  ],
+  "source": "f168f96a97d142cf",
+  "cutFrom": "Andika",
+  "licence": "text/OFL-andika.txt",
+  "copyright": "Copyright (c) 2004-2022 SIL International (http://www.sil.org/) with Reserved Font Names \"Andika\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Interface",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/confluence-interface-bold-latin-more-554cca6579.woff2",
+  "bytes": 3068,
+  "range": "U+0219, U+0254, U+025B, U+0308",
   "scripts": [
    "latn"
   ],
@@ -163,17 +403,81 @@
   "family": "Confluence Arabic",
   "weight": "400",
   "style": "normal",
+  "subset": "latin",
+  "file": "text/confluence-arabic-regular-latin-eed7ebb842.woff2",
+  "bytes": 2948,
+  "range": "U+0020, U+0032-0034, U+0038",
+  "scripts": [
+   "arab"
+  ],
+  "source": "1de80bb611d0ed4f",
+  "cutFrom": "Harmattan",
+  "licence": "text/OFL-harmattan-google.txt",
+  "copyright": "Copyright (c) 2007-2008, The C&MA Guinea Fulbe Team; Copyright renewed 2011-2012, George W. Nuss (http://www.fulbefouta.com), with the Reserved Font Name \"Fouta\". Copyright (c) 2004-2025, SIL Global (https://www.sil.org), with Reserved Font Names 'Andika' and 'SIL'. Copyright (c) 2014-2025, SIL Global (https://www.sil.org/). with Reserved Font Names \"Harmattan\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Arabic",
+  "weight": "400",
+  "style": "normal",
+  "subset": "signs",
+  "file": "text/confluence-arabic-regular-signs-04f7e2a36f.woff2",
+  "bytes": 3132,
+  "range": "U+064F, U+25CC",
+  "scripts": [
+   "arab"
+  ],
+  "source": "1de80bb611d0ed4f",
+  "cutFrom": "Harmattan",
+  "licence": "text/OFL-harmattan-google.txt",
+  "copyright": "Copyright (c) 2007-2008, The C&MA Guinea Fulbe Team; Copyright renewed 2011-2012, George W. Nuss (http://www.fulbefouta.com), with the Reserved Font Name \"Fouta\". Copyright (c) 2004-2025, SIL Global (https://www.sil.org), with Reserved Font Names 'Andika' and 'SIL'. Copyright (c) 2014-2025, SIL Global (https://www.sil.org/). with Reserved Font Names \"Harmattan\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Arabic",
+  "weight": "400",
+  "style": "normal",
   "subset": "arab",
-  "file": "text/confluence-arabic-regular-arab-2c44432917.woff2",
-  "bytes": 133100,
-  "range": "U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+FD3E-FD3F, U+FDF2, U+FDFC-FDFF, U+10EC2-10EC7, U+10ED0, U+10EFA-10EFF",
+  "file": "text/confluence-arabic-regular-arab-c28663c3d5.woff2",
+  "bytes": 20588,
+  "range": "U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+200C-200F",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "280d659fe4918c68",
+  "source": "1de80bb611d0ed4f",
   "cutFrom": "Harmattan",
-  "licence": "text/OFL-harmattan.txt",
+  "licence": "text/OFL-harmattan-google.txt",
+  "copyright": "Copyright (c) 2007-2008, The C&MA Guinea Fulbe Team; Copyright renewed 2011-2012, George W. Nuss (http://www.fulbefouta.com), with the Reserved Font Name \"Fouta\". Copyright (c) 2004-2025, SIL Global (https://www.sil.org), with Reserved Font Names 'Andika' and 'SIL'. Copyright (c) 2014-2025, SIL Global (https://www.sil.org/). with Reserved Font Names \"Harmattan\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Arabic",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/confluence-arabic-bold-latin-f44b638edd.woff2",
+  "bytes": 2948,
+  "range": "U+0020, U+0032-0034, U+0038",
+  "scripts": [
+   "arab"
+  ],
+  "source": "9c91c1fb638e7eec",
+  "cutFrom": "Harmattan",
+  "licence": "text/OFL-harmattan-google.txt",
+  "copyright": "Copyright (c) 2007-2008, The C&MA Guinea Fulbe Team; Copyright renewed 2011-2012, George W. Nuss (http://www.fulbefouta.com), with the Reserved Font Name \"Fouta\". Copyright (c) 2004-2025, SIL Global (https://www.sil.org), with Reserved Font Names 'Andika' and 'SIL'. Copyright (c) 2014-2025, SIL Global (https://www.sil.org/). with Reserved Font Names \"Harmattan\" and \"SIL\"."
+ },
+ {
+  "family": "Confluence Arabic",
+  "weight": "700",
+  "style": "normal",
+  "subset": "signs",
+  "file": "text/confluence-arabic-bold-signs-849b33f6b3.woff2",
+  "bytes": 3104,
+  "range": "U+064F, U+25CC",
+  "scripts": [
+   "arab"
+  ],
+  "source": "9c91c1fb638e7eec",
+  "cutFrom": "Harmattan",
+  "licence": "text/OFL-harmattan-google.txt",
   "copyright": "Copyright (c) 2007-2008, The C&MA Guinea Fulbe Team; Copyright renewed 2011-2012, George W. Nuss (http://www.fulbefouta.com), with the Reserved Font Name \"Fouta\". Copyright (c) 2004-2025, SIL Global (https://www.sil.org), with Reserved Font Names 'Andika' and 'SIL'. Copyright (c) 2014-2025, SIL Global (https://www.sil.org/). with Reserved Font Names \"Harmattan\" and \"SIL\"."
  },
  {
@@ -181,26 +485,41 @@
   "weight": "700",
   "style": "normal",
   "subset": "arab",
-  "file": "text/confluence-arabic-bold-arab-4042913888.woff2",
-  "bytes": 128872,
-  "range": "U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+FD3E-FD3F, U+FDF2, U+FDFC-FDFF, U+10EC2-10EC7, U+10ED0, U+10EFA-10EFF",
+  "file": "text/confluence-arabic-bold-arab-ceb1c1ba3f.woff2",
+  "bytes": 21112,
+  "range": "U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+200C-200F",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "6c6ec36557a2ac7a",
+  "source": "9c91c1fb638e7eec",
   "cutFrom": "Harmattan",
-  "licence": "text/OFL-harmattan.txt",
+  "licence": "text/OFL-harmattan-google.txt",
   "copyright": "Copyright (c) 2007-2008, The C&MA Guinea Fulbe Team; Copyright renewed 2011-2012, George W. Nuss (http://www.fulbefouta.com), with the Reserved Font Name \"Fouta\". Copyright (c) 2004-2025, SIL Global (https://www.sil.org), with Reserved Font Names 'Andika' and 'SIL'. Copyright (c) 2014-2025, SIL Global (https://www.sil.org/). with Reserved Font Names \"Harmattan\" and \"SIL\"."
  },
  {
   "family": "Noto Sans Coptic",
   "weight": "400",
   "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-sans-coptic-regular-latin-ed299147e9.woff2",
+  "bytes": 2464,
+  "range": "U+0020, U+002C",
+  "scripts": [
+   "copt"
+  ],
+  "source": "eb16773f40503125",
+  "licence": "text/OFL-noto-sans-coptic.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/coptic)"
+ },
+ {
+  "family": "Noto Sans Coptic",
+  "weight": "400",
+  "style": "normal",
   "subset": "copt",
-  "file": "text/noto-sans-coptic-regular-copt-83050be3b0.woff2",
-  "bytes": 15876,
-  "range": "U+03E2-03EF, U+2C80-2CF3, U+2CF9-2CFF, U+102E0-102FB",
+  "file": "text/noto-sans-coptic-regular-copt-88e536720f.woff2",
+  "bytes": 4460,
+  "range": "U+03E3, U+03EF, U+2C81, U+2C85, U+2C87, U+2C89, U+2C8D, U+2C93, U+2C95, U+2C97, U+2C99, U+2C9B, U+2C9F, U+2CA3, U+2CA5, U+2CA7, U+2CA9, U+2CAD, U+2CB1, U+2CDF, U+2CE1, U+2CE3",
   "script": "copt",
   "scripts": [
    "copt"
@@ -214,9 +533,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "grek",
-  "file": "text/confluence-greek-regular-grek-9ceb6eb6e5.woff2",
-  "bytes": 16796,
-  "range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03E1, U+03F0-03FF",
+  "file": "text/confluence-greek-regular-grek-eb5c25390c.woff2",
+  "bytes": 8132,
+  "range": "U+0020, U+0390, U+0392, U+0396, U+0398, U+039A-039D, U+03A0, U+03A4, U+03A6, U+03AC-03AD, U+03AF, U+03B1-03B2, U+03B4-03B5, U+03B7-03C7, U+03C9, U+03CC-03CD",
   "script": "grek",
   "scripts": [
    "grek"
@@ -231,9 +550,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "grek",
-  "file": "text/confluence-greek-bold-grek-4a38c0fd97.woff2",
-  "bytes": 17744,
-  "range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03E1, U+03F0-03FF",
+  "file": "text/confluence-greek-bold-grek-099a0c88b1.woff2",
+  "bytes": 8320,
+  "range": "U+0020, U+0390, U+0392, U+0396, U+0398, U+039A-039D, U+03A0, U+03A4, U+03A6, U+03AC-03AD, U+03AF, U+03B1-03B2, U+03B4-03B5, U+03B7-03C7, U+03C9, U+03CC-03CD",
   "script": "grek",
   "scripts": [
    "grek"
@@ -265,9 +584,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "grek",
-  "file": "text/confluence-greek-regular-grek-94fb0c14d8.woff2",
-  "bytes": 8180,
-  "range": "U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+  "file": "text/confluence-greek-regular-grek-2a07f45177.woff2",
+  "bytes": 4268,
+  "range": "U+0020, U+1F08, U+1F18-1F19, U+1F70, U+1F78, U+1FC6, U+1FD2, U+1FD6, U+1FE6, U+1FF6",
   "script": "grek",
   "scripts": [
    "grek"
@@ -282,9 +601,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "grek",
-  "file": "text/confluence-greek-bold-grek-5a95866feb.woff2",
-  "bytes": 8560,
-  "range": "U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+  "file": "text/confluence-greek-bold-grek-8183e14694.woff2",
+  "bytes": 4336,
+  "range": "U+0020, U+1F08, U+1F18-1F19, U+1F70, U+1F78, U+1FC6, U+1FD2, U+1FD6, U+1FE6, U+1FF6",
   "script": "grek",
   "scripts": [
    "grek"

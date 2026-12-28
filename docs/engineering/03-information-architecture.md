@@ -1207,3 +1207,9 @@ its second reader first.
 - The browser check knows the services `search`, `texts` and `graph`; the three states of `map` need a fourth.
 - `homeOf` makes the address of a sister's page from the record's id. Egypt has an engine of its own, so each link
   to it must be tested once.
+
+## The trial gazetteer, 28 December 2026
+
+The 18 states point to five directions. The disputed region of Abyei has its own record and the town has a separate entry. The region keeps its contested flag. The two readers checked the account against the award, its dissent, the constitutions, the Kadugli agreement and the United Nations report. The five readings stand in the work order’s proof table.
+
+The trial has 534 places. Of these, 300 have a direction and 234 lack one. The report lists the reason for each gap. The trial includes places outside Sudan that other records name. The five percent limit remains open.

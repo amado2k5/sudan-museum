@@ -190,3 +190,7 @@ hold no record, and gives no count (`site/templates/help.ts`).
 
 **A ring of the coil with the focus** takes the colour of a link, as under the pointer. With fourteen rings the links
 stand side by side, and the check of the focus ring asks each of them to show the focus (`site/styles/base.css`).
+
+## The Arabic face in the trial gazetteer, 28 December 2026
+
+The Arabic names of places include Western digits. One spelling of Umbukole puts a vowel mark on a dotted circle. The earlier cut of Harmattan lacked the circle, and a separate font for that sign could not place the mark on it. The full regular and bold Harmattan 4.400 files from Google Fonts carry both characters. The museum keeps the licence with the sources and serves the smaller cuts under its own names. The heaviest page can load 157,456 bytes of typefaces against a limit of 256,000.
