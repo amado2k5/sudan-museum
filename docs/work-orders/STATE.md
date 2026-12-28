@@ -6,7 +6,7 @@ The last column holds the numbers of “Hand back” in one line.
 | ID | State | Pull request | Numbers |
 |---|---|---|---|
 | D-01 | in review | #35 | 14 rings, 5 chief places, 15 holders, 40 sources, 47 of 47 own files, 0 faults |
-| D-02 | open | | |
+| D-02 | in progress, ChatGPT, 28 December 2026 | | Trial with 18 states, 15 southern records and the separate contested region of Abyei. Both readers checked Abyei. The area assignments and the review of the import and its flags remain open. |
 | D-03 | open | | |
 | D-04 | open | | |
 | D-05 | open | | |

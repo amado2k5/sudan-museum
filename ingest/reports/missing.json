@@ -27,10 +27,10 @@
    "no_second_source": 15
   },
   "monument": {
-   "records": 5,
-   "no_date": 1,
+   "records": 6,
+   "no_date": 2,
    "no_place": 0,
-   "no_picture": 5,
+   "no_picture": 6,
    "no_licence": 0,
    "no_second_source": 0
   },
@@ -59,12 +59,12 @@
    "no_second_source": 0
   },
   "place": {
-   "records": 7,
-   "no_date": 7,
-   "no_place": 0,
-   "no_picture": 7,
+   "records": 534,
+   "no_date": 475,
+   "no_place": 37,
+   "no_picture": 534,
    "no_licence": 0,
-   "no_second_source": 0
+   "no_second_source": 417
   },
   "source": {
    "records": 40,

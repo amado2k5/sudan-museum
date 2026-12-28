@@ -4,23 +4,33 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "4221d07873c28108af68401700608944cf763da5464bb567cf75da50790daf1e",
+   "inputs": "1a12a4c22c4479872c52adf868012e3a5ab00ecada7617c44cc5c18082befab6",
    "after": ""
   },
   {
+   "name": "the-line-of-2011-and-the-borders",
+   "inputs": "dafcc0ea0f8102d8d5550342ab754c950dd6593766602222a40649eaa067e1db",
+   "after": "ecf1080fe52474237cc92a3d0a0ea9d95562ded957e841fd2af179a223a2b597"
+  },
+  {
+   "name": "south",
+   "inputs": "72da1e390434fa8fd8219aa923c183f7a7b37093c94d90e7d21caef2ff7db65d",
+   "after": "d77e4d0a782d39d68f72c558ee9b2d847d5e2c0a9213e034205bf53781aa0307"
+  },
+  {
+   "name": "places",
+   "inputs": "689e7a97373d2efba0008dc53715048fa3d255c86cad5932a24dffb869151a5e",
+   "after": "d7658bf33e630f968c074bbe58113e50f9904afddc306f062ab146df40482609"
+  },
+  {
    "name": "first-records",
-   "inputs": "fa5fd7563eaf06ff386339d19432d64218181aec39060f548e5133c45128fa0c",
-   "after": "99e544221094b674d6675a373e369fcaf52352525053f6415889bfcb86593dfc"
+   "inputs": "b9d31d1ac84f8d443302f37e7c1050b86de5ccf2de2cb094fcb082226bf97ce4",
+   "after": "a78f2ea82bd4475b32cc95bd682dda93fd4ecb42ad8cb5ccc214298428f63175"
   },
   {
    "name": "since-2003-and-the-war-since-2023",
-   "inputs": "39243aac342bfdbca2484e2ae3ddb7245ac80dfa734f5e3a2f85ee6799c9e7ea",
-   "after": "4b82682f3d38bbc9ddef1e90a980c27b98c8bd33bf470db58a3f41169b2e7749"
-  },
-  {
-   "name": "the-line-of-2011-and-the-borders",
-   "inputs": "ebcca5c5465974c891ccf7408cbfc81976d2afe4ab617c14799fff22d68c81fe",
-   "after": "9977ca21e85c2b4c96a14a0d9f5dcd6dce578f281a179e38857207e4b60c1192"
+   "inputs": "580208db97d3ce65fdbc43b19d0a27f4b9ab2c526f8c683f27cc79f318da89b1",
+   "after": "010a40b6dfb66f7e3e3be00a1089f5c0fdcc2128c6208d5d2eba2b93f3693617"
   }
  ]
 }

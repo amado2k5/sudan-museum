@@ -1,9 +1,14 @@
 {
  "about": "The Confluence, the museum of Sudan in the family of islam.museum. This is the thin slice: Old Dongola and the kingdom of Makuria.",
- "country": {"slug": "sudan", "name": "Sudan", "wikidata": "Q1049", "iso": "SD"},
+ "country": {
+  "slug": "sudan",
+  "name": "Sudan",
+  "wikidata": "Q1049",
+  "iso": "SD"
+ },
  "engine": {
-  "ref": "v0.1.8",
-  "sha": "add8358468b90c8e2ef9468c1e9e2886413ed806"
+  "ref": "338ee4ecbe4ba6f59aa60dbd0195f4eb244d1082",
+  "sha": "338ee4ecbe4ba6f59aa60dbd0195f4eb244d1082"
  },
  "opening": {
   "state": "filling",
@@ -15,24 +20,159 @@
  "title": "The Confluence",
  "short_title": "The Confluence",
  "tagline": "The history of Sudan, ring by ring and in five directions.",
- "themes": {"dark": "River night", "light": "Straw"},
+ "themes": {
+  "dark": "River night",
+  "light": "Straw"
+ },
  "scripts": [
-  {"id": "arab", "lang": "ar", "font": "Harmattan"},
-  {"id": "copt", "lang": "onw", "font": "Noto Sans Coptic"},
-  {"id": "grek", "lang": "grc", "font": "Gentium Plus"}
+  {
+   "id": "arab",
+   "lang": "ar",
+   "font": "Harmattan"
+  },
+  {
+   "id": "copt",
+   "lang": "onw",
+   "font": "Noto Sans Coptic"
+  },
+  {
+   "id": "grek",
+   "lang": "grc",
+   "font": "Gentium Plus"
+  }
  ],
  "map": {
-  "frame": [21.5, 3, 39, 23.5],
-  "outside": ["place/qasr-ibrim"],
+  "frame": [
+   21.5,
+   3,
+   39,
+   23.5
+  ],
+  "outside": [
+   "place/abu-dhabi",
+   "place/ajman",
+   "place/al-ain",
+   "place/alexandria",
+   "place/amman",
+   "place/argostoli",
+   "place/atar",
+   "place/athens",
+   "place/atlanta",
+   "place/baghdad",
+   "place/bamako",
+   "place/benin-city",
+   "place/bolu",
+   "place/brisbane",
+   "place/bucharest",
+   "place/buffalo",
+   "place/cairo",
+   "place/calgary",
+   "place/chicago",
+   "place/cincinnati",
+   "place/doha",
+   "place/dubai",
+   "place/dublin",
+   "place/flint",
+   "place/frankfurt",
+   "place/geneva",
+   "place/georgiyevsk",
+   "place/ghinda",
+   "place/glasgow",
+   "place/gulu-city",
+   "place/harare",
+   "place/hergigo",
+   "place/hermopolis",
+   "place/hurghada",
+   "place/inverness",
+   "place/ipswich",
+   "place/ismailia",
+   "place/istanbul",
+   "place/jeddah",
+   "place/jisr-az-zarqa",
+   "place/jizan",
+   "place/kampala",
+   "place/kastamonu",
+   "place/kingston",
+   "place/kousseri",
+   "place/krakow",
+   "place/la-rochelle",
+   "place/lafayette",
+   "place/london",
+   "place/louisville",
+   "place/lubeck",
+   "place/madison",
+   "place/massawa",
+   "place/mboro",
+   "place/mecca",
+   "place/melbourne",
+   "place/middlesbrough",
+   "place/minsk",
+   "place/miskolc",
+   "place/mumias",
+   "place/nairobi",
+   "place/najaf",
+   "place/nebbi",
+   "place/new-york-city",
+   "place/newton-abbot",
+   "place/north-nicosia",
+   "place/norwich",
+   "place/oklahoma-city",
+   "place/omaha",
+   "place/ottawa",
+   "place/overland-park",
+   "place/paris",
+   "place/perth",
+   "place/qasr-ibrim",
+   "place/rabat",
+   "place/riyadh",
+   "place/shamakhi",
+   "place/sharjah",
+   "place/sheffield",
+   "place/sibut",
+   "place/sparsholt",
+   "place/st-johns",
+   "place/st-neots",
+   "place/sydney",
+   "place/tbilisi",
+   "place/toronto",
+   "place/toulouse",
+   "place/tripoli",
+   "place/umm-bab",
+   "place/vedeno",
+   "place/walsham-le-willows",
+   "place/wellington",
+   "place/windsor",
+   "place/york"
+  ],
   "known": {
-   "north_of": ["place/dongola", "place/old-dongola"],
-   "east_of": ["place/old-dongola", "place/dongola"]
+   "north_of": [
+    "place/dongola",
+    "place/old-dongola"
+   ],
+   "east_of": [
+    "place/old-dongola",
+    "place/dongola"
+   ]
   }
  },
  "floors": {
-  "connections": 2, "same_point": 3, "chapter_words": 300, "chapter_citations": 5, "chapter_pages": 20,
-  "cornerstone_accounts": 1, "major_accounts": 0.5, "stories": 20, "guides": 50, "start_people": 40,
-  "typed_queries": 12, "min_nodes": 28, "min_pages": 60, "max_writes": 2000
+  "connections": 2,
+  "same_point": 3,
+  "chapter_words": 300,
+  "chapter_citations": 5,
+  "chapter_pages": 20,
+  "cornerstone_accounts": 1,
+  "major_accounts": 0.5,
+  "stories": 20,
+  "guides": 50,
+  "start_people": 40,
+  "typed_queries": 12,
+  "min_nodes": 28,
+  "min_pages": 60,
+  "max_writes": 2000
  },
- "budgets": {"scripts": 60000, "fonts": 256000}
+ "budgets": {
+  "scripts": 60000,
+  "fonts": 256000
+ }
 }

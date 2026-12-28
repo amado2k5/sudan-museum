@@ -1,8 +1,8 @@
 {
  "v": 1,
  "about": "Records of work order D-51, written by hand from single papers that were read in Chrome: Abyei.",
- "by": "Claude Opus 5.6",
- "model": "Claude Opus 5.6",
+ "by": "ChatGPT",
+ "model": "ChatGPT",
  "records": [
   {
    "id": "place/abyei",
@@ -21,20 +21,13 @@
    "flags": [
     "contested"
    ],
-   "rel": [
-    [
-     "in_area",
-     "area/south",
-     {
-      "s": 2
-     }
-    ]
-   ],
+   "rel": [],
    "x": {
     "frame": "separation-and-abyei",
     "s": {
      "desc": 1,
-     "tie": 0
+     "tie": 0,
+     "ext": 5
     }
    },
    "src": [
@@ -58,8 +51,19 @@
     {
      "id": "source/un-abyei-2011",
      "loc": "pages 1 to 3, paragraphs 2 to 9"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q336494"
     }
-   ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q336494",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   }
   }
  ]
 }

@@ -1,0 +1,863 @@
+{
+ "v": 1,
+ "by": "ChatGPT",
+ "model": "ChatGPT",
+ "about": "Places in South Sudan and the Jonglei Canal, with the museum’s southern direction.",
+ "records": [
+  {
+   "id": "place/kodok",
+   "kind": "town",
+   "label": "Kodok",
+   "desc": "The town once called Fashoda stands on the White Nile in Upper Nile State.",
+   "imp": 2,
+   "geo": [
+    9.8875,
+    32.11028
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "فشودة",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q1888763",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q1888763"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Kodok, revision 1393561206",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393561206"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/malakal",
+   "kind": "city",
+   "label": "Malakal",
+   "desc": "A city on the White Nile near the mouth of the Sobat.",
+   "imp": 2,
+   "geo": [
+    9.53333,
+    31.65
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "ملكال",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q220049",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q220049"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Malakal, revision 1384637772",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384637772"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/juba",
+   "kind": "city",
+   "label": "Juba",
+   "desc": "The capital of South Sudan, on the White Nile.",
+   "imp": 2,
+   "geo": [
+    4.85389,
+    31.5825
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "جوبا",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q1947",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q1947"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Juba, revision 1391767072",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391767072"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/bor",
+   "kind": "town",
+   "label": "Bor",
+   "desc": "The town is in Jonglei, on the east bank of the White Nile.",
+   "imp": 2,
+   "geo": [
+    6.21667,
+    31.55
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "بور",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q893274",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q893274"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Bor, South Sudan, revision 1390188580",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390188580"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/wau",
+   "kind": "city",
+   "label": "Wau",
+   "desc": "A city on the western bank of the Jur River in northwestern South Sudan.",
+   "imp": 2,
+   "geo": [
+    7.7,
+    27.98333
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "واو",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q276534",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q276534"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Wau, South Sudan, revision 1390207325",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390207325"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/rumbek",
+   "kind": "town",
+   "label": "Rumbek",
+   "desc": "The capital of Lakes State served for a time as the administrative capital of Southern Sudan.",
+   "imp": 2,
+   "geo": [
+    6.8,
+    29.68333
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "رمبيك",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q607336",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q607336"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Rumbek, revision 1386942359",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386942359"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/torit",
+   "kind": "town",
+   "label": "Torit",
+   "desc": "The seat of Torit County in Eastern Equatoria, in the southeast of South Sudan.",
+   "imp": 2,
+   "geo": [
+    4.41667,
+    32.56667
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "توريت",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q1010278",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q1010278"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Torit, revision 1390346299",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1390346299"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/renk",
+   "kind": "town",
+   "label": "Renk",
+   "desc": "A town in Upper Nile State near the border with Sudan.",
+   "imp": 2,
+   "geo": [
+    11.74306,
+    32.80472
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "الرنك",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q775361",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q775361"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Renk, South Sudan, revision 1377398089",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377398089"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/nasir",
+   "kind": "town",
+   "label": "Nasir",
+   "desc": "A town on the Sobat in Upper Nile State.",
+   "imp": 2,
+   "geo": [
+    8.6,
+    33.06667
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "الناصر",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q1965843",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q1965843"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Nasir, South Sudan, revision 1384638116",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384638116"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/gondokoro",
+   "kind": "former-settlement",
+   "label": "Gondokoro",
+   "desc": "The former trading station stood on the east bank of the White Nile near Juba.",
+   "imp": 2,
+   "geo": [
+    4.9,
+    31.66667
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "غندكرو",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q1391631",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q1391631"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Gondokoro, revision 1384341432",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1384341432"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/sudd",
+   "kind": "region",
+   "label": "The Sudd",
+   "desc": "A wetland formed by the Bahr al-Jabal reach of the White Nile.",
+   "imp": 2,
+   "geo": [
+    8,
+    31
+   ],
+   "geop": "centroid",
+   "names": [
+    {
+     "t": "بحر الجبل",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q654544",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q654544"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Sudd, revision 1391147598",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391147598"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/sobat-river",
+   "kind": "river",
+   "label": "Sobat River",
+   "desc": "An eastern tributary of the White Nile in the Greater Upper Nile region.",
+   "imp": 2,
+   "geo": [
+    9.37056,
+    31.54778
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "نهر السوباط",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q821911",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q821911"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Sobat River, revision 1367944574",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1367944574"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/boma-national-park",
+   "kind": "protected-area",
+   "label": "Boma National Park",
+   "desc": "A protected area on the grasslands of eastern South Sudan near Ethiopia.",
+   "imp": 2,
+   "geo": [
+    6.489,
+    33.914
+   ],
+   "geop": "centroid",
+   "names": [
+    {
+     "t": "حديقة بوما الوطنية",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q891743",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q891743"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Boma National Park, revision 1366160248",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1366160248"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "monument/jonglei-canal",
+   "kind": "water-work",
+   "label": "Jonglei Canal",
+   "desc": "Work began in 1978 on a canal to carry water past the Sudd. The canal remains unfinished.",
+   "imp": 2,
+   "geo": [
+    7.01306,
+    31.50806
+   ],
+   "geop": "exact",
+   "names": [
+    {
+     "t": "قناة جونقلي",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q890162",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q890162"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Jonglei Canal, revision 1386402997",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1386402997"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  },
+  {
+   "id": "place/upper-nile",
+   "kind": "province",
+   "label": "Upper Nile",
+   "desc": "The White Nile flows through this state of South Sudan.",
+   "imp": 2,
+   "geo": [
+    9.53333,
+    32.66667
+   ],
+   "geop": "centroid",
+   "names": [
+    {
+     "t": "أعالي النيل",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/south",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "ext": {
+    "wikidata": {
+     "id": "Q487702",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q487702"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "Upper Nile (state), revision 1377147507",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377147507"
+    },
+    {
+     "id": "source/sudan-museum",
+     "loc": "The directions of the museum"
+    }
+   ]
+  }
+ ]
+}

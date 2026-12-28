@@ -2,11 +2,151 @@
  "about": "The units of government. The thin slice names one state, from Wikidata; the others, and the localities, follow with the first import of places.",
  "unit_key": "unit",
  "levels": [
-  {"kind": "country", "rank": 5},
-  {"kind": "state-of-sudan", "rank": 4, "words": ["State"]},
-  {"kind": "locality", "rank": 3, "words": ["Locality"]}
+  {
+   "kind": "country",
+   "rank": 5
+  },
+  {
+   "kind": "state-of-sudan",
+   "rank": 4,
+   "words": [
+    "State"
+   ]
+  },
+  {
+   "kind": "locality",
+   "rank": 3,
+   "words": [
+    "Locality"
+   ]
+  }
  ],
  "units": [
-  {"unit": "northern", "kind": "state-of-sudan", "name": "Northern State"}
+  {
+   "unit": "northern",
+   "kind": "state-of-sudan",
+   "name": "Northern State",
+   "item": "Q310118",
+   "record": "place/northern-state"
+  },
+  {
+   "unit": "river-nile",
+   "kind": "state-of-sudan",
+   "name": "River Nile",
+   "item": "Q849297",
+   "record": "place/river-nile"
+  },
+  {
+   "unit": "red-sea",
+   "kind": "state-of-sudan",
+   "name": "Red Sea",
+   "item": "Q310120",
+   "record": "place/red-sea-state-of-sudan"
+  },
+  {
+   "unit": "kassala",
+   "kind": "state-of-sudan",
+   "name": "Kassala",
+   "item": "Q954963",
+   "record": "place/kassala-state-of-sudan"
+  },
+  {
+   "unit": "gedaref",
+   "kind": "state-of-sudan",
+   "name": "Al Qadarif",
+   "item": "Q309478",
+   "record": "place/al-qadarif"
+  },
+  {
+   "unit": "khartoum",
+   "kind": "state-of-sudan",
+   "name": "Khartoum",
+   "item": "Q310385",
+   "record": "place/khartoum-state-of-sudan"
+  },
+  {
+   "unit": "gezira",
+   "kind": "state-of-sudan",
+   "name": "Gezira",
+   "item": "Q309469",
+   "record": "place/gezira"
+  },
+  {
+   "unit": "sennar",
+   "kind": "state-of-sudan",
+   "name": "Sennar",
+   "item": "Q865534",
+   "record": "place/sennar"
+  },
+  {
+   "unit": "blue-nile",
+   "kind": "state-of-sudan",
+   "name": "Blue Nile State",
+   "item": "Q309489",
+   "record": "place/blue-nile-state"
+  },
+  {
+   "unit": "white-nile",
+   "kind": "state-of-sudan",
+   "name": "White Nile",
+   "item": "Q311371",
+   "record": "place/white-nile-state-of-sudan"
+  },
+  {
+   "unit": "north-kordofan",
+   "kind": "state-of-sudan",
+   "name": "North Kordofan",
+   "item": "Q864093",
+   "record": "place/north-kordofan"
+  },
+  {
+   "unit": "south-kordofan",
+   "kind": "state-of-sudan",
+   "name": "South Kordofan",
+   "item": "Q465490",
+   "record": "place/south-kordofan"
+  },
+  {
+   "unit": "west-kordofan",
+   "kind": "state-of-sudan",
+   "name": "West Kordofan",
+   "item": "Q536396",
+   "record": "place/west-kordofan"
+  },
+  {
+   "unit": "north-darfur",
+   "kind": "state-of-sudan",
+   "name": "North Darfur",
+   "item": "Q688306",
+   "record": "place/north-darfur"
+  },
+  {
+   "unit": "west-darfur",
+   "kind": "state-of-sudan",
+   "name": "West Darfur",
+   "item": "Q846331",
+   "record": "place/west-darfur"
+  },
+  {
+   "unit": "central-darfur",
+   "kind": "state-of-sudan",
+   "name": "Central Darfur",
+   "item": "Q4116493",
+   "record": "place/central-darfur"
+  },
+  {
+   "unit": "south-darfur",
+   "kind": "state-of-sudan",
+   "name": "South Darfur",
+   "item": "Q838778",
+   "record": "place/south-darfur"
+  },
+  {
+   "unit": "east-darfur",
+   "kind": "state-of-sudan",
+   "name": "East Darfur",
+   "item": "Q3545641",
+   "record": "place/east-darfur"
+  }
  ]
 }

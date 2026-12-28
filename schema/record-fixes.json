@@ -1,0 +1,967 @@
+{
+ "about": "Places whose administrative chain gives no single area. The museum uses the recorded point and the dated ADM1 outline.",
+ "leftOut": [],
+ "labels": [],
+ "words": [],
+ "descs": [],
+ "dates": [],
+ "rels": [
+  {
+   "wikidata": "Q4666519",
+   "label": "Abekr",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, West Kordofan"
+   },
+   "says": "The point 12.71667, 28.91667 falls inside the West Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q4667608",
+   "label": "Abidiya",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, River Nile"
+   },
+   "says": "The point 18.23333, 33.95 falls inside the River Nile shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q126888589",
+   "label": "Abu Jaradil",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, South Darfur"
+   },
+   "says": "The point 10.91917, 22.91694 falls inside the South Darfur shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q405860",
+   "label": "Ain Farah",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, North Darfur"
+   },
+   "says": "The point 14.26571, 24.31615 falls inside the North Darfur shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q421454",
+   "label": "Aksha",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 21.08333, 30.709 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q40379912",
+   "label": "Al Hosh (Sudan)",
+   "pred": "in_area",
+   "target": "area/between-the-niles",
+   "targetLabel": "The land between the Niles",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Gezira"
+   },
+   "says": "The point 14.0967, 33.4882 falls inside the Gezira shape in the 2020 file. The museum assigns it to The land between the Niles."
+  },
+  {
+   "wikidata": "Q135246069",
+   "label": "Al-Masoudiya",
+   "pred": "in_area",
+   "target": "area/between-the-niles",
+   "targetLabel": "The land between the Niles",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Gezira"
+   },
+   "says": "The point 15.30722, 32.86472 falls inside the Gezira shape in the 2020 file. The museum assigns it to The land between the Niles."
+  },
+  {
+   "wikidata": "Q131995360",
+   "label": "Al Zorg",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, North Darfur"
+   },
+   "says": "The point 15.091, 24.832 falls inside the North Darfur shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q454756",
+   "label": "Amara, Nubia",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 20.83333, 30.38333 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q2480948",
+   "label": "Angereb River",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Gedaref"
+   },
+   "says": "The point 13.8794, 36.1069 falls inside the Gedaref shape in the 2020 file. The museum assigns it to The east."
+  },
+  {
+   "wikidata": "Q4789629",
+   "label": "Argo Island",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 19.41667, 30.45 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q31889768",
+   "label": "Artul",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, River Nile"
+   },
+   "says": "The point 18.86667, 33.51667 falls inside the River Nile shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q104880926",
+   "label": "Ashma",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, South Darfur"
+   },
+   "says": "The point 12.03639, 24.87694 falls inside the South Darfur shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q753897",
+   "label": "Atbarah River",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, River Nile"
+   },
+   "says": "The point 17.67833, 33.97194 falls inside the River Nile shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q808239",
+   "label": "Barka River",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Red Sea"
+   },
+   "says": "The point 18.25, 37.63333 falls inside the Red Sea shape in the 2020 file. The museum assigns it to The east."
+  },
+  {
+   "wikidata": "Q809738",
+   "label": "Basa",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, River Nile"
+   },
+   "says": "The point 16.69978, 33.98341 falls inside the River Nile shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q16122766",
+   "label": "Baw",
+   "pred": "in_area",
+   "target": "area/between-the-niles",
+   "targetLabel": "The land between the Niles",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Blue Nile"
+   },
+   "says": "The point 11.28333, 34.1 falls inside the Blue Nile shape in the 2020 file. The museum assigns it to The land between the Niles."
+  },
+  {
+   "wikidata": "Q812630",
+   "label": "Bayuda Desert",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, River Nile"
+   },
+   "says": "The point 18.33333, 32.75 falls inside the River Nile shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q2892737",
+   "label": "Bayuda Volcanic Field",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, River Nile"
+   },
+   "says": "The point 18.33333, 32.75 falls inside the River Nile shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q4881046",
+   "label": "Beida",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, West Darfur"
+   },
+   "says": "The point 12.71111, 21.88889 falls inside the West Darfur shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q1152173",
+   "label": "Berenice Panchrysos",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Red Sea"
+   },
+   "says": "The point 21.9473, 35.1396 falls inside the Red Sea shape in the 2020 file. The museum assigns it to The east."
+  },
+  {
+   "wikidata": "Q882739",
+   "label": "Blue Nile",
+   "pred": "in_area",
+   "target": "area/between-the-niles",
+   "targetLabel": "The land between the Niles",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Khartoum"
+   },
+   "says": "The point 15.62361, 32.50194 falls inside the Khartoum shape in the 2020 file. The museum assigns it to The land between the Niles."
+  },
+  {
+   "wikidata": "Q5000276",
+   "label": "Buronga",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Central Darfur"
+   },
+   "says": "The point 11.96667, 23.25 falls inside the Central Darfur shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q124504687",
+   "label": "Deim Mansour",
+   "pred": "in_area",
+   "target": "area/between-the-niles",
+   "targetLabel": "The land between the Niles",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Blue Nile"
+   },
+   "says": "The point 10.5, 34.28333 falls inside the Blue Nile shape in the 2020 file. The museum assigns it to The land between the Niles."
+  },
+  {
+   "wikidata": "Q2604961",
+   "label": "Dinder River",
+   "pred": "in_area",
+   "target": "area/between-the-niles",
+   "targetLabel": "The land between the Niles",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Gezira"
+   },
+   "says": "The point 14.1, 33.66667 falls inside the Gezira shape in the 2020 file. The museum assigns it to The land between the Niles."
+  },
+  {
+   "wikidata": "Q25550460",
+   "label": "djebel oda",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Red Sea"
+   },
+   "says": "The point 20.34432, 36.66963 falls inside the Red Sea shape in the 2020 file. The museum assigns it to The east."
+  },
+  {
+   "wikidata": "Q5351312",
+   "label": "El Gebir",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, North Kordofan"
+   },
+   "says": "The point 13.71667, 29.81667 falls inside the North Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q5351483",
+   "label": "El Khandaq",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 18.6, 30.56667 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q124613677",
+   "label": "El Tagola",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, South Kordofan"
+   },
+   "says": "The point 10.845, 30.41278 falls inside the South Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q584387",
+   "label": "Faras",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 22.2, 31.46 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q1491628",
+   "label": "Gala Abu Ahmed",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 17.76667, 29.91778 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q11923758",
+   "label": "Gammai",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 21.75987, 31.22797 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q15111317",
+   "label": "Gebel al-Ain",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 16.58333, 29.25 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q139553086",
+   "label": "Hamrat El Sheikh",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, North Kordofan"
+   },
+   "says": "The point 14.6375, 27.97361 falls inside the North Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q1618673",
+   "label": "Hillat al-Arab",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 18.50683, 31.81547 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q4788985",
+   "label": "Ibrah River",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, South Darfur"
+   },
+   "says": "The point 10.6, 24.96667 falls inside the South Darfur shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q345128",
+   "label": "Jebel Dair",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, North Kordofan"
+   },
+   "says": "The point 12.44, 30.65 falls inside the North Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q6172523",
+   "label": "Jebel Umm Arafieb",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, River Nile"
+   },
+   "says": "The point 18.16667, 33.83333 falls inside the River Nile shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q124548070",
+   "label": "Karkaraya",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, South Kordofan"
+   },
+   "says": "The point 11.28889, 29.91139 falls inside the South Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q1341882",
+   "label": "Kawa",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 19.10194, 30.52611 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q2345160",
+   "label": "Khashm El Girba",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Kassala"
+   },
+   "says": "The point 14.96667, 35.91667 falls inside the Kassala shape in the 2020 file. The museum assigns it to The east."
+  },
+  {
+   "wikidata": "Q1740667",
+   "label": "Khor Shingawi",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 18.55972, 32.1425 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q867052",
+   "label": "Kordofan",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, West Kordofan"
+   },
+   "says": "The point 13, 29.5 falls inside the West Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q1412494",
+   "label": "Lake Ptolemy",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, North Darfur"
+   },
+   "says": "The point 19.5, 26 falls inside the North Darfur shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q1474323",
+   "label": "Mareb River",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Kassala"
+   },
+   "says": "The point 16.06667, 36.26667 falls inside the Kassala shape in the 2020 file. The museum assigns it to The east."
+  },
+  {
+   "wikidata": "Q886772",
+   "label": "Marrah Mountains",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, South Darfur"
+   },
+   "says": "The point 12.95, 24.27 falls inside the South Darfur shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q168588",
+   "label": "Meinarti",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 21.00694, 30.57778 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q1571695",
+   "label": "Mirgissa",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 21.81667, 31.16667 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q12247905",
+   "label": "Nebelat el Hagana",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, West Kordofan"
+   },
+   "says": "The point 13.21667, 29.03333 falls inside the West Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q3178923",
+   "label": "New Halfa Scheme",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Kassala"
+   },
+   "says": "The point 15.20333, 35.61389 falls inside the Kassala shape in the 2020 file. The museum assigns it to The east."
+  },
+  {
+   "wikidata": "Q3392",
+   "label": "Nile",
+   "pred": "in_area",
+   "target": "area/between-the-niles",
+   "targetLabel": "The land between the Niles",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Khartoum"
+   },
+   "says": "The point 15.64014, 32.5055 falls inside the Khartoum shape in the 2020 file. The museum assigns it to The land between the Niles."
+  },
+  {
+   "wikidata": "Q14210054",
+   "label": "Northern Sudan",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 17.73, 31.66 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q1129989",
+   "label": "Nuba Mountains",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, South Kordofan"
+   },
+   "says": "The point 12, 30.75 falls inside the South Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q135028",
+   "label": "Nubia",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 18.9508, 32.2558 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q464909",
+   "label": "Nubian Desert",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, River Nile"
+   },
+   "says": "The point 20.5, 33 falls inside the River Nile shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q12241836",
+   "label": "Om Dom",
+   "pred": "in_area",
+   "target": "area/between-the-niles",
+   "targetLabel": "The land between the Niles",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Khartoum"
+   },
+   "says": "The point 15.53444, 32.62603 falls inside the Khartoum shape in the 2020 file. The museum assigns it to The land between the Niles."
+  },
+  {
+   "wikidata": "Q7257098",
+   "label": "Ptolemais Theron",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Red Sea"
+   },
+   "says": "The point 18.5826, 37.88544 falls inside the Red Sea shape in the 2020 file. The museum assigns it to The east."
+  },
+  {
+   "wikidata": "Q7396467",
+   "label": "Sabu, Sudan",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 19.93333, 30.55 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q12219075",
+   "label": "Shambat",
+   "pred": "in_area",
+   "target": "area/between-the-niles",
+   "targetLabel": "The land between the Niles",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Khartoum"
+   },
+   "says": "The point 15.66667, 32.53333 falls inside the Khartoum shape in the 2020 file. The museum assigns it to The land between the Niles."
+  },
+  {
+   "wikidata": "Q124504673",
+   "label": "Taiba, Gezira State",
+   "pred": "in_area",
+   "target": "area/between-the-niles",
+   "targetLabel": "The land between the Niles",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Gezira"
+   },
+   "says": "The point 14.48333, 33.43333 falls inside the Gezira shape in the 2020 file. The museum assigns it to The land between the Niles."
+  },
+  {
+   "wikidata": "Q843308",
+   "label": "Tekezé River",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Gedaref"
+   },
+   "says": "The point 14.34167, 35.85361 falls inside the Gedaref shape in the 2020 file. The museum assigns it to The east."
+  },
+  {
+   "wikidata": "Q1457296",
+   "label": "Tombos",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 19.7, 30.38333 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q124548965",
+   "label": "Um Heitan",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, South Kordofan"
+   },
+   "says": "The point 11.48972, 30.06611 falls inside the South Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q7881441",
+   "label": "Umbukole",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 18.06722, 31.515 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q7881642",
+   "label": "Umm Qantur",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, North Kordofan"
+   },
+   "says": "The point 14.2833, 31.3667 falls inside the North Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q2538648",
+   "label": "Wad ban Naqa",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, River Nile"
+   },
+   "says": "The point 16.51111, 33.11222 falls inside the River Nile shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q7959203",
+   "label": "Wadi Abu Dom",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 18.41061, 31.99031 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q15134247",
+   "label": "Wadi al-Melik",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 18.05, 30.95 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q2538740",
+   "label": "Wadi Howar",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 18.05722, 30.94869 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  },
+  {
+   "wikidata": "Q11955063",
+   "label": "Wadi Muqaddam",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, North Kordofan"
+   },
+   "says": "The point 15.5091, 31.88049 falls inside the North Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q4814791",
+   "label": "White Nile",
+   "pred": "in_area",
+   "target": "area/between-the-niles",
+   "targetLabel": "The land between the Niles",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Khartoum"
+   },
+   "says": "The point 15.62361, 32.50194 falls inside the Khartoum shape in the 2020 file. The museum assigns it to The land between the Niles."
+  },
+  {
+   "wikidata": "Q14946325",
+   "label": "Zankor",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, West Kordofan"
+   },
+   "says": "The point 13.85917, 27.96306 falls inside the West Kordofan shape in the 2020 file. The museum assigns it to The west."
+  },
+  {
+   "wikidata": "Q229610",
+   "label": "Zuma",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2020 ADM1, Northern"
+   },
+   "says": "The point 18.36667, 31.75 falls inside the Northern shape in the 2020 file. The museum assigns it to The north."
+  }
+ ],
+ "names": [],
+ "notes": [],
+ "texts": [],
+ "wikidataOf": [],
+ "imSame": [],
+ "onePerson": [],
+ "pleiadesOf": [],
+ "former": []
+}
