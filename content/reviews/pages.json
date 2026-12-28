@@ -39,9 +39,9 @@
   },
   {
    "id": "place/abyei",
-   "reader": "Claude Opus 5.6, reader A",
-   "date": "2026-12-27",
-   "saw": "a4026e3feec017383ee92009a71217f273614c21bd10991872fb1b3fe10bc27b",
+   "reader": "GPT-6, reader A",
+   "date": "2026-12-28",
+   "saw": "5d341a9fe251c580645681d431df40d2b0f638879cbb9e806a2b2bccd80e70d9",
    "answers": {
     "left_out": "gap-stated",
     "labels": "right-and-in-order",
@@ -49,10 +49,10 @@
     "hard_block": "no-organisation",
     "pictures": "no-picture"
    },
-   "note": "Opened in Chrome: S/2008/485, S/2011/451, the constitution of South Sudan 2011. Award, dissent and Kadugli agreement read as machine-read text of the cited pages; Sudan's constitution opened in the first round.",
+   "note": "Both readers checked the award, dissent and joint Kadugli agreement, the two constitutions and the UN account. The agreement leaves political questions open. Longer accounts in the communities’ own words and a named casualty list are missing.",
    "second": {
-    "reader": "Claude Opus 5.6, reader B",
-    "date": "2026-12-27"
+    "reader": "GPT-6, reader B",
+    "date": "2026-12-28"
    }
   },
   {
