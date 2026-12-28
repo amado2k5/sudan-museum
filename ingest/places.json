@@ -1,0 +1,96 @@
+{
+ "v": 1,
+ "floor": "A",
+ "max_records": 20000,
+ "nature_wikipedias": 5,
+ "pleiades_only": true,
+ "join_km": {
+  "pleiades": 25,
+  "thurayya": 10,
+  "same_name": 3
+ },
+ "units": null,
+ "hold_types": [],
+ "keep": [
+  [
+   "Q536396",
+   "West Kordofan",
+   "One of the eighteen states in the administrative list."
+  ],
+  [
+   "Q3545641",
+   "East Darfur",
+   "One of the eighteen states in the administrative list."
+  ],
+  [
+   "Q311371",
+   "White Nile",
+   "One of the eighteen states in the administrative list."
+  ]
+ ],
+ "leave_out": [],
+ "contested": [
+  [
+   "Q336494",
+   "Abyei",
+   "The final status of Abyei remains unsettled."
+  ]
+ ],
+ "name_languages": {
+  "en": [
+   "Latn"
+  ],
+  "fur": [
+   "Latn"
+  ],
+  "zag": [
+   "Latn"
+  ],
+  "din": [
+   "Latn"
+  ],
+  "nus": [
+   "Latn"
+  ],
+  "shk": [
+   "Latn"
+  ],
+  "ar": [
+   "Arab"
+  ],
+  "bej": [
+   "Latn",
+   "Arab"
+  ],
+  "fia": [
+   "Latn",
+   "Copt"
+  ],
+  "onw": [
+   "Copt"
+  ],
+  "cop": [
+   "Copt"
+  ],
+  "grc": [
+   "Grek"
+  ],
+  "egy": [
+   "Egyp"
+  ],
+  "xmr": [
+   "Mero",
+   "Merc"
+  ]
+ },
+ "expect": {
+  "records": 325,
+  "within": 0.15
+ },
+ "hold_points": [
+  [
+   "Q23406",
+   "The point represents the whole Red Sea and lies outside the frame. The state has its own position."
+  ]
+ ]
+}

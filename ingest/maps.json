@@ -1,0 +1,79 @@
+{
+ "units": [
+  "places/admin-divisions/geoBoundaries-SDN-ADM1.geojson"
+ ],
+ "pairs": [
+  {
+   "shape": "Gezira",
+   "place": "place/gezira"
+  },
+  {
+   "shape": "Blue Nile",
+   "place": "place/blue-nile-state"
+  },
+  {
+   "shape": "Central Darfur",
+   "place": "place/central-darfur"
+  },
+  {
+   "shape": "East Darfur",
+   "place": "place/east-darfur"
+  },
+  {
+   "shape": "Gedaref",
+   "place": "place/al-qadarif"
+  },
+  {
+   "shape": "Kassala",
+   "place": "place/kassala-state-of-sudan"
+  },
+  {
+   "shape": "Khartoum",
+   "place": "place/khartoum-state-of-sudan"
+  },
+  {
+   "shape": "North Darfur",
+   "place": "place/north-darfur"
+  },
+  {
+   "shape": "North Kordofan",
+   "place": "place/north-kordofan"
+  },
+  {
+   "shape": "Northern",
+   "place": "place/northern-state"
+  },
+  {
+   "shape": "Red Sea",
+   "place": "place/red-sea-state-of-sudan"
+  },
+  {
+   "shape": "River Nile",
+   "place": "place/river-nile"
+  },
+  {
+   "shape": "Sennar",
+   "place": "place/sennar"
+  },
+  {
+   "shape": "South Darfur",
+   "place": "place/south-darfur"
+  },
+  {
+   "shape": "South Kordofan",
+   "place": "place/south-kordofan"
+  },
+  {
+   "shape": "West Darfur",
+   "place": "place/west-darfur"
+  },
+  {
+   "shape": "West Kordofan",
+   "place": "place/west-kordofan"
+  },
+  {
+   "shape": "White Nile",
+   "place": "place/white-nile-state-of-sudan"
+  }
+ ]
+}

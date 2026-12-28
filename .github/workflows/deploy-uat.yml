@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   deploy-uat:
-    uses: amado2k5/museum-engine/.github/workflows/deploy-uat.yml@v0.1.8
+    uses: amado2k5/museum-engine/.github/workflows/deploy-uat.yml@0f0c9b1a8ec8956da38374cdf174bf20e8eb9303
     with:
       plan_only: ${{ inputs.plan_only }}
       max_writes: ${{ inputs.max_writes }}

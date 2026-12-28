@@ -169,6 +169,26 @@
    ],
    "covers": "ﷺ",
    "licence": "OFL-scheherazade-new.txt"
+  },
+  {
+   "family": "Gentium Plus",
+   "file": "gentium-plus-greek-ext-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "grek"
+   ],
+   "licence": "OFL-gentium-plus.txt"
+  },
+  {
+   "family": "Gentium Plus",
+   "file": "gentium-plus-greek-ext-700-normal.woff2",
+   "weight": "700",
+   "style": "normal",
+   "subsets": [
+    "grek"
+   ],
+   "licence": "OFL-gentium-plus.txt"
   }
  ]
 }
