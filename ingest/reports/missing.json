@@ -51,10 +51,10 @@
    "no_second_source": 0
   },
   "person": {
-   "records": 7,
+   "records": 11,
    "no_date": 6,
-   "no_place": 0,
-   "no_picture": 7,
+   "no_place": 4,
+   "no_picture": 11,
    "no_licence": 0,
    "no_second_source": 0
   },
@@ -67,12 +67,12 @@
    "no_second_source": 417
   },
   "source": {
-   "records": 40,
-   "no_date": 40,
-   "no_place": 40,
-   "no_picture": 40,
+   "records": 52,
+   "no_date": 52,
+   "no_place": 52,
+   "no_picture": 52,
    "no_licence": 0,
-   "no_second_source": 40
+   "no_second_source": 52
   },
   "state": {
    "records": 3,
