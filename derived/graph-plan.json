@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "sudan",
- "rev": "d724a964c78d7690",
+ "rev": "8f27b0e88bc4fcac",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,8 +11,8 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 634,
- "nodes": 594,
+ "records": 650,
+ "nodes": 598,
  "relationships": 259,
  "used_percent": {
   "nodes": 0.3,
@@ -25,7 +25,7 @@
   "Monument": 6,
   "Object": 3,
   "Period": 14,
-  "Person": 7,
+  "Person": 11,
   "Place": 534,
   "State": 3,
   "Topic": 1,
@@ -57,8 +57,8 @@
   },
   {
    "name": "states, people, texts, subjects",
-   "records": 1,
-   "loaded": 1,
+   "records": 5,
+   "loaded": 5,
    "left_out": 0
   },
   {
@@ -82,7 +82,7 @@
  ],
  "left_out": {
   "never": {
-   "source": 40
+   "source": 52
   },
   "no_step": 0,
   "cut": 0,

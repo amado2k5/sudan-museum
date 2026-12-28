@@ -4,9 +4,9 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/confluence-text-italic-latin-eac77d4384.woff2",
-  "bytes": 15132,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/confluence-text-italic-latin-09cd1dd67d.woff2",
+  "bytes": 15172,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013-2014, U+2018-2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -52,9 +52,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/confluence-text-regular-latin-0ef8fe9037.woff2",
-  "bytes": 14116,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/confluence-text-regular-latin-180e0fce08.woff2",
+  "bytes": 14160,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013-2014, U+2018-2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -100,9 +100,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/confluence-text-bold-latin-3ee2e4e47f.woff2",
-  "bytes": 13968,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/confluence-text-bold-latin-8335a87fda.woff2",
+  "bytes": 14040,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013-2014, U+2018-2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -244,9 +244,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/confluence-interface-regular-latin-ebbf8d3b97.woff2",
-  "bytes": 11896,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/confluence-interface-regular-latin-8e83d8f452.woff2",
+  "bytes": 11912,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013-2014, U+2018-2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -292,9 +292,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/confluence-interface-bold-latin-c4a8d17aac.woff2",
-  "bytes": 11984,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013, U+2018-2019, U+201C-201D",
+  "file": "text/confluence-interface-bold-latin-125d348ac5.woff2",
+  "bytes": 12004,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00E0-00E1, U+00E8-00EB, U+00EE-00EF, U+00F3, U+00FC, U+2013-2014, U+2018-2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -404,9 +404,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/confluence-arabic-regular-latin-eed7ebb842.woff2",
-  "bytes": 2948,
-  "range": "U+0020, U+0032-0034, U+0038",
+  "file": "text/confluence-arabic-regular-latin-15e23eafb0.woff2",
+  "bytes": 3236,
+  "range": "U+0020, U+002D, U+002F-0036, U+0038, U+2014",
   "scripts": [
    "arab"
   ],
@@ -436,9 +436,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/confluence-arabic-regular-arab-c28663c3d5.woff2",
-  "bytes": 20588,
-  "range": "U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+200C-200F",
+  "file": "text/confluence-arabic-regular-arab-d46e8d9f32.woff2",
+  "bytes": 20728,
+  "range": "U+060C, U+061B, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+200C-200F",
   "script": "arab",
   "scripts": [
    "arab"
@@ -453,9 +453,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/confluence-arabic-bold-latin-f44b638edd.woff2",
-  "bytes": 2948,
-  "range": "U+0020, U+0032-0034, U+0038",
+  "file": "text/confluence-arabic-bold-latin-e81cf55540.woff2",
+  "bytes": 3248,
+  "range": "U+0020, U+002D, U+002F-0036, U+0038, U+2014",
   "scripts": [
    "arab"
   ],
@@ -485,9 +485,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "arab",
-  "file": "text/confluence-arabic-bold-arab-ceb1c1ba3f.woff2",
-  "bytes": 21112,
-  "range": "U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+200C-200F",
+  "file": "text/confluence-arabic-bold-arab-6bf02a91cc.woff2",
+  "bytes": 21216,
+  "range": "U+060C, U+061B, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+200C-200F",
   "script": "arab",
   "scripts": [
    "arab"

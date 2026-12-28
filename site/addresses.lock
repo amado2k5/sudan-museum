@@ -48,9 +48,11 @@
 /by-name/person/
 /by-name/person/a/
 /by-name/person/g/
+/by-name/person/j/
 /by-name/person/k/
 /by-name/person/m/
 /by-name/person/q/
+/by-name/person/s/
 /by-name/person/z/
 /by-name/place/
 /by-name/place/a/
@@ -119,6 +121,7 @@
 /by-name/source/kind/media-collection/
 /by-name/source/kind/museum-collection/
 /by-name/source/kind/reference/
+/by-name/source/kind/web-page/
 /by-name/source/m/
 /by-name/source/n/
 /by-name/source/o/

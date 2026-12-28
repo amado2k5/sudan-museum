@@ -2,6 +2,7 @@
  "v": 1,
  "about": "What the import remembers between two runs: the step of each shard, the records that stand under another id, and the edges and pictures that wait for a record. Written by \"museum ingest\"; never by hand.",
  "shards": {
+  "im": "im",
   "places": "places",
   "schema": "base",
   "selected-first": "first-records",
@@ -10,5 +11,51 @@
   "selected-the-line-of-2011-and-the-borders": "the-line-of-2011-and-the-borders"
  },
  "heirs": {},
- "open": {}
+ "open": {
+  "person/ali-al-mirghani": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q1049",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/jibril-tawfiq-salih": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q1049",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mo-ibrahim": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q1049",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  }
+ }
 }

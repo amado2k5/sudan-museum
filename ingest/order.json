@@ -24,6 +24,11 @@
    "stage": "places"
   },
   {
+   "name": "im",
+   "run": "im",
+   "stage": "im"
+  },
+  {
    "name": "first-records",
    "run": "selected",
    "stage": "objects",

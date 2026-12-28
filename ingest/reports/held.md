@@ -17,3 +17,7 @@
 - `place/sengs`: 1 name(s) dropped by the name guard
 - `place/shendi`: 1 name(s) dropped by the name guard
 - `place/tokar`: 1 name(s) dropped by the name guard
+
+## What waits for a record
+
+- 3 edge(s) lead to a Wikidata number that no record of the museum has yet; they are written when a step makes the record
